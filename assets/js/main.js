@@ -2481,6 +2481,25 @@ function wireCustomEvents() {
   });
 }
 
+// Enter submits (and then moves on) for every question type. The answer and blank boxes handle
+// it themselves; this covers focus sitting elsewhere, such as on the points radios or nowhere
+// after an answer is in.
+function wireInteractiveEnterKey() {
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" || event.defaultPrevented || event.isComposing) return;
+    if (el.interactiveContainer.hidden || document.querySelector("dialog[open]")) return;
+    const target = event.target;
+    const inQuiz = target === document.body || el.interactiveContainer.contains(target);
+    if (!inQuiz || target.closest?.("button, a, select, textarea, summary")) return;
+    if (target.matches?.('input:not([type="radio"]):not([type="checkbox"])')) return;
+    const submitBtn = document.getElementById("interactiveSubmitBtn");
+    if (submitBtn && !submitBtn.disabled) {
+      event.preventDefault();
+      submitBtn.click();
+    }
+  });
+}
+
 function wireEvents() {
   el.settingsToggle.addEventListener("click", () => toggleSection("settings"));
   el.quizToggle.addEventListener("click", () => toggleSection("quiz"));
@@ -2663,6 +2682,7 @@ function wireEvents() {
 
   wireScopeEvents();
   wireCustomEvents();
+  wireInteractiveEnterKey();
 }
 
 // The study tool links here with its presets in the URL hash
