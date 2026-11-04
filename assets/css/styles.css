@@ -276,7 +276,8 @@ fieldset {
   gap: 0.45rem;
 }
 
-.chips label {
+.chips label,
+.chips .chip {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -286,6 +287,14 @@ fieldset {
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 600;
+}
+
+/* The checkbox label sits inside the chip so clicking the percent box or its "%" never toggles it */
+.chips .chip > label {
+  border: 0;
+  padding: 0;
+  border-radius: 0;
+  background: none;
 }
 
 .chips input.difficulty-weight {
@@ -1180,7 +1189,7 @@ input[aria-invalid="true"] {
 
 .person-row {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 0.5rem;
   padding: 0.4rem 0.5rem;
@@ -1221,9 +1230,21 @@ input[aria-invalid="true"] {
 .drag-handle {
   cursor: grab;
   color: var(--muted);
-  font-size: 1.1rem;
+  font-size: 1.3rem;
   line-height: 1;
   user-select: none;
+  /* Let a finger drag the row instead of scrolling the page */
+  touch-action: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.person-row.is-dragging .drag-handle {
+  cursor: grabbing;
 }
 
 .person-pick,
@@ -1250,20 +1271,6 @@ input[aria-invalid="true"] {
 .person-print {
   font-size: 0.8rem;
   font-weight: 600;
-}
-
-.person-move {
-  width: 2rem;
-  height: 2rem;
-  margin: 0;
-  padding: 0;
-  font-size: 0.7rem;
-  line-height: 1;
-}
-
-.person-move:disabled {
-  opacity: 0.35;
-  cursor: default;
 }
 
 /* --- Interactive fill in the blank --- */
@@ -1349,15 +1356,6 @@ input[aria-invalid="true"] {
 }
 
 @media (max-width: 540px) {
-  .person-row {
-    grid-template-columns: auto minmax(0, 1fr) auto auto;
-  }
-
-  .person-print {
-    grid-column: 2 / 3;
-    grid-row: 2;
-  }
-
   .fib-verse {
     line-height: 2.6;
   }
