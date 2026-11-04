@@ -70,12 +70,15 @@ function formatQuestionSource(source) {
 export function renderTypeCheckboxes(container, types, selectedTypes, weights = {}) {
   container.innerHTML = "";
   for (const type of types) {
+    const chip = document.createElement("div");
+    chip.className = "chip";
     const label = document.createElement("label");
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
     checkbox.value = type;
     checkbox.checked = selectedTypes.includes(type);
     label.append(checkbox, document.createTextNode(formatQuestionType(type)));
+    chip.append(label);
 
     const input = document.createElement("input");
     input.type = "number";
@@ -93,8 +96,8 @@ export function renderTypeCheckboxes(container, types, selectedTypes, weights = 
     if (Number.isFinite(weights[type])) {
       input.value = String(weights[type]);
     }
-    label.append(input, document.createTextNode("%"));
-    container.append(label);
+    chip.append(input, document.createTextNode("%"));
+    container.append(chip);
   }
 }
 
@@ -102,12 +105,15 @@ export function renderDifficultyCheckboxes(container, difficulties, selectedDiff
   container.innerHTML = "";
 
   for (const difficulty of difficulties) {
+    const chip = document.createElement("div");
+    chip.className = "chip";
     const label = document.createElement("label");
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
     checkbox.value = difficulty;
     checkbox.checked = selectedDifficulties.includes(difficulty);
     label.append(checkbox, document.createTextNode(formatDifficulty({ difficulty })));
+    chip.append(label);
 
     const input = document.createElement("input");
     input.type = "number";
@@ -125,9 +131,9 @@ export function renderDifficultyCheckboxes(container, difficulties, selectedDiff
     if (Number.isFinite(weights[difficulty])) {
       input.value = String(weights[difficulty]);
     }
-    label.append(input, document.createTextNode("%"));
+    chip.append(input, document.createTextNode("%"));
 
-    container.append(label);
+    container.append(chip);
   }
 }
 
@@ -513,9 +519,6 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
       verseToggleWrap.className = "scope-verse-details";
       verseToggleWrap.dataset.bookId = book.id;
       verseToggleWrap.dataset.chapter = String(chapter.number);
-      if (!chapterToggle.checked) {
-        verseToggleWrap.classList.add("is-disabled");
-      }
 
       const totalVerses = Number(chapter.verses) || 0;
       const verseSelection = normalizeVerseSelection(book.id, chapter.number, totalVerses);
@@ -540,7 +543,6 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
         allBtn.dataset.bookId = book.id;
         allBtn.dataset.chapter = String(chapter.number);
         allBtn.textContent = "All";
-        allBtn.disabled = !chapterToggle.checked;
 
         const clearBtn = document.createElement("button");
         clearBtn.type = "button";
@@ -548,7 +550,6 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
         clearBtn.dataset.bookId = book.id;
         clearBtn.dataset.chapter = String(chapter.number);
         clearBtn.textContent = "Clear";
-        clearBtn.disabled = !chapterToggle.checked;
 
         const rangeWrap = document.createElement("label");
         rangeWrap.className = "scope-verse-range";
@@ -562,7 +563,6 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
         rangeStart.dataset.role = "verse-range-start";
         rangeStart.dataset.bookId = book.id;
         rangeStart.dataset.chapter = String(chapter.number);
-        rangeStart.disabled = !chapterToggle.checked;
 
         const rangeEnd = document.createElement("input");
         rangeEnd.type = "number";
@@ -572,7 +572,6 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
         rangeEnd.dataset.role = "verse-range-end";
         rangeEnd.dataset.bookId = book.id;
         rangeEnd.dataset.chapter = String(chapter.number);
-        rangeEnd.disabled = !chapterToggle.checked;
 
         const rangeBtn = document.createElement("button");
         rangeBtn.type = "button";
@@ -580,7 +579,6 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
         rangeBtn.dataset.bookId = book.id;
         rangeBtn.dataset.chapter = String(chapter.number);
         rangeBtn.textContent = "Apply";
-        rangeBtn.disabled = !chapterToggle.checked;
 
         rangeWrap.append(rangeStart, rangeEnd);
         verseActions.append(allBtn, clearBtn, rangeWrap, rangeBtn);
@@ -596,8 +594,7 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
           verseToggle.dataset.chapter = String(chapter.number);
           verseToggle.dataset.verse = String(verse);
           verseToggle.dataset.totalVerses = String(totalVerses);
-          verseToggle.disabled = !chapterToggle.checked;
-          verseToggle.checked = verseSelection ? verseSelection.includes(verse) : true;
+            verseToggle.checked = verseSelection ? verseSelection.includes(verse) : true;
           const verseNumber = document.createElement("span");
           verseNumber.className = "chapter-number";
           verseNumber.textContent = String(verse);

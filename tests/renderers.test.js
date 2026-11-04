@@ -138,6 +138,13 @@ describe("type chips", () => {
     expect([...boxes].map((box) => box.disabled)).toEqual([true, false]);
     expect(boxes[1].value).toBe("40");
   });
+
+  it("keeps the percent box outside the checkbox's label so clicking it never toggles the type", () => {
+    renderTypeCheckboxes(container, ["fill_in_blank"], ["fill_in_blank"]);
+    const label = container.querySelector("label");
+    expect(label.querySelector('[data-role="type-weight"]')).toBeNull();
+    expect(container.querySelector(".chip").contains(container.querySelector('[data-role="type-weight"]'))).toBe(true);
+  });
 });
 
 describe("grading blanks", () => {

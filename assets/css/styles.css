@@ -276,7 +276,8 @@ fieldset {
   gap: 0.45rem;
 }
 
-.chips label {
+.chips label,
+.chips .chip {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -286,6 +287,14 @@ fieldset {
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 600;
+}
+
+/* The checkbox label sits inside the chip so clicking the percent box or its "%" never toggles it */
+.chips .chip > label {
+  border: 0;
+  padding: 0;
+  border-radius: 0;
+  background: none;
 }
 
 .chips input.difficulty-weight {

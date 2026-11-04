@@ -785,6 +785,8 @@ function wirePeopleList() {
   el.peopleList.addEventListener("change", (event) => {
     const target = event.target;
     if (target.name === "activePerson") {
+      // Picking a person prints just them; tick others afterwards to add them
+      appState.storage.selectedPrintPeopleIds = [target.value];
       activateProfile(target.value);
       return;
     }
@@ -1099,36 +1101,35 @@ function applyChapterVerseSelection(bookId, chapter, mode) {
     }
   }
 
+  if (controls.verseToggles.some((toggle) => toggle.checked)) {
+    ensureChapterChecked(bookId, chapter);
+  }
   updateChapterVerseSummary(bookId, chapter);
   syncScopeFromControls();
   scheduleNkjvLoadForChapter(bookId, chapter);
   queueRealtimeGenerate();
 }
 
-function setChapterVerseControlsEnabled(bookId, chapter, enabled) {
-  const controls = getChapterVerseControls(bookId, chapter);
-  if (!controls) {
+// Picking verses in a chapter that was not ticked ticks it, so the choice takes effect
+function ensureChapterChecked(bookId, chapter) {
+  const toggle = el.scopeSelector.querySelector(
+    `input[data-role="chapter-toggle"][data-book-id="${bookId}"][data-chapter="${chapter}"]`
+  );
+  if (!toggle || toggle.checked) {
     return;
   }
-
-  controls.details.classList.toggle("is-disabled", !enabled);
-  if (!enabled) {
-    controls.details.open = false;
+  toggle.checked = true;
+  setChapterWeightEnabled(bookId, chapter, true);
+  const book = el.scopeSelector.querySelectorAll(
+    `input[data-role="chapter-toggle"][data-book-id="${bookId}"]`
+  );
+  const bookToggle = el.scopeSelector.querySelector(
+    `input[data-role="book-toggle"][data-book-id="${bookId}"]`
+  );
+  if (bookToggle) {
+    bookToggle.checked = Array.from(book).every((box) => box.checked);
   }
-
-  controls.verseToggles.forEach((toggle) => {
-    toggle.disabled = !enabled;
-  });
-
-  if (controls.rangeStart) {
-    controls.rangeStart.disabled = !enabled;
-  }
-  if (controls.rangeEnd) {
-    controls.rangeEnd.disabled = !enabled;
-  }
-  controls.actionButtons.forEach((button) => {
-    button.disabled = !enabled;
-  });
+  scheduleNkjvLoadForChapter(bookId, chapter);
 }
 
 function setChapterWeightEnabled(bookId, chapter, enabled) {
@@ -1154,7 +1155,6 @@ function wireScopeEvents() {
       );
       chapterToggles.forEach((toggle) => {
         toggle.checked = target.checked;
-        setChapterVerseControlsEnabled(bookId, Number(toggle.dataset.chapter), target.checked);
         setChapterWeightEnabled(bookId, Number(toggle.dataset.chapter), target.checked);
       });
     }
@@ -1162,7 +1162,6 @@ function wireScopeEvents() {
     if (target.dataset.role === "chapter-toggle") {
       const bookId = target.dataset.bookId;
       const chapter = Number(target.dataset.chapter);
-      setChapterVerseControlsEnabled(bookId, chapter, target.checked);
       setChapterWeightEnabled(bookId, chapter, target.checked);
     }
 
@@ -1170,6 +1169,9 @@ function wireScopeEvents() {
       const bookId = target.dataset.bookId;
       const chapter = Number(target.dataset.chapter);
       updateChapterVerseSummary(bookId, chapter);
+      if (target.checked) {
+        ensureChapterChecked(bookId, chapter);
+      }
     }
 
     syncScopeFromControls();
@@ -2586,7 +2588,7 @@ function wireEvents() {
       return;
     }
     // Keep each percent box enabled only while its type is checked
-    el.typeCheckboxes.querySelectorAll("label").forEach((label) => {
+    el.typeCheckboxes.querySelectorAll(".chip").forEach((label) => {
       const box = label.querySelector('input[type="checkbox"]');
       const weight = label.querySelector('input[data-role="type-weight"]');
       if (weight) weight.disabled = !box.checked;
@@ -2638,7 +2640,7 @@ function wireEvents() {
       return;
     }
     // Keep each percent box enabled only while its difficulty is checked
-    el.difficultyCheckboxes.querySelectorAll("label").forEach((label) => {
+    el.difficultyCheckboxes.querySelectorAll(".chip").forEach((label) => {
       const box = label.querySelector('input[type="checkbox"]');
       const weight = label.querySelector('input[data-role="difficulty-weight"]');
       if (weight) weight.disabled = !box.checked;
