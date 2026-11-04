@@ -758,14 +758,15 @@ function reorderPerson(id, toIndex, focusRole = null) {
   const row = el.peopleList.querySelector(`.person-row[data-id="${id}"]`);
   const target =
     (focusRole && row?.querySelector(`[data-role="${focusRole}"]:not(:disabled)`)) ||
-    row?.querySelector(".person-move:not(:disabled)");
+    row?.querySelector('[data-role="drag-handle"]');
   target?.focus();
   announcePeople(`${profiles[position].name} moved to position ${position + 1} of ${profiles.length}.`);
 }
 
 // Where a dragged person would land: before or after the row under the pointer
+// (the pointer is captured by the handle, so look up what is really under it)
 function dropTarget(event) {
-  const row = event.target.closest?.(".person-row");
+  const row = document.elementFromPoint(event.clientX, event.clientY)?.closest?.(".person-row");
   if (!row) {
     return null;
   }
@@ -811,34 +812,23 @@ function wirePeopleList() {
     }
   });
 
-  el.peopleList.addEventListener("click", (event) => {
-    const button = event.target.closest?.(".person-move");
-    if (!button) {
+  // Dragging uses pointer events so it works the same with a mouse, finger or pen
+  el.peopleList.addEventListener("pointerdown", (event) => {
+    const handle = event.target.closest?.('[data-role="drag-handle"]');
+    if (!handle || (event.pointerType === "mouse" && event.button !== 0)) {
       return;
     }
-    const row = button.closest(".person-row");
-    const index = appState.storage.profiles.findIndex((profile) => profile.id === row.dataset.id);
-    const up = button.dataset.role === "move-up";
-    reorderPerson(row.dataset.id, index + (up ? -1 : 1), button.dataset.role);
-  });
-
-  el.peopleList.addEventListener("dragstart", (event) => {
-    const row = event.target.closest?.(".person-row");
-    if (!row || event.target !== row) {
-      return;
-    }
+    const row = handle.closest(".person-row");
     draggedId = row.dataset.id;
-    event.dataTransfer.effectAllowed = "move";
-    event.dataTransfer.setData("text/plain", draggedId);
+    handle.setPointerCapture?.(event.pointerId);
     row.classList.add("is-dragging");
+    event.preventDefault();
   });
 
-  el.peopleList.addEventListener("dragover", (event) => {
+  el.peopleList.addEventListener("pointermove", (event) => {
     if (!draggedId) {
       return;
     }
-    event.preventDefault();
-    event.dataTransfer.dropEffect = "move";
     const target = dropTarget(event);
     el.peopleList.querySelectorAll(".drop-before, .drop-after").forEach((node) => {
       node.classList.remove("drop-before", "drop-after");
@@ -848,11 +838,10 @@ function wirePeopleList() {
     }
   });
 
-  el.peopleList.addEventListener("drop", (event) => {
+  el.peopleList.addEventListener("pointerup", (event) => {
     if (!draggedId) {
       return;
     }
-    event.preventDefault();
     const target = dropTarget(event);
     const id = draggedId;
     draggedId = null;
@@ -863,12 +852,23 @@ function wirePeopleList() {
 
     const ids = appState.storage.profiles.map((profile) => profile.id).filter((other) => other !== id);
     const targetIndex = ids.indexOf(target.row.dataset.id);
-    reorderPerson(id, targetIndex + (target.after ? 1 : 0));
+    reorderPerson(id, targetIndex + (target.after ? 1 : 0), "drag-handle");
   });
 
-  el.peopleList.addEventListener("dragend", () => {
+  el.peopleList.addEventListener("pointercancel", () => {
     draggedId = null;
     clearDropMarkers();
+  });
+
+  el.peopleList.addEventListener("keydown", (event) => {
+    const handle = event.target.closest?.('[data-role="drag-handle"]');
+    if (!handle || (event.key !== "ArrowUp" && event.key !== "ArrowDown")) {
+      return;
+    }
+    event.preventDefault();
+    const id = handle.closest(".person-row").dataset.id;
+    const index = appState.storage.profiles.findIndex((profile) => profile.id === id);
+    reorderPerson(id, index + (event.key === "ArrowUp" ? -1 : 1), "drag-handle");
   });
 }
 

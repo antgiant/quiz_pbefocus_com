@@ -107,7 +107,7 @@ describe("people list", () => {
     const rows = [...container.querySelectorAll(".person-row")];
     expect(rows.map((row) => row.dataset.id)).toEqual(["a", "b", "c"]);
     expect(rows[1].classList.contains("is-active")).toBe(true);
-    expect(rows.every((row) => row.draggable)).toBe(true);
+    expect(rows.every((row) => row.querySelector('[data-role="drag-handle"]'))).toBe(true);
     expect(container.querySelector('input[name="activePerson"]:checked').value).toBe("b");
     expect([...container.querySelectorAll('[data-role="person-print"]')].map((box) => box.checked)).toEqual([
       true,
@@ -116,12 +116,12 @@ describe("people list", () => {
     ]);
   });
 
-  it("disables moving past either end and labels the buttons for screen readers", () => {
+  it("has one reorder control per person, labelled for screen readers, and no separate arrow buttons", () => {
     renderPeopleList(container, people, "a", []);
     const rows = container.querySelectorAll(".person-row");
-    expect(rows[0].querySelector('[data-role="move-up"]').disabled).toBe(true);
-    expect(rows[2].querySelector('[data-role="move-down"]').disabled).toBe(true);
-    expect(rows[1].querySelector('[data-role="move-up"]').getAttribute("aria-label")).toBe("Move Bob up");
+    expect(container.querySelectorAll('[data-role="drag-handle"]')).toHaveLength(3);
+    expect(container.querySelector(".person-move")).toBeNull();
+    expect(rows[1].querySelector('[data-role="drag-handle"]').getAttribute("aria-label")).toContain("Reorder Bob");
   });
 
   it("shows names as text, never markup", () => {

@@ -150,21 +150,24 @@ export function renderSourceCheckboxes(container, sources, selectedSources) {
   }
 }
 
-// One row per person: drag handle, the person to build for, whether they are
-// in the printout, and move buttons (for keyboards and touch screens)
+// One row per person: drag handle (also moves with the arrow keys), the person
+// to build for, and whether they are in the printout
 export function renderPeopleList(container, profiles, activeProfileId, printIds) {
   container.innerHTML = "";
-  profiles.forEach((profile, index) => {
+  profiles.forEach((profile) => {
     const row = document.createElement("li");
     row.className = "person-row";
     row.dataset.id = profile.id;
-    row.draggable = true;
     row.classList.toggle("is-active", profile.id === activeProfileId);
 
-    const handle = document.createElement("span");
+    // One control for every device: drag it with a mouse, finger or pen, or focus it
+    // and press the up and down arrow keys
+    const handle = document.createElement("button");
+    handle.type = "button";
     handle.className = "drag-handle";
-    handle.setAttribute("aria-hidden", "true");
+    handle.dataset.role = "drag-handle";
     handle.textContent = "\u283F";
+    handle.setAttribute("aria-label", `Reorder ${profile.name}: drag, or press the up and down arrow keys`);
 
     const pick = document.createElement("label");
     pick.className = "person-pick";
@@ -188,23 +191,7 @@ export function renderPeopleList(container, profiles, activeProfileId, printIds)
     printBox.setAttribute("aria-label", `Include ${profile.name} in the printed quiz`);
     print.append(printBox, document.createTextNode("Print"));
 
-    const up = document.createElement("button");
-    up.type = "button";
-    up.className = "person-move";
-    up.dataset.role = "move-up";
-    up.textContent = "\u25B2";
-    up.disabled = index === 0;
-    up.setAttribute("aria-label", `Move ${profile.name} up`);
-
-    const down = document.createElement("button");
-    down.type = "button";
-    down.className = "person-move";
-    down.dataset.role = "move-down";
-    down.textContent = "\u25BC";
-    down.disabled = index === profiles.length - 1;
-    down.setAttribute("aria-label", `Move ${profile.name} down`);
-
-    row.append(handle, pick, print, up, down);
+    row.append(handle, pick, print);
     container.append(row);
   });
 }
