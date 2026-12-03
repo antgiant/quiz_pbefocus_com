@@ -1256,7 +1256,49 @@ input[aria-invalid="true"] {
   min-width: 0;
 }
 
-.person-pick input,
+/* A button that picks whose settings are edited: looks like a name, not a control */
+.person-pick {
+  padding: 0.3rem 0.4rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--radius);
+}
+
+.person-pick:hover {
+  background: var(--teal-wash);
+}
+
+.person-row.is-active .person-pick {
+  font-weight: 700;
+}
+
+.person-editing {
+  flex: none;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  background: var(--teal);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.editing-banner {
+  margin: 0 0 0.75rem;
+  padding: 0.4rem 0.6rem;
+  border-left: 4px solid var(--teal);
+  background: var(--teal-wash);
+  border-radius: var(--radius);
+}
+
+.editing-banner-hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
 .person-print input {
   width: auto;
   margin: 0;

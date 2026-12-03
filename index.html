@@ -102,6 +102,10 @@
       <div class="layout">
       <section class="panel controls-panel">
         <h2>Quiz Setup</h2>
+        <p id="editingBanner" class="editing-banner" hidden>
+          Editing settings for <strong id="editingBannerName"></strong>
+          <span class="editing-banner-hint">(choose another person under People and Profiles)</span>
+        </p>
         <fieldset>
           <legend>Season</legend>
           <label for="yearSelect">Year</label>
@@ -221,8 +225,9 @@
         <fieldset class="people-fieldset">
           <legend>People</legend>
           <p class="weight-help" id="peopleHelp">
-            Choose who you are building for. Drag people (or use the arrows) to change their order.
-            Tick <em>Print</em> to include someone in the printed quiz.
+            Click a name to edit that person's settings; the highlighted row is the one being edited.
+            Tick <em>Include</em> to put someone in the printed quiz, PowerPoint and interactive quiz.
+            Drag people (or use the arrows) to change their order.
           </p>
           <ol id="peopleList" class="people-list" aria-describedby="peopleHelp"></ol>
           <p id="peopleAnnouncer" class="visually-hidden" role="status" aria-live="polite"></p>
