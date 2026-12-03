@@ -150,9 +150,10 @@ export function renderSourceCheckboxes(container, sources, selectedSources) {
   }
 }
 
-// One row per person: drag handle (also moves with the arrow keys), the person
-// to build for, and whether they are in the printout
-export function renderPeopleList(container, profiles, activeProfileId, printIds) {
+// One row per person: drag handle (also moves with the arrow keys), a button that picks
+// whose settings are being edited, and whether they are included in every output
+// (print, PowerPoint and interactive quiz)
+export function renderPeopleList(container, profiles, activeProfileId, includedIds) {
   container.innerHTML = "";
   profiles.forEach((profile) => {
     const row = document.createElement("li");
@@ -169,29 +170,36 @@ export function renderPeopleList(container, profiles, activeProfileId, printIds)
     handle.textContent = "\u283F";
     handle.setAttribute("aria-label", `Reorder ${profile.name}: drag, or press the up and down arrow keys`);
 
-    const pick = document.createElement("label");
+    const isActive = profile.id === activeProfileId;
+    const pick = document.createElement("button");
+    pick.type = "button";
     pick.className = "person-pick";
-    const radio = document.createElement("input");
-    radio.type = "radio";
-    radio.name = "activePerson";
-    radio.value = profile.id;
-    radio.checked = profile.id === activeProfileId;
+    pick.dataset.role = "person-edit";
+    pick.dataset.id = profile.id;
+    pick.setAttribute("aria-pressed", String(isActive));
+    pick.setAttribute("aria-label", isActive ? `Editing ${profile.name}` : `Edit ${profile.name}`);
     const name = document.createElement("span");
     name.className = "person-name";
     name.textContent = profile.name;
-    pick.append(radio, name);
+    pick.append(name);
+    if (isActive) {
+      const badge = document.createElement("span");
+      badge.className = "person-editing";
+      badge.textContent = "Editing";
+      pick.append(badge);
+    }
 
-    const print = document.createElement("label");
-    print.className = "person-print";
-    const printBox = document.createElement("input");
-    printBox.type = "checkbox";
-    printBox.value = profile.id;
-    printBox.dataset.role = "person-print";
-    printBox.checked = printIds.includes(profile.id);
-    printBox.setAttribute("aria-label", `Include ${profile.name} in the printed quiz`);
-    print.append(printBox, document.createTextNode("Print"));
+    const include = document.createElement("label");
+    include.className = "person-print";
+    const includeBox = document.createElement("input");
+    includeBox.type = "checkbox";
+    includeBox.value = profile.id;
+    includeBox.dataset.role = "person-print";
+    includeBox.checked = includedIds.includes(profile.id);
+    includeBox.setAttribute("aria-label", `Include ${profile.name} when printing, downloading or practicing`);
+    include.append(includeBox, document.createTextNode("Include"));
 
-    row.append(handle, pick, print);
+    row.append(handle, pick, include);
     container.append(row);
   });
 }

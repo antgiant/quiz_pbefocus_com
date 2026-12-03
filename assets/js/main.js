@@ -106,6 +106,8 @@ const el = {
   typeCheckboxes: document.getElementById("typeCheckboxes"),
   scopeSelector: document.getElementById("scopeSelector"),
   regenerateBtn: document.getElementById("regenerateBtn"),
+  editingBanner: document.getElementById("editingBanner"),
+  editingBannerName: document.getElementById("editingBannerName"),
   resetWeightsBtn: document.getElementById("resetWeightsBtn"),
   newProfileBtn: document.getElementById("newProfileBtn"),
   deleteProfileBtn: document.getElementById("deleteProfileBtn"),
@@ -727,6 +729,11 @@ function renderProfileArea() {
     appState.storage.activeProfileId,
     appState.storage.selectedPrintPeopleIds
   );
+
+  // Say whose settings the controls are changing whenever there is more than one person
+  const several = appState.storage.profiles.length > 1;
+  el.editingBanner.hidden = !several;
+  el.editingBannerName.textContent = active.name;
 }
 
 function announcePeople(message) {
@@ -785,13 +792,6 @@ function wirePeopleList() {
 
   el.peopleList.addEventListener("change", (event) => {
     const target = event.target;
-    if (target.name === "activePerson") {
-      // Picking a person prints just them; tick others afterwards to add them
-      appState.storage.selectedPrintPeopleIds = [target.value];
-      activateProfile(target.value);
-      return;
-    }
-
     if (target.dataset.role === "person-print") {
       const selected = Array.from(
         el.peopleList.querySelectorAll('input[data-role="person-print"]:checked')
@@ -810,6 +810,17 @@ function wirePeopleList() {
       appState.storage.selectedPrintPeopleIds = selected;
       saveState(appState.storage);
     }
+  });
+
+  // Picking a name chooses whose settings the controls above edit; who is included in
+  // the outputs is separate, so it is left alone
+  el.peopleList.addEventListener("click", (event) => {
+    const button = event.target.closest?.('[data-role="person-edit"]');
+    if (!button || button.dataset.id === appState.storage.activeProfileId) {
+      return;
+    }
+    activateProfile(button.dataset.id);
+    el.peopleList.querySelector(`[data-role="person-edit"][data-id="${button.dataset.id}"]`)?.focus();
   });
 
   // Dragging uses pointer events so it works the same with a mouse, finger or pen
@@ -1286,6 +1297,7 @@ async function buildSelectedPeopleEntries() {
   return Promise.all(
     selectedPeople().map(async (profile) => {
       let questions = appState.generatedQuestions;
+      let fibContext = appState.fibContext;
       if (profile.id !== activeId) {
         const result = await generateQuestions({
           dataService,
@@ -1297,15 +1309,29 @@ async function buildSelectedPeopleEntries() {
           seed: Date.now() + Math.floor(Math.random() * 1e6),
         });
         questions = result.questions;
+        fibContext = result.fibContext || null;
       }
       return {
         person: profile,
         questions,
+        fibContext,
         settingsLabel: buildSettingsLabel(profile),
         scopeLabel: buildScopeLabel(profile),
       };
     })
   );
+}
+
+// Word-importance scores are keyed by verse and chapter, so each person's can be combined
+// (descriptors are copied so their lazy scoring stays lazy)
+function mergeFibContexts(contexts) {
+  const merged = { verseLevel: {}, chapterLevel: {} };
+  for (const context of contexts) {
+    for (const level of ["verseLevel", "chapterLevel"]) {
+      Object.defineProperties(merged[level], Object.getOwnPropertyDescriptors(context?.[level] || {}));
+    }
+  }
+  return merged;
 }
 
 async function openPrintView() {
@@ -2177,6 +2203,27 @@ async function startInteractiveQuiz() {
     return;
   }
 
+  // Everyone who is included, mixed together; just the active set when it is only them
+  let entries;
+  try {
+    entries = await buildSelectedPeopleEntries();
+  } catch (error) {
+    setStatus(error.message, "warn");
+    return;
+  }
+  const justActive = entries.length === 1 && entries[0].questions === appState.generatedQuestions;
+  const questions = justActive
+    ? appState.generatedQuestions
+    : shuffle(
+        entries.flatMap((entry) => entry.questions),
+        Date.now()
+      );
+  const fibContext = justActive ? appState.fibContext : mergeFibContexts(entries.map((entry) => entry.fibContext));
+  if (!questions.length) {
+    setStatus("No selected people have questions to practice.", "warn");
+    return;
+  }
+
   stopQuestionTimer();
 
   const audioElements = {};
@@ -2189,18 +2236,23 @@ async function startInteractiveQuiz() {
   }
 
   appState.interactive = {
-    questions: appState.generatedQuestions,
-    fibContext: appState.fibContext,
+    questions,
+    fibContext,
     index: 0,
     options,
     audioElements,
     timerRun: null,
-    results: appState.generatedQuestions.map(newInteractiveResult),
+    results: questions.map(newInteractiveResult),
     complete: false,
   };
 
   setAccordion("quiz");
-  setStatus("Interactive quiz started.", "ok");
+  setStatus(
+    entries.length > 1
+      ? `Interactive quiz started with ${questions.length} questions from ${entries.length} people.`
+      : "Interactive quiz started.",
+    "ok"
+  );
 }
 
 async function generateAndRender() {
@@ -2571,6 +2623,7 @@ function wireEvents() {
     if (label) {
       label.textContent = name;
     }
+    el.editingBannerName.textContent = name;
   });
 
   // An emptied name goes back to the saved one. Don't redraw the list here:

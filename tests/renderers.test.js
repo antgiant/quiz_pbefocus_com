@@ -108,12 +108,23 @@ describe("people list", () => {
     expect(rows.map((row) => row.dataset.id)).toEqual(["a", "b", "c"]);
     expect(rows[1].classList.contains("is-active")).toBe(true);
     expect(rows.every((row) => row.querySelector('[data-role="drag-handle"]'))).toBe(true);
-    expect(container.querySelector('input[name="activePerson"]:checked').value).toBe("b");
+    expect(container.querySelector('input[type="radio"]')).toBeNull();
     expect([...container.querySelectorAll('[data-role="person-print"]')].map((box) => box.checked)).toEqual([
       true,
       true,
       false,
     ]);
+  });
+
+  it("marks exactly one person as the one being edited, in text and for screen readers", () => {
+    renderPeopleList(container, people, "b", ["a"]);
+    const buttons = [...container.querySelectorAll('[data-role="person-edit"]')];
+    expect(buttons.map((button) => button.dataset.id)).toEqual(["a", "b", "c"]);
+    expect(buttons.map((button) => button.getAttribute("aria-pressed"))).toEqual(["false", "true", "false"]);
+    expect(container.querySelectorAll(".person-editing")).toHaveLength(1);
+    expect(buttons[1].querySelector(".person-editing").textContent).toBe("Editing");
+    expect(buttons[1].getAttribute("aria-label")).toBe("Editing Bob");
+    expect(buttons[0].getAttribute("aria-label")).toBe("Edit Ann");
   });
 
   it("has one reorder control per person, labelled for screen readers, and no separate arrow buttons", () => {

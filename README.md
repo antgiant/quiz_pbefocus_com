@@ -156,8 +156,9 @@ Finishing a quiz celebrates with confetti (not shown if your system asks for red
 ## People
 
 Each person keeps their own year, scope, verses, filters and fill-in-the-blank settings. Drag a person (or use
-the arrow buttons) to reorder; names, order and settings save as you change them. Tick **Print** to include
-someone in the printed quiz.
+the arrow buttons) to reorder; names, order and settings save as you change them. Click a name to edit that
+person's settings (the highlighted row, and the "Editing settings for" line above the setup, show who). Tick
+**Include** to put someone in the printed quiz, the PowerPoint and the interactive quiz; their questions are mixed together.
 
 ### Importing from the PBE Study Tool
 
