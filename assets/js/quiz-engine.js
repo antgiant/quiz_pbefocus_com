@@ -49,6 +49,45 @@ function chapterKey(bookId, chapter) {
   return `${bookId}:${chapter}`;
 }
 
+// "Questions per verse" asks for the same number on every verse, so the quiz size follows
+// from the verses rather than being typed in
+export function isPerVerseMode(settings) {
+  return settings?.countMode === "perVerse";
+}
+
+// How many questions the verses can supply when each gives at most `perVerse` of them
+function perVerseTotal(candidates, perVerse) {
+  const counts = new Map();
+  for (const question of candidates) {
+    const key = getVerseKey(question);
+    counts.set(key, (counts.get(key) || 0) + 1);
+  }
+  let total = 0;
+  let short = 0;
+  for (const count of counts.values()) {
+    total += Math.min(count, perVerse);
+    if (count < perVerse) {
+      short += 1;
+    }
+  }
+  return { total, short, verses: counts.size };
+}
+
+// Puts each verse's first question of every kind ahead of any second of the same kind, so a
+// verse asking for two questions gets two different kinds when it has them. The order within
+// a rank stays random (stable sort of an already shuffled list).
+function varyWithinVerses(randomized) {
+  const seen = new Map();
+  const rank = new Map();
+  for (const question of randomized) {
+    const key = `${getVerseKey(question)}|${question.type}`;
+    const n = seen.get(key) || 0;
+    seen.set(key, n + 1);
+    rank.set(question, n);
+  }
+  return [...randomized].sort((a, b) => rank.get(a) - rank.get(b));
+}
+
 function questionMatchesSelectedVerses(question, selectedVerseSets) {
   const verses = selectedVerseSets.get(chapterKey(question.bookId, question.chapter));
   if (!verses) {
@@ -525,8 +564,23 @@ export async function generateQuestions({
     };
   }
 
-  const randomized = shuffle(candidates, seed);
-  const weights = resolveChapterWeights(randomized, selectedScope, chapterWeights);
+  const perVerseMode = isPerVerseMode(settings);
+  const shuffled = shuffle(candidates, seed);
+  const randomized = perVerseMode ? varyWithinVerses(shuffled) : shuffled;
+
+  // With a fixed number per verse the size is set by the verses, so chapter percentages (which
+  // divide a total) have nothing to divide
+  let totalCount = settings.totalCount;
+  let shortVerses = 0;
+  if (perVerseMode) {
+    const sized = perVerseTotal(randomized, settings.perVerse);
+    totalCount = sized.total;
+    shortVerses = sized.short;
+    if (Object.values(chapterWeights || {}).some((value) => value !== "" && value != null)) {
+      unmet.push("Chapter percentages are ignored when choosing a number of questions per verse.");
+    }
+  }
+  const weights = perVerseMode ? null : resolveChapterWeights(randomized, selectedScope, chapterWeights);
   const pick = (pool, count, perVerseCounts) => {
     const limited = { ...settings, totalCount: count };
     if (!weights) {
@@ -574,16 +628,16 @@ export async function generateQuestions({
   let selected;
   if (typeShares) {
     selected = [];
-    for (const [group, target] of difficultyTargets(typeShares, settings.totalCount)) {
+    for (const [group, target] of difficultyTargets(typeShares, totalCount)) {
       const pool = randomized.filter((question) => questionTypeGroupId(question.type) === group);
       selected.push(...pickWithDifficulty(pool, target, perVerseCounts));
     }
 
-    if (selected.length < settings.totalCount) {
+    if (selected.length < totalCount) {
       const taken = new Set(selected);
       const extra = pickWithDifficulty(
         randomized.filter((question) => !taken.has(question)),
-        settings.totalCount - selected.length,
+        totalCount - selected.length,
         perVerseCounts
       );
       if (extra.length) {
@@ -592,17 +646,21 @@ export async function generateQuestions({
       selected.push(...extra);
     }
   } else {
-    selected = pickWithDifficulty(randomized, settings.totalCount, perVerseCounts);
+    selected = pickWithDifficulty(randomized, totalCount, perVerseCounts);
   }
 
-  if (difficultyShares || typeShares) {
+  if (difficultyShares || typeShares || perVerseMode) {
     selected = shuffle(selected, seed);
   }
 
-  if (selected.length < settings.totalCount) {
-    unmet.push(
-      `Requested ${settings.totalCount} questions, but only ${selected.length} satisfy all constraints.`
-    );
+  if (perVerseMode) {
+    if (shortVerses) {
+      unmet.push(
+        `${shortVerses} ${shortVerses === 1 ? "verse has" : "verses have"} fewer than ${settings.perVerse} matching questions, so ${shortVerses === 1 ? "it gives" : "they give"} all they have.`
+      );
+    }
+  } else if (selected.length < totalCount) {
+    unmet.push(`Requested ${totalCount} questions, but only ${selected.length} satisfy all constraints.`);
   }
 
   if (!year) {

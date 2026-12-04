@@ -99,6 +99,11 @@ const appState = {
 const el = {
   questionBankStats: document.getElementById("questionBankStats"),
   yearSelect: document.getElementById("yearSelect"),
+  countModeSelect: document.getElementById("countModeSelect"),
+  totalCountLabel: document.getElementById("totalCountLabel"),
+  perVerseLabel: document.getElementById("perVerseLabel"),
+  perVerseText: document.getElementById("perVerseText"),
+  perVerseHelp: document.getElementById("perVerseHelp"),
   totalCountInput: document.getElementById("totalCountInput"),
   perVerseInput: document.getElementById("perVerseInput"),
   difficultyCheckboxes: document.getElementById("difficultyCheckboxes"),
@@ -351,6 +356,17 @@ function getScopeForActive(active = getActiveProfile(appState.storage)) {
   return hasCustomScope ? active.selectedScope : structuredClone(yearScope);
 }
 
+// A number for each verse replaces the total (and shows in simple setup too); otherwise the
+// per-verse box stays an advanced limit on one verse's share of a fixed total
+function renderCountMode(settings) {
+  const perVerse = settings.countMode === "perVerse";
+  el.countModeSelect.value = perVerse ? "perVerse" : "total";
+  el.totalCountLabel.hidden = perVerse;
+  el.perVerseLabel.toggleAttribute("data-advanced", !perVerse);
+  el.perVerseText.textContent = perVerse ? "Questions per verse" : "Number per verse";
+  el.perVerseHelp.hidden = !perVerse;
+}
+
 function renderControls() {
   const active = getActiveProfile(appState.storage);
   const settings = active.settings;
@@ -360,6 +376,7 @@ function renderControls() {
   el.yearSelect.value = settings.yearId;
   el.totalCountInput.value = settings.totalCount;
   el.perVerseInput.value = settings.perVerse;
+  renderCountMode(settings);
 
   renderDifficultyCheckboxes(
     el.difficultyCheckboxes,
@@ -886,6 +903,7 @@ function wirePeopleList() {
 function syncSettingsFromControls() {
   const active = getActiveProfile(appState.storage);
   active.settings.yearId = el.yearSelect.value;
+  active.settings.countMode = el.countModeSelect.value === "perVerse" ? "perVerse" : "total";
   active.settings.totalCount = Math.max(1, Number(el.totalCountInput.value) || 1);
   active.settings.perVerse = Math.max(1, Number(el.perVerseInput.value) || 1);
   active.settings.selectedSources = Array.from(
@@ -2726,10 +2744,11 @@ function wireEvents() {
     queueRealtimeGenerate();
   });
 
-  [el.totalCountInput, el.perVerseInput].forEach(
+  [el.countModeSelect, el.totalCountInput, el.perVerseInput].forEach(
     (control) => {
       control.addEventListener("change", () => {
         syncSettingsFromControls();
+        renderCountMode(getActiveProfile(appState.storage).settings);
         refreshScopeThenGenerate();
       });
     }

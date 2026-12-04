@@ -114,6 +114,14 @@
 
         <div class="grid-2">
           <label>
+            How many questions
+            <select id="countModeSelect">
+              <option value="total">A total number of questions</option>
+              <option value="perVerse">A number for each verse</option>
+            </select>
+          </label>
+
+          <label id="totalCountLabel">
             Total question count
             <input id="totalCountInput" type="number" min="1" value="25" />
           </label>
@@ -128,9 +136,13 @@
             <select id="ownQuestionsSelect"></select>
           </label>
 
-          <label data-advanced>
-            Number per verse
+          <label id="perVerseLabel" data-advanced>
+            <span id="perVerseText">Number per verse</span>
             <input id="perVerseInput" type="number" min="1" value="2" />
+            <span id="perVerseHelp" class="weight-help" hidden>
+              Every verse you picked gets this many questions, mixing kinds where it can, so the quiz size follows from
+              the verses. Chapter percentages are not used.
+            </span>
           </label>
 
           <fieldset class="compact-fieldset" data-advanced>

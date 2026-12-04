@@ -96,6 +96,8 @@ export const DEFAULT_FILL_IN_BLANK = {
 export const DEFAULT_SETTINGS = {
   mode: "print",
   yearId: "current-year",
+  // "total": a set number of questions; "perVerse": the same number for every verse
+  countMode: "total",
   totalCount: 25,
   perVerse: 2,
   selectedDifficulties: [...QUESTION_DIFFICULTIES],
