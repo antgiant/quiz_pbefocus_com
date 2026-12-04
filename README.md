@@ -13,7 +13,7 @@ The app reads question files from `questions/v1` and runs without a backend, so 
 - Filter by one or more difficulty metadata values
 - Select individual verses within selected chapters
 - Human-reviewed-only filter (`validatedBy = human`)
-- Total question count target
+- Total question count target, or a number of questions for every verse (the quiz size follows from the verses)
 - Number-per-verse cap
 - Realtime generation as selections change
 - Year selector (config file based)

@@ -237,3 +237,66 @@ describe("mixing with written questions", () => {
     expect(dataService.loadNkjvChapterWithRetry).not.toHaveBeenCalled();
   });
 });
+
+describe("questions per verse", () => {
+  const written = Array.from({ length: 12 }, (_, i) => authored(i + 1, "what", "medium"));
+  const perVerseRun = (overrides, dataService, extra) =>
+    run({ countMode: "perVerse", totalCount: 3, ...overrides }, dataService, extra);
+  const countByVerse = (questions) => {
+    const counts = new Map();
+    for (const q of questions) counts.set(q.startVerse, (counts.get(q.startVerse) || 0) + 1);
+    return counts;
+  };
+
+  it("gives every verse the same number and ignores the typed total", async () => {
+    const { questions } = await perVerseRun({ perVerse: 2 });
+    expect(questions).toHaveLength(24);
+    const counts = countByVerse(questions);
+    expect(counts.size).toBe(12);
+    expect([...counts.values()].every((n) => n === 2)).toBe(true);
+  });
+
+  it("uses different kinds of question within a verse when it has them", async () => {
+    const { questions } = await perVerseRun(
+      { perVerse: 2, selectedTypes: ["short_answer", "fill_in_blank"] },
+      service({ questions: written })
+    );
+    expect(questions).toHaveLength(24);
+    for (let verse = 1; verse <= 12; verse += 1) {
+      const kinds = new Set(questions.filter((q) => q.startVerse === verse).map((q) => q.type));
+      expect(kinds.size).toBe(2);
+    }
+  });
+
+  it("gives a verse all it has when it has fewer than asked, and says so", async () => {
+    const { questions, unmet } = await perVerseRun(
+      { perVerse: 2, selectedTypes: ["short_answer"] },
+      service({ questions: written })
+    );
+    expect(questions).toHaveLength(12);
+    expect(unmet.join(" ")).toMatch(/12 verses have fewer than 2/);
+    expect(unmet.join(" ")).not.toMatch(/Requested/);
+  });
+
+  it("only covers the verses that were picked", async () => {
+    const { questions } = await perVerseRun({ perVerse: 2 }, service(), { selectedVerses: { "b:1": [2, 3, 4] } });
+    expect(questions).toHaveLength(6);
+    expect([...countByVerse(questions).keys()].sort((a, b) => a - b)).toEqual([2, 3, 4]);
+  });
+
+  it("is seeded, so the same settings give the same quiz", async () => {
+    const first = await perVerseRun({ perVerse: 2 });
+    const second = await perVerseRun({ perVerse: 2 });
+    expect(second.questions.map((q) => q.id)).toEqual(first.questions.map((q) => q.id));
+  });
+
+  it("notes that chapter percentages are not used", async () => {
+    const { unmet } = await perVerseRun({ perVerse: 1 }, service(), { chapterWeights: { "b:1": 100 } });
+    expect(unmet.join(" ")).toMatch(/Chapter percentages are ignored/);
+  });
+
+  it("leaves the total-count behaviour alone by default", async () => {
+    const { questions } = await run({ perVerse: 2, totalCount: 5 });
+    expect(questions).toHaveLength(5);
+  });
+});
