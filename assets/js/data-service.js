@@ -737,11 +737,6 @@ export class DataService {
           }
         }
 
-        // A book's intro is studied along with the book from its first chapter
-        if (lower <= 1 && availableChapters.has(0)) {
-          scopeSets[manifestBookId].add(0);
-        }
-
         // "include" limits a single chapter to some verse ranges (e.g. Ezra 8:15-36)
         const key = `${manifestBookId}:${lower}`;
         if (Array.isArray(selection.include) && lower === upper) {

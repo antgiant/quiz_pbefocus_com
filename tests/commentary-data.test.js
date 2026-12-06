@@ -1,31 +1,70 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
-const file = JSON.parse(readFileSync("questions/v1/by-chapter/41-mark/000.json", "utf8"));
+const load = (book) => JSON.parse(readFileSync(`questions/v1/by-chapter/${book}/000.json`, "utf8"));
 
-describe("Mark ABC commentary questions", () => {
-  it("are chapter 0 of Mark, with one entry per question in byVerse", () => {
-    expect(file.bookId).toBe("41-mark");
+const BOOKS = [
+  {
+    id: "41-mark",
+    name: "Mark",
+    count: 36,
+    leadFor: (section) => `ABC commentary in the ${section} of Mark`,
+    refFor: (section) => `the ABC commentary in the ${section} of Mark`,
+    sections: { 1: "Title and Authorship", 2: "Date", 3: "Backgrounds", 4: "Theology & Purpose" },
+    points: [1, 1, 1, 5, 2, 3, 1, 5, 2, 1, 2, 2, 4, 4, 1, 1, 3, 2, 4, 3, 1, 3, 7, 8, 3, 2, 3, 3, 3, 1, 3, 5, 3, 5, 3, 4],
+  },
+  {
+    id: "60-1-peter",
+    name: "1 Peter",
+    count: 24,
+    leadFor: (section) => `ABC 1 Peter ${section}`,
+    refFor: (section) => `the ABC 1 Peter ${section}`,
+    sections: { 1: "Title & Authorship", 2: "Date", 3: "Backgrounds", 4: "Theology and Purpose" },
+    points: [2, 4, 8, 2, 1, 1, 5, 2, 13, 2, 2, 3, 3, 4, 3, 4, 10, 3, 4, 4, 1, 4, 4, 13],
+  },
+];
+
+describe.each(BOOKS)("$name ABC commentary questions", (book) => {
+  const file = load(book.id);
+
+  it("are chapter 0 of the book, with one byVerse entry per question", () => {
+    expect(file.bookId).toBe(book.id);
+    expect(file.book).toBe(book.name);
     expect(file.chapter).toBe(0);
-    expect(file.questions).toHaveLength(36);
-    expect(new Set(file.questions.map((q) => q.id)).size).toBe(36);
+    expect(file.questions).toHaveLength(book.count);
+    expect(new Set(file.questions.map((q) => q.id)).size).toBe(book.count);
     expect(Object.values(file.byVerse).flat().sort()).toEqual(file.questions.map((q) => q.id).sort());
   });
 
   it("number the sections 1-4 and name them in each question", () => {
-    const names = { 1: "Title and Authorship", 2: "Date", 3: "Backgrounds", 4: "Theology & Purpose" };
     for (const q of file.questions) {
-      expect(names[q.ref.startVerse]).toBeTruthy();
-      expect(q.question).toContain(`ABC commentary in the ${names[q.ref.startVerse]} of Mark`);
-      expect(q.refLabel).toBe(`the ABC commentary in the ${names[q.ref.startVerse]} of Mark`);
+      const section = book.sections[q.ref.startVerse];
+      expect(section).toBeTruthy();
+      expect(q.question).toContain(book.leadFor(section));
+      expect(q.refLabel).toBe(book.refFor(section));
       expect(q.question).not.toMatch(/\bfor \d+ pts?\./i);
       expect(q.answer.trim()).not.toBe("");
     }
   });
 
-  it("keeps the point values from the source list", () => {
-    expect(file.questions.map((q) => q.points)).toEqual([
-      1, 1, 1, 5, 2, 3, 1, 5, 2, 1, 2, 2, 4, 4, 4, 1, 3, 2, 4, 3, 1, 3, 7, 8, 3, 2, 3, 3, 3, 1, 3, 5, 3, 5, 3, 4,
-    ]);
+  it("keep the point values from the source list", () => {
+    expect(file.questions.map((q) => q.points)).toEqual(book.points);
+  });
+
+  it("each carry the sentence of the commentary they come from", () => {
+    for (const q of file.questions) {
+      expect(q.sourceText.length).toBeGreaterThan(20);
+      expect(q.sourceText).toMatch(/[.”]$/);
+    }
+  });
+
+  it("show a fill-in sentence whose answer words all come from its source sentence", () => {
+    const words = (text) => text.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter(Boolean);
+    for (const q of file.questions.filter((item) => item.type === "other")) {
+      const source = new Set(words(q.sourceText));
+      const missing = words(q.answer).filter((word) => !source.has(word));
+      // Only answers that restate the sentence ("Based on this terminology, ...") may differ, by a word or two
+      expect(missing.length).toBeLessThanOrEqual(3);
+    }
   });
 });

@@ -420,8 +420,9 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
       continue;
     }
 
+    // A book's commentary (chapter 0) is always offered alongside its chapters, but only ticked by hand
     const chapterPool = scopeLimit
-      ? book.chapters.filter((chapter) => scopedChapterNumbers.includes(chapter.number))
+      ? book.chapters.filter((chapter) => chapter.number === 0 || scopedChapterNumbers.includes(chapter.number))
       : book.chapters;
 
     const visibleChapters = book.chapters.filter((chapter) => {

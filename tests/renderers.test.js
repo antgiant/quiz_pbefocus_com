@@ -8,9 +8,10 @@ import {
   renderInteractive,
   renderVerseText,
   renderPeopleList,
+  renderScopeSelector,
   renderTypeCheckboxes,
 } from "../assets/js/renderers.js";
-import { formatFillInBlankLead, formatVerseRef, hasVerseText, verseRuns } from "../assets/js/question-formatters.js";
+import { formatFillInBlankLead, commentaryPassage, formatVerseRef, hasVerseText, verseRuns } from "../assets/js/question-formatters.js";
 import { launchConfetti } from "../assets/js/confetti.js";
 
 const fib = (overrides = {}) => ({
@@ -401,10 +402,29 @@ describe("confetti", () => {
 });
 
 describe("commentary questions", () => {
-  it("have no Bible verse to look up, unlike generated commentary passages", () => {
+  it("show their commentary sentence instead of a Bible verse, when they have one", () => {
     const written = { bookId: "41-mark", chapter: 0, startVerse: 2, endVerse: 2 };
     expect(hasVerseText(written)).toBe(false);
+    expect(hasVerseText({ ...written, sourceText: "A sentence." })).toBe(true);
+    expect(commentaryPassage({ ...written, sourceText: "A sentence." })).toEqual([{ verse: null, text: "A sentence." }]);
+    expect(commentaryPassage(written)).toEqual([]);
+    expect(verseRuns(commentaryPassage({ sourceText: "A sentence about Peter." }), "Peter")).toEqual([
+      { text: "A sentence about ", isAnswer: false },
+      { text: "Peter", isAnswer: true },
+      { text: ".", isAnswer: false },
+    ]);
     expect(hasVerseText({ ...written, generated: true })).toBe(true);
     expect(hasVerseText({ bookId: "41-mark", chapter: 1, startVerse: 2 })).toBe(true);
+  });
+});
+
+describe("scope selector commentary", () => {
+  it("offers a book's commentary even when the season does not list it, unticked", () => {
+    const manifest = { books: [{ id: "41-mark", name: "Mark", chapters: [{ number: 0, verses: 4 }, { number: 1, verses: 5 }, { number: 2, verses: 5 }] }] };
+    renderScopeSelector(container, manifest, { "41-mark": [1] }, { scopeLimit: { "41-mark": [1, 2] } });
+    const toggles = [...container.querySelectorAll('input[data-role="chapter-toggle"]')];
+    expect(toggles.map((box) => box.dataset.chapter)).toEqual(["0", "1", "2"]);
+    expect(toggles.map((box) => box.checked)).toEqual([false, true, false]);
+    expect(container.textContent).toContain("ABC Commentary");
   });
 });

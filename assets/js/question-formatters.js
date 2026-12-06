@@ -20,11 +20,20 @@ export function formatVerseRef(question) {
   return `${question.book} ${question.chapter}:${question.startVerse}${suffix}`;
 }
 
+export function isCommentaryQuestion(question) {
+  return question.chapter === 0 && !question.generated;
+}
+
+// The sentence of the commentary a written commentary question comes from, shaped like verse text
+export function commentaryPassage(question) {
+  return question.sourceText ? [{ verse: null, text: question.sourceText }] : [];
+}
+
 // Whether the Bible text for the question's verses can be looked up and shown with its answer
 export function hasVerseText(question) {
-  // A written commentary question's "verse" is the section of the commentary it comes from
-  if (question.chapter === 0 && !question.generated) {
-    return false;
+  // A written commentary question has no Bible verse; its source is a sentence of the commentary
+  if (isCommentaryQuestion(question)) {
+    return Boolean(question.sourceText);
   }
   return Boolean(question.bookId) && Number(question.startVerse) > 0;
 }
@@ -95,7 +104,7 @@ export function cleanVerseText(text) {
 // With `classify` (word -> "matched" | "missed" | "minor", see answer-grader.js) the answer is
 // split into words, each carrying that state.
 export function verseRuns(verses, answer, classify = null) {
-  const text = verses.map((v) => `${v.verse} ${cleanVerseText(v.text)}`).join(" ");
+  const text = verses.map((v) => (v.verse ? `${v.verse} ` : "") + cleanVerseText(v.text)).join(" ");
   const needle = String(answer || "").trim();
   const index = needle ? text.toLowerCase().indexOf(needle.toLowerCase()) : -1;
   if (index < 0) {
