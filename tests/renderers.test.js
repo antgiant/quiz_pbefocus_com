@@ -10,7 +10,7 @@ import {
   renderPeopleList,
   renderTypeCheckboxes,
 } from "../assets/js/renderers.js";
-import { formatFillInBlankLead, formatVerseRef, verseRuns } from "../assets/js/question-formatters.js";
+import { formatFillInBlankLead, formatVerseRef, hasVerseText, verseRuns } from "../assets/js/question-formatters.js";
 import { launchConfetti } from "../assets/js/confetti.js";
 
 const fib = (overrides = {}) => ({
@@ -86,6 +86,7 @@ describe("answer highlighting", () => {
 describe("formatters", () => {
   it("uses a custom reference label (intros)", () => {
     expect(formatVerseRef({ refLabel: "Ruth Intro: Title" })).toBe("Ruth Intro: Title");
+    expect(formatVerseRef({ book: "Mark", chapter: 0 })).toBe("Mark ABC Commentary");
     expect(formatVerseRef({ book: "Mark", chapter: 1, startVerse: 2, endVerse: 4 })).toBe("Mark 1:2-4");
   });
 
@@ -396,5 +397,14 @@ describe("confetti", () => {
     expect(container.querySelectorAll(".confetti")).toHaveLength(5);
     window.matchMedia = () => ({ matches: true });
     expect(launchConfetti(5, container)).toBe(0);
+  });
+});
+
+describe("commentary questions", () => {
+  it("have no Bible verse to look up, unlike generated commentary passages", () => {
+    const written = { bookId: "41-mark", chapter: 0, startVerse: 2, endVerse: 2 };
+    expect(hasVerseText(written)).toBe(false);
+    expect(hasVerseText({ ...written, generated: true })).toBe(true);
+    expect(hasVerseText({ bookId: "41-mark", chapter: 1, startVerse: 2 })).toBe(true);
   });
 });

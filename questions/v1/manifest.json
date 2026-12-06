@@ -7,6 +7,13 @@
       "name": "Mark",
       "chapters": [
         {
+          "number": 0,
+          "path": "by-chapter/41-mark/000.json",
+          "verses": 4,
+          "questions": 36,
+          "hash": "cacc7a266392"
+        },
+        {
           "number": 1,
           "path": "by-chapter/41-mark/001.json",
           "verses": 45,

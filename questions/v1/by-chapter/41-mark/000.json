@@ -1,0 +1,666 @@
+{
+  "schema": "pbe.chapter.questions.v1",
+  "bookId": "41-mark",
+  "book": "Mark",
+  "chapter": 0,
+  "questions": [
+    {
+      "id": "41-000-001-001-781d3644",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC commentary in the Title and Authorship of Mark",
+      "question": "According to the ABC commentary in the Title and Authorship of Mark, what does the Greek title for Mark mean?",
+      "answer": "According to Mark",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-001-001-0b4f3553",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC commentary in the Title and Authorship of Mark",
+      "question": "According to the ABC commentary in the Title and Authorship of Mark, what language was the title for Mark written in?",
+      "answer": "Greek",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-001-001-356c2aa9",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC commentary in the Title and Authorship of Mark",
+      "question": "According to the ABC commentary in the Title and Authorship of Mark, where does the Gospel of Mark indicate who the author is?",
+      "answer": "Nowhere",
+      "type": "where",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-001-001-0c3bd019",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC commentary in the Title and Authorship of Mark",
+      "question": "According to the ABC commentary in the Title and Authorship of Mark, “The consistent ___ of early Christian leaders such as ___ and ___ is that ___ ___ wrote the book.”",
+      "answer": "“The consistent testimony of early Christian leaders such as Irenaeus and Eusebius is that John Mark wrote the book.”",
+      "type": "other",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-001-001-f1bd54ec",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC commentary in the Title and Authorship of Mark",
+      "question": "According to the ABC commentary in the Title and Authorship of Mark, which two Christian leaders were named as giving testimony that John Mark wrote the book of Mark?",
+      "answer": "Irenaeus and Eusebius",
+      "type": "who",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-002-002-6410ae5c",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC commentary in the Date of Mark",
+      "question": "According to the ABC commentary in the Date of Mark, when was the book of Mark written?",
+      "answer": "in the middle of the first century A.D.",
+      "type": "when",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-002-002-3b746abe",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC commentary in the Date of Mark",
+      "question": "True or False: According to the ABC commentary in the Date of Mark, Mark was written sometime in the late first century A.D.",
+      "answer": "False, middle of the first century A.D.",
+      "type": "true_false",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-002-002-0f6d836b",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC commentary in the Date of Mark",
+      "question": "According to the ABC commentary in the Date of Mark, what is the possible reason given for writing the Gospel of Mark, in the face of what two things, following the deaths of what two people?",
+      "answer": "as a way of encouraging the church, in the face of suffering and persecution following the deaths of Peter and Paul.",
+      "type": "list",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-002-002-a65d68db",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC commentary in the Date of Mark",
+      "question": "According to the ABC commentary in the Date of Mark, the Gospel of Mark was probably written to encourage the church in the face of suffering and persecution following the deaths of what two people?",
+      "answer": "Peter and Paul",
+      "type": "who",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-002-002-a93dc615",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC commentary in the Date of Mark",
+      "question": "True or False: According to the ABC commentary in the Date of Mark, the Gospel of Mark was probably written to encourage the church in the face of suffering and persecution following the deaths of Matthew and Peter.",
+      "answer": "False, Peter & Paul",
+      "type": "true_false",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-003-003-80f29aae",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC commentary in the Backgrounds of Mark",
+      "question": "According to the ABC commentary in the Backgrounds of Mark, at the time of Jesus, what area was part of what empire?",
+      "answer": "Judea, Roman Empire",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-003-003-6850b2a9",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC commentary in the Backgrounds of Mark",
+      "question": "According to the ABC commentary in the Backgrounds of Mark, Jesus was a what? What context did he spend almost his entire life and ministry within?",
+      "answer": "Jew, Jewish",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-003-003-c557cea2",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC commentary in the Backgrounds of Mark",
+      "question": "According to the ABC commentary in the Backgrounds of Mark, Jesus was a what? Jesus spent almost his entire what two things in what context?",
+      "answer": "Jew, life & ministry, Jewish",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-003-003-52a67ae6",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC commentary in the Backgrounds of Mark",
+      "question": "According to the ABC commentary in the Backgrounds of Mark, what were the four main sects of Judaism at the time of Jesus?",
+      "answer": "Sadducees, Pharisees, Zealots, and Essenes",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-003-003-c468c815",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC commentary in the Backgrounds of Mark",
+      "question": "According to the ABC commentary in the Backgrounds of Mark, how many main sects of Judaism were there at the time of Jesus?",
+      "answer": "4",
+      "type": "how_many",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-3582a49f",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, what is the central focus of Mark?",
+      "answer": "Jesus",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-220f9c99",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, who is the central focus of Mark, and what two concepts about them?",
+      "answer": "Jesus, who He is, where He is going",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-03ca47ce",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, what two areas did Mark focus on regarding Jesus as his central focus?",
+      "answer": "who He is, where He is going",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-967a987a",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, The ___ of Mark is a ___ mixture of ___ and ___.",
+      "answer": "The Christology of Mark is a paradoxical mixture of power and weakness.",
+      "type": "other",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-f1c0867a",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, The Christology of Mark is what kind of mixture of what two things?",
+      "answer": "paradoxical, power and weakness",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-db8572ab",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, The key for understanding the paradox of power and weakness is found in the meaning of what?",
+      "answer": "the cross",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-a4a63a66",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, The key for understanding this paradox of what two things is found in the meaning of what?",
+      "answer": "power and weakness, the cross",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-efe68b5e",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, Jesus was the powerful what? What three things can he do? What two things did He accept and why did he accept them?",
+      "answer": "Son of God; banish demons, heal any disease, raise the dead; ignominy and weakness of the cross; save humanity",
+      "type": "list",
+      "points": 7,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-6d51dd87",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, Jesus was the ___ son of God, who could banish ___, heal any ___, and ___ the ___, accepted the ___ and ___ of the cross to ___ humanity.",
+      "answer": "Jesus was the powerful son of God, who could banish demons, heal any disease, and raise the dead, accepted the ignominy and weakness of the cross to save humanity.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-72015a3d",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, when Jesus was referenced as the powerful Son of God, what three things could he do?",
+      "answer": "banish demons, heal any disease, and raise the dead",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-04c1edfe",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, when Jesus was referred to as the powerful Son of God, what two things did He accept to save humanity?",
+      "answer": "the ignominy and weakness of the cross",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-6f0402ff",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, what is at the center of the teachings on discipleship?",
+      "answer": "twelve men chosen to be apostles",
+      "type": "what",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-35adca01",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, how many men were chosen to be at the center of teaching on what? What were they chosen for?",
+      "answer": "12, discipleship, to be apostles",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-bca37b8d",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, At the center of the teaching on ___ are the ___ men chosen to be ___.",
+      "answer": "At the center of the teaching on discipleship are the twelve men chosen to be apostles.",
+      "type": "other",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-9c9ca6a2",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, though they were far from perfect, what did Jesus not do?",
+      "answer": "give up on them",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-1fa49735",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, Jesus faced evil powers that do what two things to human beings? Particularly in the confrontation with what?",
+      "answer": "enslave and oppress, demon-possessed persons",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-bbb023e2",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, It was particularly in the confrontation with ___-___ persons that ___ faced evil powers that ___ human beings and ___ them.",
+      "answer": "It was particularly in the confrontation with demon-possessed persons that Jesus faced evil powers that enslave human beings and oppress them.",
+      "type": "other",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-21aefcbd",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, where do the powers operate? What are they a part of? What does it do to human history?",
+      "answer": "darkness, controversy, transcends",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-cd1af3ff",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, The ___ operate in ___ and are part of a ___ that ___ human ___.",
+      "answer": "The powers operate in darkness and are part of a controversy that transcends human history.",
+      "type": "other",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-0f698cfe",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, what two things did Jesus do to the demons over human history? What was the result?",
+      "answer": "confronted them and overcame them, freeing humans from their power",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    },
+    {
+      "id": "41-000-004-004-dc63d6cf",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC commentary in the Theology & Purpose of Mark",
+      "question": "According to the ABC commentary in the Theology & Purpose of Mark, Jesus ___ them within human history and ___ them, ___ humans from their ___.",
+      "answer": "Jesus confronted them within human history and overcame them, freeing humans from their power.",
+      "type": "other",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-06T09:00:00-05:00",
+      "updatedOn": "2026-12-06T09:00:00-05:00"
+    }
+  ],
+  "byVerse": {
+    "1": [
+      "41-000-001-001-781d3644",
+      "41-000-001-001-0b4f3553",
+      "41-000-001-001-356c2aa9",
+      "41-000-001-001-0c3bd019",
+      "41-000-001-001-f1bd54ec"
+    ],
+    "2": [
+      "41-000-002-002-6410ae5c",
+      "41-000-002-002-3b746abe",
+      "41-000-002-002-0f6d836b",
+      "41-000-002-002-a65d68db",
+      "41-000-002-002-a93dc615"
+    ],
+    "3": [
+      "41-000-003-003-80f29aae",
+      "41-000-003-003-6850b2a9",
+      "41-000-003-003-c557cea2",
+      "41-000-003-003-52a67ae6",
+      "41-000-003-003-c468c815"
+    ],
+    "4": [
+      "41-000-004-004-3582a49f",
+      "41-000-004-004-220f9c99",
+      "41-000-004-004-03ca47ce",
+      "41-000-004-004-967a987a",
+      "41-000-004-004-f1c0867a",
+      "41-000-004-004-db8572ab",
+      "41-000-004-004-a4a63a66",
+      "41-000-004-004-efe68b5e",
+      "41-000-004-004-6d51dd87",
+      "41-000-004-004-72015a3d",
+      "41-000-004-004-04c1edfe",
+      "41-000-004-004-6f0402ff",
+      "41-000-004-004-35adca01",
+      "41-000-004-004-bca37b8d",
+      "41-000-004-004-9c9ca6a2",
+      "41-000-004-004-1fa49735",
+      "41-000-004-004-bbb023e2",
+      "41-000-004-004-21aefcbd",
+      "41-000-004-004-cd1af3ff",
+      "41-000-004-004-0f698cfe",
+      "41-000-004-004-dc63d6cf"
+    ]
+  }
+}

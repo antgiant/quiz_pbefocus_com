@@ -3,12 +3,12 @@
   "version": 1,
   "years": {
     "2011-2012": {
-      "path": "packs/2011-2012.ca53007c6a8f.json",
-      "hash": "ca53007c6a8f",
-      "chapters": 16,
-      "questions": 2440,
-      "bytes": 862579,
-      "gzipBytes": 128050
+      "path": "packs/2011-2012.c7066e9403ef.json",
+      "hash": "c7066e9403ef",
+      "chapters": 17,
+      "questions": 2476,
+      "bytes": 879542,
+      "gzipBytes": 130347
     },
     "2020-2021": {
       "path": "packs/2020-2021.b5129d7ba785.json",
@@ -19,12 +19,12 @@
       "gzipBytes": 28961
     },
     "2026-2027": {
-      "path": "packs/2026-2027.36f00130a207.json",
-      "hash": "36f00130a207",
-      "chapters": 31,
-      "questions": 3486,
-      "bytes": 1230533,
-      "gzipBytes": 175375
+      "path": "packs/2026-2027.33a790c5db1c.json",
+      "hash": "33a790c5db1c",
+      "chapters": 32,
+      "questions": 3522,
+      "bytes": 1247496,
+      "gzipBytes": 177726
     }
   }
 }

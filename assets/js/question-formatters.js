@@ -1,3 +1,4 @@
+import { COMMENTARY_LABEL } from "./constants.js";
 // The person's own questions may have no reference ("" then), or only a chapter
 export function formatVerseRef(question) {
   if (question.refLabel) {
@@ -7,7 +8,7 @@ export function formatVerseRef(question) {
     return "";
   }
   if (question.chapter === 0) {
-    return `${question.book} Intro`;
+    return `${question.book} ${COMMENTARY_LABEL}`;
   }
   if (!(Number(question.startVerse) > 0)) {
     return `${question.book} ${question.chapter}`;
@@ -21,6 +22,10 @@ export function formatVerseRef(question) {
 
 // Whether the Bible text for the question's verses can be looked up and shown with its answer
 export function hasVerseText(question) {
+  // A written commentary question's "verse" is the section of the commentary it comes from
+  if (question.chapter === 0 && !question.generated) {
+    return false;
+  }
   return Boolean(question.bookId) && Number(question.startVerse) > 0;
 }
 

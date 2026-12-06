@@ -1,4 +1,4 @@
-import { QUESTION_TYPE_GROUPS } from "./constants.js";
+import { COMMENTARY_LABEL, QUESTION_TYPE_GROUPS } from "./constants.js";
 import {
   formatFillInBlankLead,
   formatInteractiveAnswer,
@@ -477,7 +477,7 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
       chapterToggle.checked = selectedChapters.includes(chapter.number);
       const chapterNumber = document.createElement("span");
       chapterNumber.className = "chapter-number";
-      chapterNumber.textContent = chapter.number === 0 ? "Intro" : `Chapter ${chapter.number}`;
+      chapterNumber.textContent = chapter.number === 0 ? COMMENTARY_LABEL : `Chapter ${chapter.number}`;
       chapterLabel.append(chapterToggle, chapterNumber);
 
       const weightLabel = document.createElement("label");
@@ -495,7 +495,7 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
       weightInput.dataset.chapter = String(chapter.number);
       weightInput.setAttribute(
         "aria-label",
-        `${book.name} ${chapter.number === 0 ? "intro" : `chapter ${chapter.number}`} percent of questions`
+        `${book.name} ${chapter.number === 0 ? COMMENTARY_LABEL : `chapter ${chapter.number}`} percent of questions`
       );
       weightInput.disabled = !chapterToggle.checked;
       const savedWeight = chapterWeights[chapterKey(book.id, chapter.number)];

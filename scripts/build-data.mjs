@@ -108,6 +108,10 @@ export function resolvePracticeYear(selections, manifest) {
         picked.set(`${bookId}:${number}`, { bookId, number });
       }
     }
+    // A book's commentary (chapter 0) is studied along with the book from its first chapter
+    if (Math.min(start, end) <= 1 && chaptersByBook.get(bookId).has(0)) {
+      picked.set(`${bookId}:0`, { bookId, number: 0 });
+    }
   }
   return [...picked.values()];
 }
