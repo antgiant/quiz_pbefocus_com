@@ -1,3 +1,6 @@
+// What a book's commentary ("chapter 0") is called wherever it is listed or referred to
+export const COMMENTARY_LABEL = "ABC Commentary";
+
 export const QUESTION_TYPES = [
   "who",
   "what",

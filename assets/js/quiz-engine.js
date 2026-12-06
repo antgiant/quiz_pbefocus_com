@@ -1,4 +1,4 @@
-import { DEFAULT_FILL_IN_BLANK, QUESTION_DIFFICULTIES, QUESTION_TYPE_GROUP_IDS, questionTypeGroupId } from "./constants.js";
+import { COMMENTARY_LABEL, DEFAULT_FILL_IN_BLANK, QUESTION_DIFFICULTIES, QUESTION_TYPE_GROUP_IDS, questionTypeGroupId } from "./constants.js";
 import {
   buildBlankedVerse,
   buildTfidfContext,
@@ -337,7 +337,7 @@ function fillInBlankCandidates({ pair, verses, bookName, selectedVerseSets, diff
       chapter: pair.chapter,
       startVerse: Number(verse.verse),
       endVerse: Number(verse.verse),
-      refLabel: pair.chapter === 0 ? `${bookName} Intro: ${verse.label}` : undefined,
+      refLabel: pair.chapter === 0 ? `${bookName} ${COMMENTARY_LABEL}: ${verse.label}` : undefined,
       difficulty,
       points: count,
       blankCount: count,
@@ -518,7 +518,7 @@ export async function generateQuestions({
         done += 1;
         onProgress?.({ done, total: chapterPairs.length });
         if (!verses.length) {
-          failed.push(`${dataService.bookName(pair.bookId)} ${pair.chapter || "Intro"}`);
+          failed.push(`${dataService.bookName(pair.bookId)} ${pair.chapter || COMMENTARY_LABEL}`);
         }
         return verses;
       })

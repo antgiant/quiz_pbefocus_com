@@ -163,7 +163,7 @@ describe("generated fill-in-the-blank", () => {
       service({ chapterVerses: intro }),
       { selectedScope: { b: [0] } }
     );
-    expect(questions[0].question).toMatch(/^According to Book Intro: Title, fill in/);
+    expect(questions[0].question).toMatch(/^According to Book ABC Commentary: Title, fill in/);
   });
 
   it("re-blanks the same verses with new words", async () => {

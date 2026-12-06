@@ -1609,7 +1609,9 @@ function evaluateAnswer(question, answer) {
   const expected = normalizeText(question.answer);
 
   if (question.type === "true_false") {
-    return typed === expected;
+    // An answer may carry its correction ("False, middle of the first century"): the verdict is the first word
+    const verdict = (text) => text.match(/^(true|false)\b/)?.[1] ?? text;
+    return verdict(typed) === verdict(expected);
   }
 
   if (question.type === "how_many") {

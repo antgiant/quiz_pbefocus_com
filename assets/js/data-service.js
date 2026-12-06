@@ -674,8 +674,12 @@ export class DataService {
       }
 
       this.introByBookId.set(book.id, commentary);
-      if (!book.chapters.some((chapter) => chapter.number === 0)) {
+      const existing = book.chapters.find((chapter) => chapter.number === 0);
+      if (!existing) {
         book.chapters.unshift({ number: 0, path: null, verses: partCount, questions: 0, intro: true });
+      } else {
+        // Written commentary questions already made this chapter; its text adds passages to it
+        existing.verses = Math.max(Number(existing.verses) || 0, partCount);
       }
     }
   }

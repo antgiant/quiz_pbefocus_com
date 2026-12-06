@@ -86,6 +86,15 @@ describe("year packs", () => {
     ]);
   });
 
+  it("adds a book's commentary (chapter 0) when the selection starts at its first chapter", () => {
+    const withCommentary = buildManifest([...CHAPTERS, chapter("41-mark", 0, [1, 2])], null, PRACTICE_BOOKS);
+    const keys = (selections) =>
+      resolvePracticeYear(selections, withCommentary).map((item) => `${item.bookId}:${item.number}`);
+
+    expect(keys([{ bookKey: "mark", start: 1, end: 2 }])).toEqual(["41-mark:1", "41-mark:2", "41-mark:0"]);
+    expect(keys([{ bookKey: "mark", start: 2, end: 2 }])).toEqual(["41-mark:2"]);
+  });
+
   it("packs only years that have data and indexes them by hash", () => {
     const packs = buildYearPacks({
       practiceYears: {
