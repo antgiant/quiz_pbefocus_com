@@ -8,6 +8,7 @@ import {
   renderInteractive,
   renderVerseText,
   renderPeopleList,
+  renderScopeSelector,
   renderTypeCheckboxes,
 } from "../assets/js/renderers.js";
 import { formatFillInBlankLead, commentaryPassage, formatVerseRef, hasVerseText, verseRuns } from "../assets/js/question-formatters.js";
@@ -414,5 +415,16 @@ describe("commentary questions", () => {
     ]);
     expect(hasVerseText({ ...written, generated: true })).toBe(true);
     expect(hasVerseText({ bookId: "41-mark", chapter: 1, startVerse: 2 })).toBe(true);
+  });
+});
+
+describe("scope selector commentary", () => {
+  it("offers a book's commentary even when the season does not list it, unticked", () => {
+    const manifest = { books: [{ id: "41-mark", name: "Mark", chapters: [{ number: 0, verses: 4 }, { number: 1, verses: 5 }, { number: 2, verses: 5 }] }] };
+    renderScopeSelector(container, manifest, { "41-mark": [1] }, { scopeLimit: { "41-mark": [1, 2] } });
+    const toggles = [...container.querySelectorAll('input[data-role="chapter-toggle"]')];
+    expect(toggles.map((box) => box.dataset.chapter)).toEqual(["0", "1", "2"]);
+    expect(toggles.map((box) => box.checked)).toEqual([false, true, false]);
+    expect(container.textContent).toContain("ABC Commentary");
   });
 });

@@ -1,0 +1,474 @@
+{
+  "schema": "pbe.chapter.questions.v1",
+  "bookId": "60-1-peter",
+  "book": "1 Peter",
+  "chapter": 0,
+  "questions": [
+    {
+      "id": "60-000-001-001-981c0aa4",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 Peter Title & Authorship",
+      "question": "According to the ABC 1 Peter Title & Authorship, what are the two named earliest extant titles given to this epistle?",
+      "answer": "Epistle of Peter A and of Peter A",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "The earliest extant titles given to this epistle are simply “Epistle of Peter A” and “of Peter A.”"
+    },
+    {
+      "id": "60-000-001-001-018101f5",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 Peter Title & Authorship",
+      "question": "According to the ABC 1 Peter Title & Authorship, what four ways did the author identify himself as?",
+      "answer": "Peter, an apostle of Jesus Christ, an elder, and a witness of the sufferings of Christ",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "The author identifies himself as Peter, an apostle of Jesus Christ, an “elder,” and a witness of the sufferings of Christ."
+    },
+    {
+      "id": "60-000-001-001-c7d25a51",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 Peter Title & Authorship",
+      "question": "According to the ABC 1 Peter Title & Authorship, The author identifies himself as ___, an apostle of ___ ___, an “___,” and a ___ of the ___ of ___.",
+      "answer": "The author identifies himself as Peter, an apostle of Jesus Christ, an “elder,” and a witness of the sufferings of Christ.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "The author identifies himself as Peter, an apostle of Jesus Christ, an “elder,” and a witness of the sufferings of Christ."
+    },
+    {
+      "id": "60-000-002-002-64870b3a",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 1 Peter Date",
+      "question": "According to the ABC 1 Peter Date, The letter was written before what? Which was when?",
+      "answer": "Peter’s death, A.D. 60s",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "The letter was written before Peter’s death, likely in the early A.D. 60s."
+    },
+    {
+      "id": "60-000-002-002-ffcd4995",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 1 Peter Date",
+      "question": "According to the ABC 1 Peter Date, The letter was written before what?",
+      "answer": "Peter’s death",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "The letter was written before Peter’s death, likely in the early A.D. 60s."
+    },
+    {
+      "id": "60-000-002-002-9041f1e9",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 1 Peter Date",
+      "question": "According to the ABC 1 Peter Date, This letter was likely written in the early when?",
+      "answer": "A.D. 60s",
+      "type": "when",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "The letter was written before Peter’s death, likely in the early A.D. 60s."
+    },
+    {
+      "id": "60-000-003-003-fd47f123",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 1 Peter Backgrounds",
+      "question": "According to the ABC 1 Peter Backgrounds, Who was the letter written to? Where were they from? What was the letter trying to do to the church, and in the face of what two things?",
+      "answer": "Believers, Asia Minor, strengthen, opposition and suffering",
+      "type": "list",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "Written to believers scattered across Asia Minor, Peter’s letter sought to strengthen the church in the face of opposition and suffering, reminding them that they were standing in the “grace of God” (1 Peter 5:12) and that, though society might reject them, God had chosen them as His special people."
+    },
+    {
+      "id": "60-000-003-003-9ba22c4b",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 1 Peter Backgrounds",
+      "question": "According to the ABC 1 Peter Backgrounds, Peter’s letter was reminding them that they were what, and that though society might reject them, God had done what?",
+      "answer": "Standing in the grace of God, chosen them as His special people",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "Written to believers scattered across Asia Minor, Peter’s letter sought to strengthen the church in the face of opposition and suffering, reminding them that they were standing in the “grace of God” (1 Peter 5:12) and that, though society might reject them, God had chosen them as His special people."
+    },
+    {
+      "id": "60-000-003-003-5f1136a8",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 1 Peter Backgrounds",
+      "question": "According to the ABC 1 Peter Backgrounds, Written to ___ scattered across ___ ___, Peter’s letter sought to ___ the ___ in the face of ___ and ___, reminding them that they were ___ in the “___ of ___” and that, though society might ___ them, God had ___ them as His ___ ___.",
+      "answer": "Written to believers scattered across Asia Minor, Peter’s letter sought to strengthen the church in the face of opposition and suffering, reminding them that they were standing in the “grace of God” and that, though society might reject them, God had chosen them as His special people.",
+      "type": "other",
+      "points": 13,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "Written to believers scattered across Asia Minor, Peter’s letter sought to strengthen the church in the face of opposition and suffering, reminding them that they were standing in the “grace of God” (1 Peter 5:12) and that, though society might reject them, God had chosen them as His special people."
+    },
+    {
+      "id": "60-000-004-004-0324c4d6",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, What two ways were one of the foundational themes of 1 Peter identified?",
+      "answer": "Foreign pilgrims and exiles",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "One of the foundational themes of 1 Peter is the identification of the people of God as foreign pilgrims and exiles."
+    },
+    {
+      "id": "60-000-004-004-8e708827",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, On the basis of what did many early commentators assume Peter’s audience to be what?",
+      "answer": "Terminology, Jewish Christians",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "On the basis of this terminology, many early commentators assumed that Peter’s audience was comprised of Jewish Christians."
+    },
+    {
+      "id": "60-000-004-004-ac2c4b67",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, On the basis of this ___, many early commentators assumed that Peter’s audience was comprised of ___ ___.",
+      "answer": "Based on this terminology, many early commentators assumed that Peter’s audience was comprised of Jewish Christians.",
+      "type": "other",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "On the basis of this terminology, many early commentators assumed that Peter’s audience was comprised of Jewish Christians."
+    },
+    {
+      "id": "60-000-004-004-a059f6cb",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, Peter was clearly writing to who? Who had been redeemed from what, that they inherited from what?",
+      "answer": "Gentiles, hedonistic lifestyle, ancestors",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "But Peter was clearly writing to Gentiles who had been redeemed from the hedonistic lifestyle they had inherited from their ancestors."
+    },
+    {
+      "id": "60-000-004-004-cc89eeb1",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, But Peter was clearly writing to ___ who had been ___ from the ___ lifestyle they had inherited from their ___.",
+      "answer": "But Peter was clearly writing to Gentiles who had been redeemed from the hedonistic lifestyle they had inherited from their ancestors.",
+      "type": "other",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "But Peter was clearly writing to Gentiles who had been redeemed from the hedonistic lifestyle they had inherited from their ancestors."
+    },
+    {
+      "id": "60-000-004-004-d353d52e",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, What two things were the Gentile converts to do regarding their identity? What was their new identity?",
+      "answer": "Recognize and embrace, the people of God",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "In an attempt to help these Gentile converts recognize and embrace their identity as the people of God, Peter’s epistle applies terminology associated with Israel to the Christian communities scattered across Asia Minor."
+    },
+    {
+      "id": "60-000-004-004-b863fc27",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, To help these Gentile converts recognize and embrace their identity as the people of God, Peter’s epistle applies what associated with what from where?",
+      "answer": "Terminology, Israel, Christian communities, Asia Minor",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "In an attempt to help these Gentile converts recognize and embrace their identity as the people of God, Peter’s epistle applies terminology associated with Israel to the Christian communities scattered across Asia Minor."
+    },
+    {
+      "id": "60-000-004-004-ed8ef3dd",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, In an attempt to help these ___ converts ___ and ___ their ___ as the people of ___, Peter’s epistle applies ___ associated with ___ to the ___ communities scattered across ___ ___.",
+      "answer": "In an attempt to help these Gentile converts recognize and embrace their identity as the people of God, Peter’s epistle applies terminology associated with Israel to the Christian communities scattered across Asia Minor.",
+      "type": "other",
+      "points": 10,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "In an attempt to help these Gentile converts recognize and embrace their identity as the people of God, Peter’s epistle applies terminology associated with Israel to the Christian communities scattered across Asia Minor."
+    },
+    {
+      "id": "60-000-004-004-5dc479a8",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, Peter wanted the Gentile converts to know that they were part of what? Though in the world they were called to do what as what?",
+      "answer": "God’s covenant family, stand apart, God’s chosen people",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "He wanted them to know that they were part of God’s covenant family, though in the world they were called to stand apart as God’s chosen people."
+    },
+    {
+      "id": "60-000-004-004-21dfda6d",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, He wanted them to know that they were part of God’s ___ ___, though in the ___ they were called to ___ ___ as God’s ___ ___.",
+      "answer": "He wanted them to know that they were part of God’s covenant family, though in the world they were called to stand apart as God’s chosen people.",
+      "type": "other",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "He wanted them to know that they were part of God’s covenant family, though in the world they were called to stand apart as God’s chosen people."
+    },
+    {
+      "id": "60-000-004-004-ec17ca7b",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, Peter set forth a pattern of what two things that is to be the expected pattern of life of Christians in this world as they await His return by identifying Christ as what two things?",
+      "answer": "Worldly rejection and divine vindication, Suffering Servant of Isaiah and Cornerstone rejected by human builders",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "It is through the identification of Christ as both the Suffering Servant of Isaiah and the Cornerstone rejected by human builders that Peter set forth the pattern of worldly rejection and divine vindication that is to be the expected pattern of the life of Christians in this world as they await His return."
+    },
+    {
+      "id": "60-000-004-004-8ff04104",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, Christ is identified as the Suffering Servant of what prophet?",
+      "answer": "Isaiah",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "It is through the identification of Christ as both the Suffering Servant of Isaiah and the Cornerstone rejected by human builders that Peter set forth the pattern of worldly rejection and divine vindication that is to be the expected pattern of the life of Christians in this world as they await His return."
+    },
+    {
+      "id": "60-000-004-004-a4b8e072",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, Christ is identified as the what of what prophet and the what rejected by who?",
+      "answer": "Suffering Servant, Isaiah, Cornerstone, human builders",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "It is through the identification of Christ as both the Suffering Servant of Isaiah and the Cornerstone rejected by human builders that Peter set forth the pattern of worldly rejection and divine vindication that is to be the expected pattern of the life of Christians in this world as they await His return."
+    },
+    {
+      "id": "60-000-004-004-6b42e96c",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, Peter set forth a pattern of what kind of rejection and what kind of vindication that is to be the expected pattern of the life of who in this world as they await for what?",
+      "answer": "Worldly, divine, Christians, His return",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "It is through the identification of Christ as both the Suffering Servant of Isaiah and the Cornerstone rejected by human builders that Peter set forth the pattern of worldly rejection and divine vindication that is to be the expected pattern of the life of Christians in this world as they await His return."
+    },
+    {
+      "id": "60-000-004-004-5dc3e8d6",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 Peter Theology and Purpose",
+      "question": "According to the ABC 1 Peter Theology and Purpose, It is through the identification of Christ as both the ___ ___ of ___ and the ___ ___ by human ___ that Peter set forth the pattern of ___ ___ and ___ ___ that is to be the expected pattern of the life of ___ in this ___ as they await His ___.",
+      "answer": "It is through the identification of Christ as both the Suffering Servant of Isaiah and the Cornerstone rejected by human builders that Peter set forth the pattern of worldly rejection and divine vindication that is to be the expected pattern of the life of Christians in this world as they await His return.",
+      "type": "other",
+      "points": 13,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-07T09:00:00-05:00",
+      "updatedOn": "2026-12-07T09:00:00-05:00",
+      "sourceText": "It is through the identification of Christ as both the Suffering Servant of Isaiah and the Cornerstone rejected by human builders that Peter set forth the pattern of worldly rejection and divine vindication that is to be the expected pattern of the life of Christians in this world as they await His return."
+    }
+  ],
+  "byVerse": {
+    "1": [
+      "60-000-001-001-981c0aa4",
+      "60-000-001-001-018101f5",
+      "60-000-001-001-c7d25a51"
+    ],
+    "2": [
+      "60-000-002-002-64870b3a",
+      "60-000-002-002-ffcd4995",
+      "60-000-002-002-9041f1e9"
+    ],
+    "3": [
+      "60-000-003-003-fd47f123",
+      "60-000-003-003-9ba22c4b",
+      "60-000-003-003-5f1136a8"
+    ],
+    "4": [
+      "60-000-004-004-0324c4d6",
+      "60-000-004-004-8e708827",
+      "60-000-004-004-ac2c4b67",
+      "60-000-004-004-a059f6cb",
+      "60-000-004-004-cc89eeb1",
+      "60-000-004-004-d353d52e",
+      "60-000-004-004-b863fc27",
+      "60-000-004-004-ed8ef3dd",
+      "60-000-004-004-5dc479a8",
+      "60-000-004-004-21dfda6d",
+      "60-000-004-004-ec17ca7b",
+      "60-000-004-004-8ff04104",
+      "60-000-004-004-a4b8e072",
+      "60-000-004-004-6b42e96c",
+      "60-000-004-004-5dc3e8d6"
+    ]
+  }
+}

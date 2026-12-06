@@ -11,7 +11,7 @@
           "path": "by-chapter/41-mark/000.json",
           "verses": 4,
           "questions": 36,
-          "hash": "5f9eef0c516b"
+          "hash": "35043f3130ab"
         },
         {
           "number": 1,
@@ -131,6 +131,13 @@
       "id": "60-1-peter",
       "name": "1 Peter",
       "chapters": [
+        {
+          "number": 0,
+          "path": "by-chapter/60-1-peter/000.json",
+          "verses": 4,
+          "questions": 24,
+          "hash": "de42ca4f2386"
+        },
         {
           "number": 1,
           "path": "by-chapter/60-1-peter/001.json",

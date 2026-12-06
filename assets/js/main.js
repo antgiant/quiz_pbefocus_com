@@ -649,8 +649,8 @@ async function buildAvailabilityMap(settings) {
 
   await Promise.all(
     appState.manifest.books.flatMap((book) =>
-      // The selector only lists the season's chapters, so only those need checking
-      book.chapters.filter((chapter) => yearScope[book.id]?.includes(chapter.number)).map(async (chapter) => {
+      // The selector lists the season's chapters and the book's commentary, so only those need checking
+      book.chapters.filter((chapter) => chapter.number === 0 || yearScope[book.id]?.includes(chapter.number)).map(async (chapter) => {
         let chapterQuestions = [];
         try {
           chapterQuestions = await dataService.loadChapter(book.id, chapter.number);
