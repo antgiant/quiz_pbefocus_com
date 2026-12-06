@@ -20,7 +20,7 @@ const BOOKS = [
     leadFor: (section) => `ABC 1 Peter ${section}`,
     refFor: (section) => `the ABC 1 Peter ${section}`,
     sections: { 1: "Title & Authorship", 2: "Date", 3: "Backgrounds", 4: "Theology and Purpose" },
-    points: [2, 4, 8, 2, 1, 1, 5, 2, 13, 2, 2, 3, 3, 4, 3, 4, 10, 3, 4, 4, 1, 4, 4, 13],
+    points: [2, 4, 7, 2, 1, 1, 5, 2, 14, 2, 2, 3, 3, 4, 3, 4, 10, 3, 7, 4, 1, 4, 4, 13],
   },
 ];
 
@@ -49,6 +49,14 @@ describe.each(BOOKS)("$name ABC commentary questions", (book) => {
 
   it("keep the point values from the source list", () => {
     expect(file.questions.map((q) => q.points)).toEqual(book.points);
+  });
+
+  it("give a fill-in-the-blank question one point per blank", () => {
+    const blanked = file.questions.filter((q) => /_{3,}/.test(q.question));
+    expect(blanked.length).toBeGreaterThan(0);
+    for (const q of blanked) {
+      expect(q.points).toBe(q.question.match(/_{3,}/g).length);
+    }
   });
 
   it("each carry the sentence of the commentary they come from", () => {
