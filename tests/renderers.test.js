@@ -10,7 +10,7 @@ import {
   renderPeopleList,
   renderTypeCheckboxes,
 } from "../assets/js/renderers.js";
-import { formatFillInBlankLead, formatVerseRef, hasVerseText, verseRuns } from "../assets/js/question-formatters.js";
+import { formatFillInBlankLead, commentaryPassage, formatVerseRef, hasVerseText, verseRuns } from "../assets/js/question-formatters.js";
 import { launchConfetti } from "../assets/js/confetti.js";
 
 const fib = (overrides = {}) => ({
@@ -401,9 +401,17 @@ describe("confetti", () => {
 });
 
 describe("commentary questions", () => {
-  it("have no Bible verse to look up, unlike generated commentary passages", () => {
+  it("show their commentary sentence instead of a Bible verse, when they have one", () => {
     const written = { bookId: "41-mark", chapter: 0, startVerse: 2, endVerse: 2 };
     expect(hasVerseText(written)).toBe(false);
+    expect(hasVerseText({ ...written, sourceText: "A sentence." })).toBe(true);
+    expect(commentaryPassage({ ...written, sourceText: "A sentence." })).toEqual([{ verse: null, text: "A sentence." }]);
+    expect(commentaryPassage(written)).toEqual([]);
+    expect(verseRuns(commentaryPassage({ sourceText: "A sentence about Peter." }), "Peter")).toEqual([
+      { text: "A sentence about ", isAnswer: false },
+      { text: "Peter", isAnswer: true },
+      { text: ".", isAnswer: false },
+    ]);
     expect(hasVerseText({ ...written, generated: true })).toBe(true);
     expect(hasVerseText({ bookId: "41-mark", chapter: 1, startVerse: 2 })).toBe(true);
   });

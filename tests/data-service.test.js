@@ -109,7 +109,8 @@ describe("intro chapters and year scopes", () => {
     const year = configs[0];
     const ruthId = doc.books.find((book) => book.name === "Ruth").id;
     const ezraId = doc.books.find((book) => book.name === "Ezra").id;
-    expect(year.scope[ruthId]).toEqual([0, 1, 2, 3, 4]);
+    // A book's commentary (chapter 0) is never ticked for a year; it is picked by hand
+    expect(year.scope[ruthId]).toEqual([1, 2, 3, 4]);
     expect(year.scope[ezraId]).toEqual([8, 10]);
     expect(year.verses).toEqual({ [`${ezraId}:8`]: [15, 16, 17, 20, 21] });
   });

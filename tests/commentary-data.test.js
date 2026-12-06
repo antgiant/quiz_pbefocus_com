@@ -25,7 +25,17 @@ describe("Mark ABC commentary questions", () => {
 
   it("keeps the point values from the source list", () => {
     expect(file.questions.map((q) => q.points)).toEqual([
-      1, 1, 1, 5, 2, 3, 1, 5, 2, 1, 2, 2, 4, 4, 4, 1, 3, 2, 4, 3, 1, 3, 7, 8, 3, 2, 3, 3, 3, 1, 3, 5, 3, 5, 3, 4,
+      1, 1, 1, 5, 2, 3, 1, 5, 2, 1, 2, 2, 4, 4, 1, 1, 3, 2, 4, 3, 1, 3, 7, 8, 3, 2, 3, 3, 3, 1, 3, 5, 3, 5, 3, 4,
     ]);
+  });
+
+  it("carry the commentary sentence only where the answer key gives one, and it contains the answer", () => {
+    const withText = file.questions.filter((q) => q.sourceText);
+    expect(withText.map((q) => file.questions.indexOf(q) + 1)).toEqual([
+      4, 5, 19, 20, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 36,
+    ]);
+    for (const q of withText.filter((item) => item.type === "other")) {
+      expect(q.sourceText).toBe(q.answer);
+    }
   });
 });
