@@ -31,6 +31,15 @@ const BOOKS = [
     sections: { 1: "Title and Authorship", 2: "Date", 3: "Backgrounds", 4: "Theology and Purpose" },
     points: [1, 1, 3, 1, 1, 2, 1, 1, 1, 5, 5, 1, 1, 2, 12, 2, 1, 1, 1, 1, 8, 2, 2, 1, 9, 3, 8, 3, 8, 7, 2, 6, 5, 9, 3, 9],
   },
+  {
+    id: "62-1-john",
+    name: "1 John",
+    count: 57,
+    leadFor: (section) => `ABC 1 John ${section}`,
+    refFor: (section) => `the ABC 1 John ${section}`,
+    sections: { 1: "Title and Authorship", 2: "Date", 3: "Backgrounds", 4: "Theology and Purpose" },
+    points: [1, 1, 2, 2, 6, 2, 2, 3, 7, 1, 1, 2, 6, 1, 4, 4, 11, 3, 7, 2, 1, 1, 4, 3, 1, 7, 1, 1, 7, 5, 3, 1, 2, 2, 6, 3, 4, 2, 8, 3, 3, 1, 8, 4, 2, 3, 2, 11, 2, 2, 4, 7, 4, 2, 1, 1, 8],
+  },
 ];
 
 describe.each(BOOKS)("$name ABC commentary questions", (book) => {
