@@ -3,6 +3,12 @@
   "bookId": "41-mark",
   "book": "Mark",
   "chapter": 0,
+  "sections": [
+    "Title and Authorship",
+    "Date",
+    "Backgrounds",
+    "Theology and Purpose"
+  ],
   "questions": [
     {
       "id": "41-000-001-001-781d3644",

@@ -40,6 +40,15 @@ const BOOKS = [
     sections: { 1: "Title and Authorship", 2: "Date", 3: "Backgrounds", 4: "Theology and Purpose" },
     points: [1, 1, 2, 2, 6, 2, 2, 3, 7, 1, 1, 2, 6, 1, 4, 4, 11, 3, 7, 2, 1, 1, 4, 3, 1, 7, 1, 1, 7, 5, 3, 1, 2, 2, 6, 3, 4, 2, 8, 3, 3, 1, 8, 4, 2, 3, 2, 11, 2, 2, 4, 7, 4, 2, 1, 1, 8],
   },
+  {
+    id: "63-2-john",
+    name: "2 John",
+    count: 52,
+    leadFor: (section) => `ABC 2 John ${section}`,
+    refFor: (section) => `the ABC 2 John ${section}`,
+    sections: { 1: "Title and Authorship", 2: "Date", 3: "Backgrounds", 4: "Theology and Purpose" },
+    points: [1, 2, 5, 1, 3, 3, 1, 1, 2, 1, 2, 3, 3, 7, 2, 1, 1, 4, 3, 1, 7, 1, 1, 7, 5, 3, 1, 2, 2, 6, 3, 4, 2, 8, 3, 3, 1, 8, 4, 2, 3, 2, 11, 2, 2, 4, 7, 4, 2, 1, 1, 8],
+  },
 ];
 
 describe.each(BOOKS)("$name ABC commentary questions", (book) => {
@@ -92,5 +101,19 @@ describe.each(BOOKS)("$name ABC commentary questions", (book) => {
       // Only answers that restate the sentence ("Based on this terminology, ...") may differ, by a word or two
       expect(missing.length).toBeLessThanOrEqual(3);
     }
+  });
+});
+
+describe("2 John theology questions", () => {
+  it("are 1 John's, since the two commentaries share that section word for word", () => {
+    const theology = (id) => load(id).questions.filter((q) => q.ref.startVerse === 4);
+    const first = theology("62-1-john");
+    const second = theology("63-2-john");
+    expect(second).toHaveLength(first.length);
+    second.forEach((q, i) => {
+      expect(q.question).toBe(first[i].question.replace("1 John Theology", "2 John Theology"));
+      expect(q.answer).toBe(first[i].answer);
+      expect(q.points).toBe(first[i].points);
+    });
   });
 });

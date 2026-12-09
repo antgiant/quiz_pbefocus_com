@@ -1049,23 +1049,28 @@ function updateChapterVerseSummary(bookId, chapter) {
     return;
   }
 
+  // A commentary lists named sections where a chapter lists verse numbers
+  const named = Boolean(verseToggles[0].dataset.label);
+  const unit = named ? "Sections" : "Verses";
   const totalVerses = Number(verseToggles[0].dataset.totalVerses || verseToggles.length);
-  const checkedVerses = verseToggles
-    .filter((verseToggle) => verseToggle.checked)
+  const checked = verseToggles.filter((verseToggle) => verseToggle.checked);
+  const checkedVerses = checked
     .map((verseToggle) => Number(verseToggle.dataset.verse))
     .filter((verse) => Number.isInteger(verse));
 
   if (checkedVerses.length === 0) {
-    summaryNode.textContent = "Verses: No verses";
+    summaryNode.textContent = named ? "Sections: None" : "Verses: No verses";
     return;
   }
 
   if (checkedVerses.length === totalVerses) {
-    summaryNode.textContent = "Verses: All verses";
+    summaryNode.textContent = named ? "Sections: All" : "Verses: All verses";
     return;
   }
 
-  summaryNode.textContent = `Verses: v${formatNumberRanges(checkedVerses)}`;
+  summaryNode.textContent = named
+    ? `Sections: ${checked.map((verseToggle) => verseToggle.dataset.label).join(", ")}`
+    : `Verses: v${formatNumberRanges(checkedVerses)}`;
 }
 
 function getChapterVerseControls(bookId, chapter) {
