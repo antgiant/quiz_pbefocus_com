@@ -180,6 +180,13 @@
       "name": "2 Peter",
       "chapters": [
         {
+          "number": 0,
+          "path": "by-chapter/61-2-peter/000.json",
+          "verses": 4,
+          "questions": 36,
+          "hash": "84cf9ccad493"
+        },
+        {
           "number": 1,
           "path": "by-chapter/61-2-peter/001.json",
           "verses": 21,

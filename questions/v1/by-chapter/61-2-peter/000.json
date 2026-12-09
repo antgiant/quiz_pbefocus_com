@@ -1,0 +1,702 @@
+{
+  "schema": "pbe.chapter.questions.v1",
+  "bookId": "61-2-peter",
+  "book": "2 Peter",
+  "chapter": 0,
+  "questions": [
+    {
+      "id": "61-000-001-001-85eec5fd",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 2 Peter Title and Authorship",
+      "question": "According to the ABC 2 Peter Title and Authorship, The earliest copy of this letter bears what title?",
+      "answer": "The Second Epistle of Peter",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "The earliest copy of this letter bears the title “The Second Epistle of Peter.”"
+    },
+    {
+      "id": "61-000-001-001-1436a766",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 2 Peter Title and Authorship",
+      "question": "According to the ABC 2 Peter Title and Authorship, The opening words identify who as the author? Be specific.",
+      "answer": "Simon Peter",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "The opening words of the letter identify the Apostle Simon Peter as its author."
+    },
+    {
+      "id": "61-000-001-001-241f9707",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 2 Peter Title and Authorship",
+      "question": "According to the ABC 2 Peter Title and Authorship, What is the exact name given to the author of this letter? What title do they give him? What part of the letter identifies the author?",
+      "answer": "Simon Peter, Apostle, opening words",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "The opening words of the letter identify the Apostle Simon Peter as its author."
+    },
+    {
+      "id": "61-000-002-002-be8d7b96",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 2 Peter Date",
+      "question": "According to the ABC 2 Peter Date, What verse reference is given that suggests it was probably written near the end of Peter’s life?",
+      "answer": "2 Peter 1:14",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Second Peter 1:14 suggests that it was probably written near the end of Peter’s life."
+    },
+    {
+      "id": "61-000-002-002-07f94e64",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 2 Peter Date",
+      "question": "According to the ABC 2 Peter Date, When was the letter probably written relative to Peter’s life?",
+      "answer": "Near the end",
+      "type": "when",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Second Peter 1:14 suggests that it was probably written near the end of Peter’s life."
+    },
+    {
+      "id": "61-000-002-002-fed412a7",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 2 Peter Date",
+      "question": "According to the ABC 2 Peter Date, When was the letter probably written relative to Peter’s life? What verse reference was listed as proof?",
+      "answer": "Near the end of Peter’s life, 2 Peter 1:14",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Second Peter 1:14 suggests that it was probably written near the end of Peter’s life."
+    },
+    {
+      "id": "61-000-002-002-9e0f2ad2",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 2 Peter Date",
+      "question": "According to the ABC 2 Peter Date, Who agrees that Peter died during Nero’s persecution of Christians in Rome about A.D. 65? Be specific.",
+      "answer": "Early church writers",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Early church writers agree that Peter died during Nero’s persecution of the Christians in Rome—about A.D. 65."
+    },
+    {
+      "id": "61-000-002-002-10594012",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 2 Peter Date",
+      "question": "According to the ABC 2 Peter Date, Early church writers agree that Peter died during whose persecution of the Christians in Rome about A.D. 65?",
+      "answer": "Nero",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Early church writers agree that Peter died during Nero’s persecution of the Christians in Rome—about A.D. 65."
+    },
+    {
+      "id": "61-000-002-002-a336695c",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 2 Peter Date",
+      "question": "According to the ABC 2 Peter Date, Early church writers agree that Peter died during Nero’s persecution of the Christians in Rome in about what year?",
+      "answer": "A.D. 65",
+      "type": "when",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Early church writers agree that Peter died during Nero’s persecution of the Christians in Rome—about A.D. 65."
+    },
+    {
+      "id": "61-000-002-002-eed5b758",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 2 Peter Date",
+      "question": "According to the ABC 2 Peter Date, In what year did Peter likely die? At whose hand? What was happening to the Christians then? In what city was it happening? What group of people provided us with this information?",
+      "answer": "A.D. 65, Nero, persecution, Rome, Early church writers",
+      "type": "list",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Early church writers agree that Peter died during Nero’s persecution of the Christians in Rome—about A.D. 65."
+    },
+    {
+      "id": "61-000-003-003-e79357a4",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, If this letter was written to the same people as 1 Peter, the original audience can be identified as those who were pilgrim exiles dispersed or scattered throughout what 5 places?",
+      "answer": "Pontus, Galatia, Cappadocia, Asia, Bithynia",
+      "type": "list",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "If this letter was written to the same people as 1 Peter, the original audience can be identified as those who were pilgrim exiles dispersed or scattered throughout “Pontus, Galatia, Cappadocia, Asia, and Bithynia” (1 Peter 1:1)."
+    },
+    {
+      "id": "61-000-003-003-66b1e793",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, The audience can be identified as those who were pilgrim exiles dispersed or scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia if what is true?",
+      "answer": "If this letter was written to the same people as 1 Peter",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "If this letter was written to the same people as 1 Peter, the original audience can be identified as those who were pilgrim exiles dispersed or scattered throughout “Pontus, Galatia, Cappadocia, Asia, and Bithynia” (1 Peter 1:1)."
+    },
+    {
+      "id": "61-000-003-003-61b60f00",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, What is the verse reference given for identifying the audience of the letter?",
+      "answer": "1 Peter 1:1",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "If this letter was written to the same people as 1 Peter, the original audience can be identified as those who were pilgrim exiles dispersed or scattered throughout “Pontus, Galatia, Cappadocia, Asia, and Bithynia” (1 Peter 1:1)."
+    },
+    {
+      "id": "61-000-003-003-bedeed8c",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, What two adjectives were used to describe the audience for the letter?",
+      "answer": "Pilgrim exiles",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "If this letter was written to the same people as 1 Peter, the original audience can be identified as those who were pilgrim exiles dispersed or scattered throughout “Pontus, Galatia, Cappadocia, Asia, and Bithynia” (1 Peter 1:1)."
+    },
+    {
+      "id": "61-000-003-003-8fd12277",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, What five places were the original audience for this letter from? What two adjectives were used to describe them? What word and phrase were used to describe their placement in those cities? What is the condition placed on knowing who the audience was? What is the exact verse reference given for that condition?",
+      "answer": "Pontus, Galatia, Cappadocia, Asia, and Bithynia; pilgrim exiles; dispersed and scattered throughout; if it is written to the same people as 1 Peter; 1 Peter 1:1",
+      "type": "list",
+      "points": 12,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "If this letter was written to the same people as 1 Peter, the original audience can be identified as those who were pilgrim exiles dispersed or scattered throughout “Pontus, Galatia, Cappadocia, Asia, and Bithynia” (1 Peter 1:1)."
+    },
+    {
+      "id": "61-000-003-003-d585fcf1",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, What two things were those to whom the letter was written in danger of?",
+      "answer": "Being distracted from their commitment to God, living out His work in their lives",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "A close examination of the author’s concerns in 2 Peter makes evident that those to whom this letter was written were in danger of being distracted from their commitment to God and from living out His work in their lives."
+    },
+    {
+      "id": "61-000-003-003-2e957547",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, What were those to whom the letter was written in danger of being distracted from?",
+      "answer": "Their commitment to God",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "A close examination of the author’s concerns in 2 Peter makes evident that those to whom this letter was written were in danger of being distracted from their commitment to God and from living out His work in their lives."
+    },
+    {
+      "id": "61-000-003-003-6891205c",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, Who was in danger of being distracted from their commitment to God and living out His work in their lives?",
+      "answer": "Those to whom this letter was written",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "A close examination of the author’s concerns in 2 Peter makes evident that those to whom this letter was written were in danger of being distracted from their commitment to God and from living out His work in their lives."
+    },
+    {
+      "id": "61-000-003-003-36d46e53",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, A close examination of what makes evident that those to whom this letter was written were in danger of being distracted from their commitment to God and from living out His work in their lives?",
+      "answer": "The author’s concerns",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "A close examination of the author’s concerns in 2 Peter makes evident that those to whom this letter was written were in danger of being distracted from their commitment to God and from living out His work in their lives."
+    },
+    {
+      "id": "61-000-003-003-94e39ff0",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, Who was concerned that those to whom this letter was written were in danger of being distracted from their commitment to God and from living out His work in their lives? Be specific.",
+      "answer": "The author",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "A close examination of the author’s concerns in 2 Peter makes evident that those to whom this letter was written were in danger of being distracted from their commitment to God and from living out His work in their lives."
+    },
+    {
+      "id": "61-000-003-003-6d696646",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, A close examination of the author’s ___ in 2 Peter makes evident that those to whom this letter was written were in ___ of being ___ from their ___ to ___ and from living out ___ ___ in their ___.",
+      "answer": "A close examination of the author’s concerns in 2 Peter makes evident that those to whom this letter was written were in danger of being distracted from their commitment to God and from living out His work in their lives.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "A close examination of the author’s concerns in 2 Peter makes evident that those to whom this letter was written were in danger of being distracted from their commitment to God and from living out His work in their lives."
+    },
+    {
+      "id": "61-000-003-003-b05fdfa9",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, What two types of people questioned certain truths they had been taught about Jesus and His coming?",
+      "answer": "False teachers and scoffers",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "False teachers and scoffers questioned certain truths they had been taught about Jesus and His coming and suggested that they were free to follow after their own sinful desires."
+    },
+    {
+      "id": "61-000-003-003-c0f5e978",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, False teachers and scoffers questioned certain truths about what they had been taught about what two things?",
+      "answer": "Jesus, His coming",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "False teachers and scoffers questioned certain truths they had been taught about Jesus and His coming and suggested that they were free to follow after their own sinful desires."
+    },
+    {
+      "id": "61-000-003-003-b716b82e",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, What phrase was used for what the false teachers and scoffers suggested they were free to follow after?",
+      "answer": "Their own sinful desires",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "False teachers and scoffers questioned certain truths they had been taught about Jesus and His coming and suggested that they were free to follow after their own sinful desires."
+    },
+    {
+      "id": "61-000-003-003-54fb583f",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 2 Peter Backgrounds",
+      "question": "According to the ABC 2 Peter Backgrounds, ___ ___ and ___ questioned certain ___ they had been taught about ___ and His ___ and suggested that they were ___ to follow after their own ___ ___.",
+      "answer": "False teachers and scoffers questioned certain truths they had been taught about Jesus and His coming and suggested that they were free to follow after their own sinful desires.",
+      "type": "other",
+      "points": 9,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "False teachers and scoffers questioned certain truths they had been taught about Jesus and His coming and suggested that they were free to follow after their own sinful desires."
+    },
+    {
+      "id": "61-000-004-004-48a93d6a",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, The main concern running throughout the Second Epistle of Peter is that people need to be ready to meet who, and where? With what should they be ready to meet him? Be specific.",
+      "answer": "Lord, His coming, joy",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "The main concern running throughout the Second Epistle of Peter is that people need to be ready to meet the Lord with joy at His coming."
+    },
+    {
+      "id": "61-000-004-004-919f3271",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, The main concern running throughout the ___ ___ of ___ is that people need to be ___ to ___ the ___ with ___ at His ___.",
+      "answer": "The main concern running throughout the Second Epistle of Peter is that people need to be ready to meet the Lord with joy at His coming.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "The main concern running throughout the Second Epistle of Peter is that people need to be ready to meet the Lord with joy at His coming."
+    },
+    {
+      "id": "61-000-004-004-4239be28",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, What two things does such readiness come from and how is it described?",
+      "answer": "Personally knowing Jesus Christ and the Father who sent Him",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Such readiness comes through personally knowing Jesus Christ and the Father, who sent Him."
+    },
+    {
+      "id": "61-000-004-004-a82c26ce",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, Such ___ comes through ___ ___ ___ ___ and the ___, who ___ ___.",
+      "answer": "Such readiness comes through personally knowing Jesus Christ and the Father, who sent Him.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Such readiness comes through personally knowing Jesus Christ and the Father, who sent Him."
+    },
+    {
+      "id": "61-000-004-004-84fcc258",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, What two things has God made available? What two things is everything needed for? Believers are urged to diligently take hold of what, by putting what into action? Where are they putting it into action?",
+      "answer": "Grace and peace; life and godliness; these provisions, this reality; their own lives",
+      "type": "list",
+      "points": 7,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "By this means God has made grace and peace available—together with everything needed for life and godliness—and believers are urged to diligently take hold of these provisions by putting this reality into action in their own lives."
+    },
+    {
+      "id": "61-000-004-004-86b963b1",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, What promise is Peter assuring is no myth? Who is he assuring of this?",
+      "answer": "Jesus’s coming, believers",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Peter assures believers that the promise of Jesus’s coming is no myth."
+    },
+    {
+      "id": "61-000-004-004-1190edd7",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, ___ assures ___ that the ___ of ___ ___ is no ___.",
+      "answer": "Peter assures believers that the promise of Jesus’s coming is no myth.",
+      "type": "other",
+      "points": 6,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "Peter assures believers that the promise of Jesus’s coming is no myth."
+    },
+    {
+      "id": "61-000-004-004-7684dcee",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, Who will come (be specific)? When will He come? How is the event described? What will it engulf and how will it be engulfed?",
+      "answer": "The Lord, at His appointed time, terrifying, all wickedness, complete destruction",
+      "type": "list",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "The Lord will come at His appointed time, and it will be a terrifying event engulfing all wickedness in complete destruction."
+    },
+    {
+      "id": "61-000-004-004-0c92fffd",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, The ___ will ___ at His appointed ___, and it will be a ___ ___ ___ all ___ in ___ ___.",
+      "answer": "The Lord will come at His appointed time, and it will be a terrifying event engulfing all wickedness in complete destruction.",
+      "type": "other",
+      "points": 9,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "The Lord will come at His appointed time, and it will be a terrifying event engulfing all wickedness in complete destruction."
+    },
+    {
+      "id": "61-000-004-004-0c1b87bb",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, What two things should this truth cause believers to do? What spirit is it to be done in?",
+      "answer": "Soberly examine their own lives, urge others to do the same, repentance",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "This truth should cause believers to soberly examine their own lives in a spirit of repentance and to urge others to do the same."
+    },
+    {
+      "id": "61-000-004-004-f283f56c",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 2 Peter Theology and Purpose",
+      "question": "According to the ABC 2 Peter Theology and Purpose, This ___ should cause ___ to ___ ___ their own ___ in a ___ of ___ and to urge ___ to do the ___.",
+      "answer": "This truth should cause believers to soberly examine their own lives in a spirit of repentance and to urge others to do the same.",
+      "type": "other",
+      "points": 9,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-09T09:00:00-05:00",
+      "updatedOn": "2026-12-09T09:00:00-05:00",
+      "sourceText": "This truth should cause believers to soberly examine their own lives in a spirit of repentance and to urge others to do the same."
+    }
+  ],
+  "byVerse": {
+    "1": [
+      "61-000-001-001-85eec5fd",
+      "61-000-001-001-1436a766",
+      "61-000-001-001-241f9707"
+    ],
+    "2": [
+      "61-000-002-002-be8d7b96",
+      "61-000-002-002-07f94e64",
+      "61-000-002-002-fed412a7",
+      "61-000-002-002-9e0f2ad2",
+      "61-000-002-002-10594012",
+      "61-000-002-002-a336695c",
+      "61-000-002-002-eed5b758"
+    ],
+    "3": [
+      "61-000-003-003-e79357a4",
+      "61-000-003-003-66b1e793",
+      "61-000-003-003-61b60f00",
+      "61-000-003-003-bedeed8c",
+      "61-000-003-003-8fd12277",
+      "61-000-003-003-d585fcf1",
+      "61-000-003-003-2e957547",
+      "61-000-003-003-6891205c",
+      "61-000-003-003-36d46e53",
+      "61-000-003-003-94e39ff0",
+      "61-000-003-003-6d696646",
+      "61-000-003-003-b05fdfa9",
+      "61-000-003-003-c0f5e978",
+      "61-000-003-003-b716b82e",
+      "61-000-003-003-54fb583f"
+    ],
+    "4": [
+      "61-000-004-004-48a93d6a",
+      "61-000-004-004-919f3271",
+      "61-000-004-004-4239be28",
+      "61-000-004-004-a82c26ce",
+      "61-000-004-004-84fcc258",
+      "61-000-004-004-86b963b1",
+      "61-000-004-004-1190edd7",
+      "61-000-004-004-7684dcee",
+      "61-000-004-004-0c92fffd",
+      "61-000-004-004-0c1b87bb",
+      "61-000-004-004-f283f56c"
+    ]
+  }
+}
