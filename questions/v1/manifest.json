@@ -214,6 +214,13 @@
       "name": "1 John",
       "chapters": [
         {
+          "number": 0,
+          "path": "by-chapter/62-1-john/000.json",
+          "verses": 4,
+          "questions": 57,
+          "hash": "0712b685fa25"
+        },
+        {
           "number": 1,
           "path": "by-chapter/62-1-john/001.json",
           "verses": 10,

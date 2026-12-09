@@ -1,0 +1,1101 @@
+{
+  "schema": "pbe.chapter.questions.v1",
+  "bookId": "62-1-john",
+  "book": "1 John",
+  "chapter": 0,
+  "questions": [
+    {
+      "id": "62-000-001-001-1f15fd69",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 John Title and Authorship",
+      "question": "According to the ABC 1 John Title and Authorship, What is the title of John’s first letter in the earliest extant Greek? Be specific.",
+      "answer": "Of John A",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The earliest extant Greek title of John’s first letter is “of John A.”"
+    },
+    {
+      "id": "62-000-001-001-fab8d68c",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 John Title and Authorship",
+      "question": "According to the ABC 1 John Title and Authorship, What language was the earliest title of John’s first letter written in?",
+      "answer": "Greek",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The earliest extant Greek title of John’s first letter is “of John A.”"
+    },
+    {
+      "id": "62-000-001-001-d481a27b",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 John Title and Authorship",
+      "question": "According to the ABC 1 John Title and Authorship, What was the title of John’s first letter and what language was it written in?",
+      "answer": "Of John A, Greek",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The earliest extant Greek title of John’s first letter is “of John A.”"
+    },
+    {
+      "id": "62-000-001-001-8a3a0559",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 John Title and Authorship",
+      "question": "True or False: According to the ABC 1 John Title and Authorship, the latest extant Greek title of John’s first letter is “of John A.”",
+      "answer": "False, the earliest extant Greek title of John’s first letter is “of John A.”",
+      "type": "true_false",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The earliest extant Greek title of John’s first letter is “of John A.”"
+    },
+    {
+      "id": "62-000-001-001-43e1b369",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 John Title and Authorship",
+      "question": "According to the ABC 1 John Title and Authorship, The earliest ___ ___ title of ___ first letter is “___ ___ ___.”",
+      "answer": "The earliest extant Greek title of John’s first letter is “of John A.”",
+      "type": "other",
+      "points": 6,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The earliest extant Greek title of John’s first letter is “of John A.”"
+    },
+    {
+      "id": "62-000-001-001-bd67a133",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 John Title and Authorship",
+      "question": "According to the ABC 1 John Title and Authorship, How were they speaking when they said the author of 1 John was what?",
+      "answer": "Strictly, anonymous",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Strictly speaking, 1 John is anonymous."
+    },
+    {
+      "id": "62-000-001-001-e458677b",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 John Title and Authorship",
+      "question": "According to the ABC 1 John Title and Authorship, ___ speaking, 1 John is ___.",
+      "answer": "Strictly speaking, 1 John is anonymous.",
+      "type": "other",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Strictly speaking, 1 John is anonymous."
+    },
+    {
+      "id": "62-000-001-001-8d92c889",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 John Title and Authorship",
+      "question": "According to the ABC 1 John Title and Authorship, The letter was commonly attributed to who? What title did they use before his name? How did it identify which Gospel he was the author of?",
+      "answer": "John, Apostle, Fourth",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Yet the letter was commonly attributed to the Apostle John, the author of the Fourth Gospel."
+    },
+    {
+      "id": "62-000-001-001-8b5c878d",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 1 John Title and Authorship",
+      "question": "According to the ABC 1 John Title and Authorship, Yet the ___ was commonly ___ to the ___ ___, the ___ of the ___ ___.",
+      "answer": "Yet the letter was commonly attributed to the Apostle John, the author of the Fourth Gospel.",
+      "type": "other",
+      "points": 7,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Yet the letter was commonly attributed to the Apostle John, the author of the Fourth Gospel."
+    },
+    {
+      "id": "62-000-002-002-02a81788",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 1 John Date",
+      "question": "True or False: According to the ABC 1 John Date, First John was probably written in the mid 90s of the first century A.D.",
+      "answer": "False, early 90s of the first century A.D.",
+      "type": "true_false",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "First John was probably written sometime in the early 90s of the first century A.D."
+    },
+    {
+      "id": "62-000-002-002-9c6e88bf",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 1 John Date",
+      "question": "According to the ABC 1 John Date, When was First John probably written?",
+      "answer": "Early 90s of the first century A.D.",
+      "type": "when",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "First John was probably written sometime in the early 90s of the first century A.D."
+    },
+    {
+      "id": "62-000-003-003-3d3cf620",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 1 John Backgrounds",
+      "question": "According to the ABC 1 John Backgrounds, What did the churches to which John wrote face? What was it particularly related to?",
+      "answer": "Theological conflicts, the nature of Jesus",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The churches to which John wrote faced theological conflicts, particularly related to the nature of Jesus."
+    },
+    {
+      "id": "62-000-003-003-387bc791",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 1 John Backgrounds",
+      "question": "According to the ABC 1 John Backgrounds, The ___ to which ___ wrote faced ___ ___, particularly related to the ___ of ___.",
+      "answer": "The churches to which John wrote faced theological conflicts, particularly related to the nature of Jesus.",
+      "type": "other",
+      "points": 6,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The churches to which John wrote faced theological conflicts, particularly related to the nature of Jesus."
+    },
+    {
+      "id": "62-000-003-003-a7630ca3",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 1 John Backgrounds",
+      "question": "According to the ABC 1 John Backgrounds, What did some seem to have rejected?",
+      "answer": "The real incarnation of the Christ",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Some seemed to have rejected the real incarnation of the Christ."
+    },
+    {
+      "id": "62-000-003-003-2e8e7e05",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 1 John Backgrounds",
+      "question": "According to the ABC 1 John Backgrounds, Some seemed to have ___ the ___ ___ of the ___.",
+      "answer": "Some seemed to have rejected the real incarnation of the Christ.",
+      "type": "other",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Some seemed to have rejected the real incarnation of the Christ."
+    },
+    {
+      "id": "62-000-003-003-9b0b1741",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 1 John Backgrounds",
+      "question": "According to the ABC 1 John Backgrounds, The apostle realized that without what, there is no what? He argued that Jesus was unquestionably what and in what?",
+      "answer": "Real incarnation, salvation; Son of God, human flesh",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The apostle realized that without a real incarnation there is no salvation and strongly argued that Jesus was unquestionably the Son of God in human flesh."
+    },
+    {
+      "id": "62-000-003-003-c146d026",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 1 John Backgrounds",
+      "question": "According to the ABC 1 John Backgrounds, The apostle ___ that without a ___ ___ there is no ___ and strongly ___ that ___ was unquestionably the ___ ___ ___ in ___ ___.",
+      "answer": "The apostle realized that without a real incarnation there is no salvation and strongly argued that Jesus was unquestionably the Son of God in human flesh.",
+      "type": "other",
+      "points": 11,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The apostle realized that without a real incarnation there is no salvation and strongly argued that Jesus was unquestionably the Son of God in human flesh."
+    },
+    {
+      "id": "62-000-004-004-a61df2ea",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What two things are the theology of the epistles of John about? How is the latter identified? Be specific.",
+      "answer": "The Father and His Son, Jesus the Christ",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The theology of the epistles of John is about the Father and His Son, Jesus the Christ."
+    },
+    {
+      "id": "62-000-004-004-96c68fb1",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, The ___ of the ___ of ___ is about the ___ and His ___, ___ the ___.",
+      "answer": "The theology of the epistles of John is about the Father and His Son, Jesus the Christ.",
+      "type": "other",
+      "points": 7,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The theology of the epistles of John is about the Father and His Son, Jesus the Christ."
+    },
+    {
+      "id": "62-000-004-004-64be9349",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What two things was John instilling when he affirmed the doctrine of the incarnation?",
+      "answer": "Hope and perseverance",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "John affirmed the doctrine of the incarnation that was under attack by false teachers in order to instill hope and perseverance in the hearts of believers."
+    },
+    {
+      "id": "62-000-004-004-6bc850e0",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, John was instilling hope and perseverance when he affirmed the doctrine of what?",
+      "answer": "The incarnation",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "John affirmed the doctrine of the incarnation that was under attack by false teachers in order to instill hope and perseverance in the hearts of believers."
+    },
+    {
+      "id": "62-000-004-004-9a7a8cf8",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, John was instilling hope and perseverance when he affirmed the doctrine of the incarnation, which was under attack by who? Be specific.",
+      "answer": "False teachers",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "John affirmed the doctrine of the incarnation that was under attack by false teachers in order to instill hope and perseverance in the hearts of believers."
+    },
+    {
+      "id": "62-000-004-004-60dd11f9",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What two things was John instilling when he affirmed the doctrine of what? Who or what was it under attack by?",
+      "answer": "Hope and perseverance, incarnation, false teachers",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "John affirmed the doctrine of the incarnation that was under attack by false teachers in order to instill hope and perseverance in the hearts of believers."
+    },
+    {
+      "id": "62-000-004-004-56c6b7bb",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What two things did John emphasize throughout his epistles? Who was one of those things through?",
+      "answer": "Work of God, its significance, His Son",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "John emphasized the work of God through His Son and its significance for believers throughout his epistles."
+    },
+    {
+      "id": "62-000-004-004-2f49f593",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What did John do to the work of God through His Son and its significance for believers throughout his epistles?",
+      "answer": "Emphasize",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "John emphasized the work of God through His Son and its significance for believers throughout his epistles."
+    },
+    {
+      "id": "62-000-004-004-4d965ef2",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, John ___ the ___ of ___ through His ___ and its ___ for ___ throughout his ___.",
+      "answer": "John emphasized the work of God through His Son and its significance for believers throughout his epistles.",
+      "type": "other",
+      "points": 7,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "John emphasized the work of God through His Son and its significance for believers throughout his epistles."
+    },
+    {
+      "id": "62-000-004-004-beeee09d",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, Why were the concepts used by John to describe who God is probably chosen?",
+      "answer": "They carry ethical implications",
+      "type": "why",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The concepts used by John to describe who God is were probably chosen because they carry ethical implications."
+    },
+    {
+      "id": "62-000-004-004-1a0ac245",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, The concepts used by John were to describe what?",
+      "answer": "Who God is",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The concepts used by John to describe who God is were probably chosen because they carry ethical implications."
+    },
+    {
+      "id": "62-000-004-004-25292add",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, The concepts used by John were to describe what? What were the type of implication they carried?",
+      "answer": "Who God is, ethical",
+      "type": "list",
+      "points": 7,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The concepts used by John to describe who God is were probably chosen because they carry ethical implications."
+    },
+    {
+      "id": "62-000-004-004-cd665125",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, The ___ used by ___ to describe who ___ is were probably chosen because they carry ___ ___.",
+      "answer": "The concepts used by John to describe who God is were probably chosen because they carry ethical implications.",
+      "type": "other",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The concepts used by John to describe who God is were probably chosen because they carry ethical implications."
+    },
+    {
+      "id": "62-000-004-004-32ff1157",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, God is the only and exclusive what for who? What is the condition of those people?",
+      "answer": "Light, humans; imprisoned in darkness",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "God is the only and exclusive source of light for humans, who are imprisoned in darkness."
+    },
+    {
+      "id": "62-000-004-004-a1cc57ac",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, God is the only and exclusive source of what for humans?",
+      "answer": "Light",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "God is the only and exclusive source of light for humans, who are imprisoned in darkness."
+    },
+    {
+      "id": "62-000-004-004-60da77aa",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, God is what kind of source of light for humans?",
+      "answer": "Only and exclusive",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "God is the only and exclusive source of light for humans, who are imprisoned in darkness."
+    },
+    {
+      "id": "62-000-004-004-51f8b286",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, God is the only and exclusive source of light for humans, who are in what condition?",
+      "answer": "Imprisoned in darkness",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "God is the only and exclusive source of light for humans, who are imprisoned in darkness."
+    },
+    {
+      "id": "62-000-004-004-3f940770",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, ___ is the only and ___ source of ___ for ___, who are ___ in ___.",
+      "answer": "God is the only and exclusive source of light for humans, who are imprisoned in darkness.",
+      "type": "other",
+      "points": 6,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "God is the only and exclusive source of light for humans, who are imprisoned in darkness."
+    },
+    {
+      "id": "62-000-004-004-1717c2fa",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, In what is there an absence of hatred and a fullness of union with others and God?",
+      "answer": "Truly enlightened life",
+      "type": "what",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "In the truly enlightened life, there is an absence of hatred and a fullness of union with others and God."
+    },
+    {
+      "id": "62-000-004-004-7227a16b",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, In the truly enlightened life, there is an absence of what? There is a fullness of what with what two things?",
+      "answer": "Hatred, union with others and God",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "In the truly enlightened life, there is an absence of hatred and a fullness of union with others and God."
+    },
+    {
+      "id": "62-000-004-004-b5e243f9",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, In the truly enlightened life, there is an absence of hatred and a fullness of union with what two things?",
+      "answer": "Others and God",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "In the truly enlightened life, there is an absence of hatred and a fullness of union with others and God."
+    },
+    {
+      "id": "62-000-004-004-9000f0e7",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, In the truly ___ ___, there is an ___ of ___ and a ___ of ___ with ___ and ___.",
+      "answer": "In the truly enlightened life, there is an absence of hatred and a fullness of union with others and God.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "In the truly enlightened life, there is an absence of hatred and a fullness of union with others and God."
+    },
+    {
+      "id": "62-000-004-004-fdf54b69",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What is made known to us? By what is it made known to us?",
+      "answer": "Love of God, cross",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The love of God is made known to us by the cross, where the Son of God laid down His life for us."
+    },
+    {
+      "id": "62-000-004-004-e94b297c",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, How is the location of the cross described?",
+      "answer": "Where the Son of God laid down His life for us",
+      "type": "what",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The love of God is made known to us by the cross, where the Son of God laid down His life for us."
+    },
+    {
+      "id": "62-000-004-004-3a2baa83",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, Where did the Son of God lay down His life for us?",
+      "answer": "Cross",
+      "type": "where",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The love of God is made known to us by the cross, where the Son of God laid down His life for us."
+    },
+    {
+      "id": "62-000-004-004-b878bd7e",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, The ___ of ___ is made known to us by the ___, where the ___ of ___ laid ___ His ___ for ___.",
+      "answer": "The love of God is made known to us by the cross, where the Son of God laid down His life for us.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The love of God is made known to us by the cross, where the Son of God laid down His life for us."
+    },
+    {
+      "id": "62-000-004-004-e89bce37",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What two reasons are listed for why we also ought to love one another?",
+      "answer": "God loved us, manifested that love in the magnificent death of His Son",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Since God loved us and manifested that love in the magnificent death of His Son, John says, “we also ought to love one another” (1 John 4:11)."
+    },
+    {
+      "id": "62-000-004-004-0a0728fc",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, Since God loved us and manifested that love in the magnificent death of His Son, John says we ought to what? Be specific.",
+      "answer": "Love one another",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Since God loved us and manifested that love in the magnificent death of His Son, John says, “we also ought to love one another” (1 John 4:11)."
+    },
+    {
+      "id": "62-000-004-004-e8064ef9",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, How was the love that was manifested defined?",
+      "answer": "The magnificent death of His Son",
+      "type": "what",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Since God loved us and manifested that love in the magnificent death of His Son, John says, “we also ought to love one another” (1 John 4:11)."
+    },
+    {
+      "id": "62-000-004-004-e94b07f5",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What is the verse reference listed for the command, “we also ought to love one another”?",
+      "answer": "1 John 4:11",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Since God loved us and manifested that love in the magnificent death of His Son, John says, “we also ought to love one another” (1 John 4:11)."
+    },
+    {
+      "id": "62-000-004-004-cd2c939a",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, Since God ___ us and ___ that ___ in the ___ ___ of His ___, ___ says, “we also ought to ___ one ___” (1 John ___:___).",
+      "answer": "Since God loved us and manifested that love in the magnificent death of His Son, John says, “we also ought to love one another” (1 John 4:11).",
+      "type": "other",
+      "points": 11,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "Since God loved us and manifested that love in the magnificent death of His Son, John says, “we also ought to love one another” (1 John 4:11)."
+    },
+    {
+      "id": "62-000-004-004-3b8f519d",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, The Son of God is the means by which what two things from God are manifested to us?",
+      "answer": "Love and power",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The Son of God is the means by which God’s love and power are manifested to us."
+    },
+    {
+      "id": "62-000-004-004-f06f3e7e",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What is the means by which God’s love and power are manifested to us?",
+      "answer": "Son of God",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The Son of God is the means by which God’s love and power are manifested to us."
+    },
+    {
+      "id": "62-000-004-004-0a56f89f",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What is the means by which these two attributes of God are manifested to us? Be specific.",
+      "answer": "Son of God, love and power",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The Son of God is the means by which God’s love and power are manifested to us."
+    },
+    {
+      "id": "62-000-004-004-2c8163cf",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, The ___ of ___ is the ___ by which God’s ___ and ___ are ___ to ___.",
+      "answer": "The Son of God is the means by which God’s love and power are manifested to us.",
+      "type": "other",
+      "points": 7,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "The Son of God is the means by which God’s love and power are manifested to us."
+    },
+    {
+      "id": "62-000-004-004-74de4538",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What two things has the consummation of God’s love given us?",
+      "answer": "Assurance in the final judgment, expulsion of fear from our hearts",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "God’s love has been consummated in us and this gives us assurance in the final judgment and expels fear from our hearts."
+    },
+    {
+      "id": "62-000-004-004-e31a038b",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What has been consummated in us and then gives us assurance in the final judgment and expels fear from our hearts?",
+      "answer": "God’s love",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "God’s love has been consummated in us and this gives us assurance in the final judgment and expels fear from our hearts."
+    },
+    {
+      "id": "62-000-004-004-e39ae417",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What does the consummation of God’s love give us assurance in?",
+      "answer": "Final judgment",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "God’s love has been consummated in us and this gives us assurance in the final judgment and expels fear from our hearts."
+    },
+    {
+      "id": "62-000-004-004-d24bbf17",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, What does the consummation of God’s love expel from our hearts?",
+      "answer": "Fear",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "God’s love has been consummated in us and this gives us assurance in the final judgment and expels fear from our hearts."
+    },
+    {
+      "id": "62-000-004-004-b157a9e4",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 1 John Theology and Purpose",
+      "question": "According to the ABC 1 John Theology and Purpose, God’s ___ has been ___ in us and this gives us ___ in the ___ ___ and ___ ___ from our ___.",
+      "answer": "God’s love has been consummated in us and this gives us assurance in the final judgment and expels fear from our hearts.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-10T09:00:00-05:00",
+      "updatedOn": "2026-12-10T09:00:00-05:00",
+      "sourceText": "God’s love has been consummated in us and this gives us assurance in the final judgment and expels fear from our hearts."
+    }
+  ],
+  "byVerse": {
+    "1": [
+      "62-000-001-001-1f15fd69",
+      "62-000-001-001-fab8d68c",
+      "62-000-001-001-d481a27b",
+      "62-000-001-001-8a3a0559",
+      "62-000-001-001-43e1b369",
+      "62-000-001-001-bd67a133",
+      "62-000-001-001-e458677b",
+      "62-000-001-001-8d92c889",
+      "62-000-001-001-8b5c878d"
+    ],
+    "2": [
+      "62-000-002-002-02a81788",
+      "62-000-002-002-9c6e88bf"
+    ],
+    "3": [
+      "62-000-003-003-3d3cf620",
+      "62-000-003-003-387bc791",
+      "62-000-003-003-a7630ca3",
+      "62-000-003-003-2e8e7e05",
+      "62-000-003-003-9b0b1741",
+      "62-000-003-003-c146d026"
+    ],
+    "4": [
+      "62-000-004-004-a61df2ea",
+      "62-000-004-004-96c68fb1",
+      "62-000-004-004-64be9349",
+      "62-000-004-004-6bc850e0",
+      "62-000-004-004-9a7a8cf8",
+      "62-000-004-004-60dd11f9",
+      "62-000-004-004-56c6b7bb",
+      "62-000-004-004-2f49f593",
+      "62-000-004-004-4d965ef2",
+      "62-000-004-004-beeee09d",
+      "62-000-004-004-1a0ac245",
+      "62-000-004-004-25292add",
+      "62-000-004-004-cd665125",
+      "62-000-004-004-32ff1157",
+      "62-000-004-004-a1cc57ac",
+      "62-000-004-004-60da77aa",
+      "62-000-004-004-51f8b286",
+      "62-000-004-004-3f940770",
+      "62-000-004-004-1717c2fa",
+      "62-000-004-004-7227a16b",
+      "62-000-004-004-b5e243f9",
+      "62-000-004-004-9000f0e7",
+      "62-000-004-004-fdf54b69",
+      "62-000-004-004-e94b297c",
+      "62-000-004-004-3a2baa83",
+      "62-000-004-004-b878bd7e",
+      "62-000-004-004-e89bce37",
+      "62-000-004-004-0a0728fc",
+      "62-000-004-004-e8064ef9",
+      "62-000-004-004-e94b07f5",
+      "62-000-004-004-cd2c939a",
+      "62-000-004-004-3b8f519d",
+      "62-000-004-004-f06f3e7e",
+      "62-000-004-004-0a56f89f",
+      "62-000-004-004-2c8163cf",
+      "62-000-004-004-74de4538",
+      "62-000-004-004-e31a038b",
+      "62-000-004-004-e39ae417",
+      "62-000-004-004-d24bbf17",
+      "62-000-004-004-b157a9e4"
+    ]
+  }
+}
