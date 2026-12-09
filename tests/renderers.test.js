@@ -427,4 +427,21 @@ describe("scope selector commentary", () => {
     expect(toggles.map((box) => box.checked)).toEqual([false, true, false]);
     expect(container.textContent).toContain("ABC Commentary");
   });
+
+  it("lists a commentary's sections by name, one under another, with no verse range", () => {
+    const names = ["Title and Authorship", "Date", "Backgrounds", "Theology and Purpose"];
+    const manifest = {
+      books: [{ id: "41-mark", name: "Mark", chapters: [{ number: 0, verses: 4, sections: names }, { number: 1, verses: 5 }] }],
+    };
+    renderScopeSelector(container, manifest, { "41-mark": [0, 1] }, { selectedVerses: { "41-mark:0": [2, 4] } });
+    const commentary = container.querySelector('.scope-verse-details[data-chapter="0"]');
+    expect([...commentary.querySelectorAll(".verse-check")].map((label) => label.textContent)).toEqual(names);
+    expect(commentary.querySelector(".scope-verses-grid").classList.contains("scope-sections-list")).toBe(true);
+    expect(commentary.querySelector('[data-role="verse-range-start"]')).toBeNull();
+    expect(commentary.querySelector("summary").textContent).toBe("Sections: Date, Theology and Purpose");
+
+    const chapter = container.querySelector('.scope-verse-details[data-chapter="1"]');
+    expect(chapter.querySelector("summary").textContent).toBe("Verses");
+    expect(chapter.querySelector('[data-role="verse-range-start"]')).not.toBeNull();
+  });
 });

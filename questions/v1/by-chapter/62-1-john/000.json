@@ -3,6 +3,12 @@
   "bookId": "62-1-john",
   "book": "1 John",
   "chapter": 0,
+  "sections": [
+    "Title and Authorship",
+    "Date",
+    "Backgrounds",
+    "Theology and Purpose"
+  ],
   "questions": [
     {
       "id": "62-000-001-001-1f15fd69",

@@ -390,7 +390,13 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
     return normalized;
   }
 
-  function verseSummaryForSelection(selection, totalVerses) {
+  // Names for a chapter's "verses" when it has them (a commentary's sections), else null
+  function sectionNames(chapter) {
+    const names = Array.isArray(chapter.sections) ? chapter.sections : null;
+    return names && names.length === Number(chapter.verses) ? names : null;
+  }
+
+  function verseSummaryForSelection(selection, totalVerses, names = null) {
     if (totalVerses <= 0) {
       return "No verse metadata";
     }
@@ -401,6 +407,10 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
 
     if (selection.length === 0) {
       return "No verses";
+    }
+
+    if (names) {
+      return selection.map((verse) => names[verse - 1]).join(", ");
     }
 
     return `v${formatNumberRanges(selection)}`;
@@ -518,16 +528,20 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
 
       const totalVerses = Number(chapter.verses) || 0;
       const verseSelection = normalizeVerseSelection(book.id, chapter.number, totalVerses);
-      const verseSummaryText = verseSummaryForSelection(verseSelection, totalVerses);
+      const names = sectionNames(chapter);
+      const unit = names ? "Sections" : "Verses";
+      const verseSummaryText = verseSummaryForSelection(verseSelection, totalVerses, names);
 
       const verseSummary = document.createElement("summary");
       verseSummary.dataset.role = "verse-summary";
-      verseSummary.textContent = verseSummaryText === "Verses" ? "Verses" : `Verses: ${verseSummaryText}`;
-      verseSummary.title = "Show or hide this chapter's verses";
+      verseSummary.textContent = verseSummaryText === "Verses" ? unit : `${unit}: ${verseSummaryText}`;
+      verseSummary.title = `Show or hide this ${names ? "commentary's sections" : "chapter's verses"}`;
       verseToggleWrap.append(verseSummary);
 
       const versesGrid = document.createElement("div");
       versesGrid.className = "chapter-grid verse-grid scope-verses-grid";
+      // A commentary's sections are listed one under another, by name
+      versesGrid.classList.toggle("scope-sections-list", Boolean(names));
 
       if (totalVerses > 0) {
         const verseActions = document.createElement("div");
@@ -577,7 +591,8 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
         rangeBtn.textContent = "Apply";
 
         rangeWrap.append(rangeStart, rangeEnd);
-        verseActions.append(allBtn, clearBtn, rangeWrap, rangeBtn);
+        // A range of numbers means nothing for named sections
+        verseActions.append(allBtn, clearBtn, ...(names ? [] : [rangeWrap, rangeBtn]));
         verseToggleWrap.append(verseActions);
 
         for (let verse = 1; verse <= totalVerses; verse += 1) {
@@ -593,7 +608,10 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
             verseToggle.checked = verseSelection ? verseSelection.includes(verse) : true;
           const verseNumber = document.createElement("span");
           verseNumber.className = "chapter-number";
-          verseNumber.textContent = String(verse);
+          verseNumber.textContent = names ? names[verse - 1] : String(verse);
+          if (names) {
+            verseToggle.dataset.label = names[verse - 1];
+          }
           verseLabel.append(verseToggle, verseNumber);
           versesGrid.append(verseLabel);
         }

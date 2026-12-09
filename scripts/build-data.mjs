@@ -76,6 +76,8 @@ export function buildManifest(chapters, existing, practiceBooks) {
             practiceBook?.verseCounts?.[number - 1] ||
             maxEndVerse(json),
           questions: (json.questions || []).length,
+          // A commentary names its sections, which the chapter picker lists in place of verse numbers
+          ...(Array.isArray(json.sections) && json.sections.length ? { sections: json.sections } : {}),
           hash: contentHash(json),
         })),
       };

@@ -11,7 +11,13 @@
           "path": "by-chapter/41-mark/000.json",
           "verses": 4,
           "questions": 36,
-          "hash": "35043f3130ab"
+          "sections": [
+            "Title and Authorship",
+            "Date",
+            "Backgrounds",
+            "Theology and Purpose"
+          ],
+          "hash": "2ba59834fdd8"
         },
         {
           "number": 1,
@@ -136,7 +142,13 @@
           "path": "by-chapter/60-1-peter/000.json",
           "verses": 4,
           "questions": 24,
-          "hash": "924fed5688cb"
+          "sections": [
+            "Title and Authorship",
+            "Date",
+            "Backgrounds",
+            "Theology and Purpose"
+          ],
+          "hash": "b697d3acabee"
         },
         {
           "number": 1,
@@ -184,7 +196,13 @@
           "path": "by-chapter/61-2-peter/000.json",
           "verses": 4,
           "questions": 36,
-          "hash": "84cf9ccad493"
+          "sections": [
+            "Title and Authorship",
+            "Date",
+            "Backgrounds",
+            "Theology and Purpose"
+          ],
+          "hash": "9698c5f6215b"
         },
         {
           "number": 1,
@@ -218,7 +236,13 @@
           "path": "by-chapter/62-1-john/000.json",
           "verses": 4,
           "questions": 57,
-          "hash": "0712b685fa25"
+          "sections": [
+            "Title and Authorship",
+            "Date",
+            "Backgrounds",
+            "Theology and Purpose"
+          ],
+          "hash": "1ace1aada1eb"
         },
         {
           "number": 1,

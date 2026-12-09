@@ -589,6 +589,11 @@ fieldset {
   margin-top: 0.3rem;
 }
 
+/* A commentary's sections: named, one under another */
+.scope-verses-grid.scope-sections-list {
+  grid-template-columns: 1fr;
+}
+
 .scope-verses-grid label {
   border: 1px solid var(--verse-pill-border);
   border-radius: var(--radius);

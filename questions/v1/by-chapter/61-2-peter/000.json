@@ -3,6 +3,12 @@
   "bookId": "61-2-peter",
   "book": "2 Peter",
   "chapter": 0,
+  "sections": [
+    "Title and Authorship",
+    "Date",
+    "Backgrounds",
+    "Theology and Purpose"
+  ],
   "questions": [
     {
       "id": "61-000-001-001-85eec5fd",
