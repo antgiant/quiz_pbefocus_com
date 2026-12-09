@@ -286,6 +286,19 @@
       "name": "2 John",
       "chapters": [
         {
+          "number": 0,
+          "path": "by-chapter/63-2-john/000.json",
+          "verses": 4,
+          "questions": 52,
+          "sections": [
+            "Title and Authorship",
+            "Date",
+            "Backgrounds",
+            "Theology and Purpose"
+          ],
+          "hash": "31143b85a962"
+        },
+        {
           "number": 1,
           "path": "by-chapter/63-2-john/001.json",
           "verses": 13,
