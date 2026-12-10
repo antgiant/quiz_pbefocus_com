@@ -312,6 +312,19 @@
       "name": "3 John",
       "chapters": [
         {
+          "number": 0,
+          "path": "by-chapter/64-3-john/000.json",
+          "verses": 4,
+          "questions": 101,
+          "sections": [
+            "Title and Authorship",
+            "Date",
+            "Backgrounds",
+            "Theology and Purpose"
+          ],
+          "hash": "f7a5b9ef6ac5"
+        },
+        {
           "number": 1,
           "path": "by-chapter/64-3-john/001.json",
           "verses": 14,

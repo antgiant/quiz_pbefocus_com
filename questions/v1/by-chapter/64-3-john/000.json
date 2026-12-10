@@ -1,0 +1,1943 @@
+{
+  "schema": "pbe.chapter.questions.v1",
+  "bookId": "64-3-john",
+  "book": "3 John",
+  "chapter": 0,
+  "sections": [
+    "Title and Authorship",
+    "Date",
+    "Backgrounds",
+    "Theology and Purpose"
+  ],
+  "questions": [
+    {
+      "id": "64-000-001-001-0aee112a",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 3 John Title and Authorship",
+      "question": "According to the ABC 3 John Title and Authorship, As noted in regard to which letters, does this commentary hold that John the apostle is the author?",
+      "answer": "1 and 2 John",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "As noted in regard to 1 and 2 John, this commentary holds that John the apostle is the author of this epistle."
+    },
+    {
+      "id": "64-000-001-001-90694a77",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 3 John Title and Authorship",
+      "question": "According to the ABC 3 John Title and Authorship, What holds that John the apostle is the author of this epistle?",
+      "answer": "This commentary",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "As noted in regard to 1 and 2 John, this commentary holds that John the apostle is the author of this epistle."
+    },
+    {
+      "id": "64-000-001-001-8ebbb837",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 3 John Title and Authorship",
+      "question": "According to the ABC 3 John Title and Authorship, Who does this commentary hold is the author of this epistle?",
+      "answer": "John",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "As noted in regard to 1 and 2 John, this commentary holds that John the apostle is the author of this epistle."
+    },
+    {
+      "id": "64-000-001-001-07d08f87",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 3 John Title and Authorship",
+      "question": "According to the ABC 3 John Title and Authorship, What title does this commentary give John, the author of this epistle?",
+      "answer": "Apostle",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "As noted in regard to 1 and 2 John, this commentary holds that John the apostle is the author of this epistle."
+    },
+    {
+      "id": "64-000-001-001-7e4273f9",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 3 John Title and Authorship",
+      "question": "According to the ABC 3 John Title and Authorship, John the apostle is the author of what?",
+      "answer": "This epistle",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "As noted in regard to 1 and 2 John, this commentary holds that John the apostle is the author of this epistle."
+    },
+    {
+      "id": "64-000-001-001-f4fd7d69",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 3 John Title and Authorship",
+      "question": "According to the ABC 3 John Title and Authorship, This commentary holds that who is the author of this epistle? How was the author described?",
+      "answer": "John, apostle",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "As noted in regard to 1 and 2 John, this commentary holds that John the apostle is the author of this epistle."
+    },
+    {
+      "id": "64-000-001-001-f11fc969",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 3 John Title and Authorship",
+      "question": "According to the ABC 3 John Title and Authorship, As noted in regard to ___ and ___ John, this ___ holds that ___ the ___ is the ___ of this ___.",
+      "answer": "As noted in regard to 1 and 2 John, this commentary holds that John the apostle is the author of this epistle.",
+      "type": "other",
+      "points": 7,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "As noted in regard to 1 and 2 John, this commentary holds that John the apostle is the author of this epistle."
+    },
+    {
+      "id": "64-000-001-001-d07d4ae3",
+      "ref": {
+        "startVerse": 1,
+        "endVerse": 1
+      },
+      "refLabel": "the ABC 3 John Title and Authorship",
+      "question": "According to the ABC 3 John Title and Authorship, As noted in ___ to ___ and ___ John, this ___ holds that ___ the ___ is the ___ of this ___.",
+      "answer": "As noted in regard to 1 and 2 John, this commentary holds that John the apostle is the author of this epistle.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "As noted in regard to 1 and 2 John, this commentary holds that John the apostle is the author of this epistle."
+    },
+    {
+      "id": "64-000-002-002-ca2cc3ae",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 3 John Date",
+      "question": "According to the ABC 3 John Date, In what time period was this letter written?",
+      "answer": "Late in the first century A.D.",
+      "type": "what",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "This letter was written late in the first century A.D., likely after 2 John."
+    },
+    {
+      "id": "64-000-002-002-acd1eeaa",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 3 John Date",
+      "question": "True or False: According to the ABC 3 John Date, this letter was written early in the first century A.D.",
+      "answer": "False, late",
+      "type": "true_false",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "This letter was written late in the first century A.D., likely after 2 John."
+    },
+    {
+      "id": "64-000-002-002-01b00885",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 3 John Date",
+      "question": "According to the ABC 3 John Date, In what century A.D. was this letter written?",
+      "answer": "First",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "This letter was written late in the first century A.D., likely after 2 John."
+    },
+    {
+      "id": "64-000-002-002-939c62a2",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 3 John Date",
+      "question": "According to the ABC 3 John Date, When was this letter likely written in relation to 2 John?",
+      "answer": "After 2 John",
+      "type": "when",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "This letter was written late in the first century A.D., likely after 2 John."
+    },
+    {
+      "id": "64-000-002-002-fe39def1",
+      "ref": {
+        "startVerse": 2,
+        "endVerse": 2
+      },
+      "refLabel": "the ABC 3 John Date",
+      "question": "According to the ABC 3 John Date, This ___ was ___ ___ in the ___ ___ ___, likely after ___ ___.",
+      "answer": "This letter was written late in the first century A.D., likely after 2 John.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "This letter was written late in the first century A.D., likely after 2 John."
+    },
+    {
+      "id": "64-000-003-003-9ad45d5b",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, Which letters deal primarily with Christ?",
+      "answer": "1 and 2 John",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "While 1 and 2 John deal primarily with Christ, who had been misrepresented by false teachers, 3 John wrestles with a leadership crisis in a local church."
+    },
+    {
+      "id": "64-000-003-003-f909ac12",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, 1 and 2 John deal primarily with who?",
+      "answer": "Christ",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "While 1 and 2 John deal primarily with Christ, who had been misrepresented by false teachers, 3 John wrestles with a leadership crisis in a local church."
+    },
+    {
+      "id": "64-000-003-003-c7160408",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, What had been done to Christ by false teachers?",
+      "answer": "Misrepresented",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "While 1 and 2 John deal primarily with Christ, who had been misrepresented by false teachers, 3 John wrestles with a leadership crisis in a local church."
+    },
+    {
+      "id": "64-000-003-003-cd7ea791",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, Who had misrepresented Christ?",
+      "answer": "False teachers",
+      "type": "who",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "While 1 and 2 John deal primarily with Christ, who had been misrepresented by false teachers, 3 John wrestles with a leadership crisis in a local church."
+    },
+    {
+      "id": "64-000-003-003-7aad7032",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, 3 John wrestles with what kind of crisis?",
+      "answer": "Leadership",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "While 1 and 2 John deal primarily with Christ, who had been misrepresented by false teachers, 3 John wrestles with a leadership crisis in a local church."
+    },
+    {
+      "id": "64-000-003-003-3f41e240",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, What does 3 John do with a leadership crisis?",
+      "answer": "Wrestles",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "While 1 and 2 John deal primarily with Christ, who had been misrepresented by false teachers, 3 John wrestles with a leadership crisis in a local church."
+    },
+    {
+      "id": "64-000-003-003-afa863c8",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, Where is the leadership crisis?",
+      "answer": "Local church",
+      "type": "where",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "While 1 and 2 John deal primarily with Christ, who had been misrepresented by false teachers, 3 John wrestles with a leadership crisis in a local church."
+    },
+    {
+      "id": "64-000-003-003-11e0203f",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, While ___ and ___ John deal ___ with ___, who had been ___ by ___ ___, 3 John ___ with a ___ ___ in a ___ ___.",
+      "answer": "While 1 and 2 John deal primarily with Christ, who had been misrepresented by false teachers, 3 John wrestles with a leadership crisis in a local church.",
+      "type": "other",
+      "points": 12,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "While 1 and 2 John deal primarily with Christ, who had been misrepresented by false teachers, 3 John wrestles with a leadership crisis in a local church."
+    },
+    {
+      "id": "64-000-003-003-0a49069d",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, What three people and their descriptions were on “one side” of the leadership crisis?",
+      "answer": "The Apostle John (the elder), Gaius, and Demetrius",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "On one side were the Apostle John (the elder), Gaius, and Demetrius; and on the other side was Diotrephes, who was attempting to establish his supremacy."
+    },
+    {
+      "id": "64-000-003-003-c7146139",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, What two titles are given to John in the leadership crisis?",
+      "answer": "Apostle, the elder",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "On one side were the Apostle John (the elder), Gaius, and Demetrius; and on the other side was Diotrephes, who was attempting to establish his supremacy."
+    },
+    {
+      "id": "64-000-003-003-fa3ff4f1",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, Which two other men were on John’s side?",
+      "answer": "Gaius and Demetrius",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "On one side were the Apostle John (the elder), Gaius, and Demetrius; and on the other side was Diotrephes, who was attempting to establish his supremacy."
+    },
+    {
+      "id": "64-000-003-003-246e00eb",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, Who was on the other side of the crisis?",
+      "answer": "Diotrephes",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "On one side were the Apostle John (the elder), Gaius, and Demetrius; and on the other side was Diotrephes, who was attempting to establish his supremacy."
+    },
+    {
+      "id": "64-000-003-003-889f31bb",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, What was Diotrephes attempting to establish?",
+      "answer": "His supremacy",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "On one side were the Apostle John (the elder), Gaius, and Demetrius; and on the other side was Diotrephes, who was attempting to establish his supremacy."
+    },
+    {
+      "id": "64-000-003-003-31c5291d",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, What was Diotrephes attempting to do regarding his supremacy?",
+      "answer": "Establish it",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "On one side were the Apostle John (the elder), Gaius, and Demetrius; and on the other side was Diotrephes, who was attempting to establish his supremacy."
+    },
+    {
+      "id": "64-000-003-003-b771ace5",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, On one side were the ___ ___ (the ___), ___, and ___; and on the other side was ___, who was attempting to ___ his ___.",
+      "answer": "On one side were the Apostle John (the elder), Gaius, and Demetrius; and on the other side was Diotrephes, who was attempting to establish his supremacy.",
+      "type": "other",
+      "points": 8,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "On one side were the Apostle John (the elder), Gaius, and Demetrius; and on the other side was Diotrephes, who was attempting to establish his supremacy."
+    },
+    {
+      "id": "64-000-003-003-7ef564d6",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, Who was identified as “writing to provide guidance to the church”? Be specific.",
+      "answer": "The apostle",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The apostle was writing to provide guidance to the church on how to deal with this situation."
+    },
+    {
+      "id": "64-000-003-003-d4fe427a",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, What was the apostle providing to the church?",
+      "answer": "Guidance",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The apostle was writing to provide guidance to the church on how to deal with this situation."
+    },
+    {
+      "id": "64-000-003-003-ef1fc418",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, To whom was the apostle providing guidance?",
+      "answer": "The church",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The apostle was writing to provide guidance to the church on how to deal with this situation."
+    },
+    {
+      "id": "64-000-003-003-c073cf30",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, The apostle was writing to provide guidance to the church on how to deal with what?",
+      "answer": "This situation",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The apostle was writing to provide guidance to the church on how to deal with this situation."
+    },
+    {
+      "id": "64-000-003-003-1b311723",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, The apostle was writing to provide what to do what? To whom were they providing it?",
+      "answer": "Guidance, deal with this situation, church",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The apostle was writing to provide guidance to the church on how to deal with this situation."
+    },
+    {
+      "id": "64-000-003-003-d2e69008",
+      "ref": {
+        "startVerse": 3,
+        "endVerse": 3
+      },
+      "refLabel": "the ABC 3 John Backgrounds",
+      "question": "According to the ABC 3 John Backgrounds, The ___ was ___ to provide ___ to the ___ on how to ___ with this ___.",
+      "answer": "The apostle was writing to provide guidance to the church on how to deal with this situation.",
+      "type": "other",
+      "points": 6,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The apostle was writing to provide guidance to the church on how to deal with this situation."
+    },
+    {
+      "id": "64-000-004-004-3b317020",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, At what point in the first century A.D. had most of the eyewitnesses to Jesus passed away?",
+      "answer": "The end",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "At the end of the first century A.D., most of the eyewitnesses to Jesus—including most of the twelve apostles—had passed away."
+    },
+    {
+      "id": "64-000-004-004-361502fa",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, At the end of what century had most of the eyewitnesses passed away?",
+      "answer": "First century A.D.",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "At the end of the first century A.D., most of the eyewitnesses to Jesus—including most of the twelve apostles—had passed away."
+    },
+    {
+      "id": "64-000-004-004-4b01f3f2",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Most of whom had passed away at the end of the first century A.D.? Including most of whom specifically?",
+      "answer": "The eyewitnesses to Jesus, the twelve apostles",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "At the end of the first century A.D., most of the eyewitnesses to Jesus—including most of the twelve apostles—had passed away."
+    },
+    {
+      "id": "64-000-004-004-e9a42006",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Most of the eyewitnesses to Jesus had passed away at the end of the first century A.D. What special group was specifically mentioned?",
+      "answer": "The twelve apostles",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "At the end of the first century A.D., most of the eyewitnesses to Jesus—including most of the twelve apostles—had passed away."
+    },
+    {
+      "id": "64-000-004-004-3f4304e1",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What had happened to most of the eyewitnesses to Jesus?",
+      "answer": "They had passed away",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "At the end of the first century A.D., most of the eyewitnesses to Jesus—including most of the twelve apostles—had passed away."
+    },
+    {
+      "id": "64-000-004-004-52b224c4",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, At the ___ of the ___ ___ A.D., most of the ___ to ___—including most of the ___ ___—had ___ ___.",
+      "answer": "At the end of the first century A.D., most of the eyewitnesses to Jesus—including most of the twelve apostles—had passed away.",
+      "type": "other",
+      "points": 9,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "At the end of the first century A.D., most of the eyewitnesses to Jesus—including most of the twelve apostles—had passed away."
+    },
+    {
+      "id": "64-000-004-004-d63d9591",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, After most of the eyewitnesses to Jesus had passed away, who had to take over?",
+      "answer": "New leaders",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "New leaders had to take over, resulting in some difficulties."
+    },
+    {
+      "id": "64-000-004-004-6c536e3a",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What did new leaders have to do that resulted in some difficulties?",
+      "answer": "Take over",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "New leaders had to take over, resulting in some difficulties."
+    },
+    {
+      "id": "64-000-004-004-851d3dee",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What resulted from new leaders taking over?",
+      "answer": "Some difficulties",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "New leaders had to take over, resulting in some difficulties."
+    },
+    {
+      "id": "64-000-004-004-0230bf37",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, In 3 John, what area was NOT primarily the problem in the church?",
+      "answer": "Doctrinal",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In 3 John the problem in the church was not primarily doctrinal but administrative."
+    },
+    {
+      "id": "64-000-004-004-2f1d14f3",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, In 3 John, what was the primary area of problems in the church?",
+      "answer": "Administrative",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In 3 John the problem in the church was not primarily doctrinal but administrative."
+    },
+    {
+      "id": "64-000-004-004-a8cf3ba4",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, In 3 John, the problem in what was not primarily doctrinal, but administrative?",
+      "answer": "The church",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In 3 John the problem in the church was not primarily doctrinal but administrative."
+    },
+    {
+      "id": "64-000-004-004-3e367b6c",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "True or False: According to the ABC 3 John Theology and Purpose, in 3 John the problem in the church was primarily doctrinal.",
+      "answer": "False, administrative",
+      "type": "true_false",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In 3 John the problem in the church was not primarily doctrinal but administrative."
+    },
+    {
+      "id": "64-000-004-004-4c84679f",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, In 3 John, the problem in the church was not primarily what? What was it instead?",
+      "answer": "Doctrinal, administrative",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In 3 John the problem in the church was not primarily doctrinal but administrative."
+    },
+    {
+      "id": "64-000-004-004-59b2f2c3",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, The study of what should lead us to think about the nature of Christian leadership?",
+      "answer": "3 John",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The study of 3 John should lead us to think about the nature of Christian leadership."
+    },
+    {
+      "id": "64-000-004-004-df1e9197",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What should we do with 3 John to lead us to think about the nature of Christian leadership?",
+      "answer": "Study",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The study of 3 John should lead us to think about the nature of Christian leadership."
+    },
+    {
+      "id": "64-000-004-004-1ade3176",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, The study of 3 John should lead us to do what action and about what?",
+      "answer": "Think about, the nature of Christian leadership",
+      "type": "what",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The study of 3 John should lead us to think about the nature of Christian leadership."
+    },
+    {
+      "id": "64-000-004-004-2c105f73",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, The study of 3 John should lead us to think about the nature of what?",
+      "answer": "Christian leadership",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The study of 3 John should lead us to think about the nature of Christian leadership."
+    },
+    {
+      "id": "64-000-004-004-3fde3999",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, The study of 3 John should lead us to think about what aspect of Christian leadership?",
+      "answer": "Its nature",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The study of 3 John should lead us to think about the nature of Christian leadership."
+    },
+    {
+      "id": "64-000-004-004-5a977e07",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, The ___ of 3 John should lead us to ___ about the ___ of ___ ___.",
+      "answer": "The study of 3 John should lead us to think about the nature of Christian leadership.",
+      "type": "other",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "The study of 3 John should lead us to think about the nature of Christian leadership."
+    },
+    {
+      "id": "64-000-004-004-fb24c912",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, According to the New Testament, who are part of the royal priesthood and have received spiritual gifts necessary for the church?",
+      "answer": "All believers",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "According to the New Testament, all believers are part of the royal priesthood and all have received spiritual gifts necessary for the church."
+    },
+    {
+      "id": "64-000-004-004-383a9bc5",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, All believers are part of what?",
+      "answer": "The royal priesthood",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "According to the New Testament, all believers are part of the royal priesthood and all have received spiritual gifts necessary for the church."
+    },
+    {
+      "id": "64-000-004-004-93836882",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What have all believers received?",
+      "answer": "Spiritual gifts",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "According to the New Testament, all believers are part of the royal priesthood and all have received spiritual gifts necessary for the church."
+    },
+    {
+      "id": "64-000-004-004-c9acf5d3",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, According to the New Testament, all believers are part of the royal priesthood and all have received spiritual gifts necessary for what?",
+      "answer": "The church",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "According to the New Testament, all believers are part of the royal priesthood and all have received spiritual gifts necessary for the church."
+    },
+    {
+      "id": "64-000-004-004-ea797714",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, According to the New Testament, all believers are part of what? What have they received? What was it necessary for?",
+      "answer": "The royal priesthood, spiritual gifts, the church",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "According to the New Testament, all believers are part of the royal priesthood and all have received spiritual gifts necessary for the church."
+    },
+    {
+      "id": "64-000-004-004-fffc5eb0",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, According to what do all believers belong to the royal priesthood? Be specific.",
+      "answer": "The New Testament",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "According to the New Testament, all believers are part of the royal priesthood and all have received spiritual gifts necessary for the church."
+    },
+    {
+      "id": "64-000-004-004-ad25f507",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, A distinction between what two groups is foreign to the New Testament?",
+      "answer": "Laity and clergy",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "A distinction between laity and clergy is foreign to the New Testament."
+    },
+    {
+      "id": "64-000-004-004-a8ded705",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What is the distinction between laity and clergy to the New Testament?",
+      "answer": "Foreign",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "A distinction between laity and clergy is foreign to the New Testament."
+    },
+    {
+      "id": "64-000-004-004-68a8e6e8",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "True or False: According to the ABC 3 John Theology and Purpose, a distinction between laity and clergy is found throughout the New Testament.",
+      "answer": "False, foreign to it",
+      "type": "true_false",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "A distinction between laity and clergy is foreign to the New Testament."
+    },
+    {
+      "id": "64-000-004-004-b0432ad9",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, A distinction between ___ and ___ is ___ to the New ___.",
+      "answer": "A distinction between laity and clergy is foreign to the New Testament.",
+      "type": "other",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "A distinction between laity and clergy is foreign to the New Testament."
+    },
+    {
+      "id": "64-000-004-004-9cfa81c4",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Who has called some persons to leadership positions in the church?",
+      "answer": "God",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "However, God has called some persons to leadership positions in the church, and they should be respected."
+    },
+    {
+      "id": "64-000-004-004-ef2ecd00",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, God has called some persons to what kind of positions in the church?",
+      "answer": "Leadership",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "However, God has called some persons to leadership positions in the church, and they should be respected."
+    },
+    {
+      "id": "64-000-004-004-9f8e8175",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, God has called some persons to what?",
+      "answer": "Leadership positions in the church",
+      "type": "what",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "However, God has called some persons to leadership positions in the church, and they should be respected."
+    },
+    {
+      "id": "64-000-004-004-ec6f60cb",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What should be done for those God has called to leadership positions in the church?",
+      "answer": "Respected",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "However, God has called some persons to leadership positions in the church, and they should be respected."
+    },
+    {
+      "id": "64-000-004-004-6f3ad6a7",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What positions has God called some persons to? Where were they called to serve? What should be done for those persons?",
+      "answer": "Leadership, church, respected",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "However, God has called some persons to leadership positions in the church, and they should be respected."
+    },
+    {
+      "id": "64-000-004-004-55c9d2e0",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Who are not infallible and should not pretend to be?",
+      "answer": "Church leaders",
+      "type": "who",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "But church leaders are not infallible and should not pretend to be so."
+    },
+    {
+      "id": "64-000-004-004-27247c82",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Church leaders are not and should not pretend to be what?",
+      "answer": "Infallible",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "But church leaders are not infallible and should not pretend to be so."
+    },
+    {
+      "id": "64-000-004-004-1ca054e1",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What should church leaders not do?",
+      "answer": "Pretend to be infallible",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "But church leaders are not infallible and should not pretend to be so."
+    },
+    {
+      "id": "64-000-004-004-b60052bd",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "True or False: According to the ABC 3 John Theology and Purpose, church leaders are infallible.",
+      "answer": "False, not infallible",
+      "type": "true_false",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "But church leaders are not infallible and should not pretend to be so."
+    },
+    {
+      "id": "64-000-004-004-5eef8440",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, But church ___ are not ___ and should not ___ to be so.",
+      "answer": "But church leaders are not infallible and should not pretend to be so.",
+      "type": "other",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "But church leaders are not infallible and should not pretend to be so."
+    },
+    {
+      "id": "64-000-004-004-1cbe78bf",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, In some cases, there may even be what kind of reasons for complaints, but these should be presented carefully and lovingly?",
+      "answer": "Justified",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In some cases, there may even be justified reasons for complaints, but these should be presented carefully and lovingly."
+    },
+    {
+      "id": "64-000-004-004-ac5856dc",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, There may even be justified reasons for what?",
+      "answer": "Complaints",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In some cases, there may even be justified reasons for complaints, but these should be presented carefully and lovingly."
+    },
+    {
+      "id": "64-000-004-004-b922d26e",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, How should justified complaints be presented? Be specific.",
+      "answer": "Carefully and lovingly",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In some cases, there may even be justified reasons for complaints, but these should be presented carefully and lovingly."
+    },
+    {
+      "id": "64-000-004-004-75c720ff",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What should be done carefully and lovingly?",
+      "answer": "Presenting justified complaints",
+      "type": "what",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In some cases, there may even be justified reasons for complaints, but these should be presented carefully and lovingly."
+    },
+    {
+      "id": "64-000-004-004-6e6aec60",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "True or False: According to the ABC 3 John Theology and Purpose, justified complaints should be presented unemotionally.",
+      "answer": "False, carefully and lovingly",
+      "type": "true_false",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In some cases, there may even be justified reasons for complaints, but these should be presented carefully and lovingly."
+    },
+    {
+      "id": "64-000-004-004-aa64f4f7",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What should be presented, but only if they are what? In what two ways should they be presented?",
+      "answer": "Complaints, justified; carefully and lovingly",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In some cases, there may even be justified reasons for complaints, but these should be presented carefully and lovingly."
+    },
+    {
+      "id": "64-000-004-004-ca6300c2",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, In some cases, there may even be ___ reasons for ___, but these should be presented ___ and ___.",
+      "answer": "In some cases, there may even be justified reasons for complaints, but these should be presented carefully and lovingly.",
+      "type": "other",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "In some cases, there may even be justified reasons for complaints, but these should be presented carefully and lovingly."
+    },
+    {
+      "id": "64-000-004-004-f73a661a",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Who must indeed lead out, be shepherds, and most of all be examples for the rest of the body of Christ?",
+      "answer": "Leaders",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "Leaders must indeed lead out, be shepherds, and most of all be examples for the rest of the body of Christ."
+    },
+    {
+      "id": "64-000-004-004-467a6ec9",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What must a leader do? What two things must a leader be?",
+      "answer": "Lead out, be shepherds, be examples",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "Leaders must indeed lead out, be shepherds, and most of all be examples for the rest of the body of Christ."
+    },
+    {
+      "id": "64-000-004-004-393912a7",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What must leaders do most of all for the rest of the body of Christ?",
+      "answer": "Be examples",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "Leaders must indeed lead out, be shepherds, and most of all be examples for the rest of the body of Christ."
+    },
+    {
+      "id": "64-000-004-004-71d5dd0b",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, For whom must leaders be examples?",
+      "answer": "The rest of the body of Christ",
+      "type": "what",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "Leaders must indeed lead out, be shepherds, and most of all be examples for the rest of the body of Christ."
+    },
+    {
+      "id": "64-000-004-004-de803eb1",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Leaders must indeed lead out, be shepherds, and most of all be examples for the rest of the body of whom? Be specific.",
+      "answer": "Christ",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "Leaders must indeed lead out, be shepherds, and most of all be examples for the rest of the body of Christ."
+    },
+    {
+      "id": "64-000-004-004-48011a83",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What must leaders do most of all? For whom are they doing it?",
+      "answer": "Be examples, the rest of the body of Christ",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "Leaders must indeed lead out, be shepherds, and most of all be examples for the rest of the body of Christ."
+    },
+    {
+      "id": "64-000-004-004-73c5dda6",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, ___ must indeed ___ out, be ___, and most of all be ___ for the rest of the ___ of ___.",
+      "answer": "Leaders must indeed lead out, be shepherds, and most of all be examples for the rest of the body of Christ.",
+      "type": "other",
+      "points": 6,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "Leaders must indeed lead out, be shepherds, and most of all be examples for the rest of the body of Christ."
+    },
+    {
+      "id": "64-000-004-004-16436325",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What must leaders do for church members to perform the ministry to which they are called?",
+      "answer": "Equip them",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "They must equip church members to perform the ministry to which they are called."
+    },
+    {
+      "id": "64-000-004-004-c23a4d04",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Who must leaders equip to perform the ministry to which they are called?",
+      "answer": "Church members",
+      "type": "who",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "They must equip church members to perform the ministry to which they are called."
+    },
+    {
+      "id": "64-000-004-004-aabc7510",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What must church members be equipped to perform?",
+      "answer": "The ministry to which they are called",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "They must equip church members to perform the ministry to which they are called."
+    },
+    {
+      "id": "64-000-004-004-2e51e130",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, They must equip church members to perform the ministry to which they are what?",
+      "answer": "Called",
+      "type": "what",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "They must equip church members to perform the ministry to which they are called."
+    },
+    {
+      "id": "64-000-004-004-691a9c9c",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Who are they equipping? They are called to perform what?",
+      "answer": "Church members, ministry",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "They must equip church members to perform the ministry to which they are called."
+    },
+    {
+      "id": "64-000-004-004-f3a9f711",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, They must ___ ___ members to ___ the ___ to which they are ___.",
+      "answer": "They must equip church members to perform the ministry to which they are called.",
+      "type": "other",
+      "points": 5,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "They must equip church members to perform the ministry to which they are called."
+    },
+    {
+      "id": "64-000-004-004-7d216fc6",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Who was writing against conflicts of leadership in the church?",
+      "answer": "John",
+      "type": "who",
+      "points": 1,
+      "validatedBy": "human",
+      "difficulty": "easy",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "John was writing against conflicts of leadership in the church because of their threat to the unity of the church and their damage to its message."
+    },
+    {
+      "id": "64-000-004-004-0f657ba6",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, What was John writing against? Where was the problem?",
+      "answer": "Conflicts of leadership, in the church",
+      "type": "list",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "John was writing against conflicts of leadership in the church because of their threat to the unity of the church and their damage to its message."
+    },
+    {
+      "id": "64-000-004-004-0e4c0778",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, Who was writing against conflicts of leadership? Where were those conflicts of leadership?",
+      "answer": "John, in the church",
+      "type": "list",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "John was writing against conflicts of leadership in the church because of their threat to the unity of the church and their damage to its message."
+    },
+    {
+      "id": "64-000-004-004-ddea1f9b",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, John writes that the conflicts of leadership in the church were a threat to what? He also writes they were a damage to what?",
+      "answer": "The unity of the church, its message",
+      "type": "list",
+      "points": 4,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "John was writing against conflicts of leadership in the church because of their threat to the unity of the church and their damage to its message."
+    },
+    {
+      "id": "64-000-004-004-adb80b4c",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, John writes against conflicts of leadership in the church because they were a threat to what?",
+      "answer": "The unity of the church",
+      "type": "what",
+      "points": 3,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "John was writing against conflicts of leadership in the church because of their threat to the unity of the church and their damage to its message."
+    },
+    {
+      "id": "64-000-004-004-641f8d8f",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, John writes against conflicts of leadership in the church because they were a damage to what?",
+      "answer": "Its message",
+      "type": "what",
+      "points": 2,
+      "validatedBy": "human",
+      "difficulty": "medium",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "John was writing against conflicts of leadership in the church because of their threat to the unity of the church and their damage to its message."
+    },
+    {
+      "id": "64-000-004-004-c87d8070",
+      "ref": {
+        "startVerse": 4,
+        "endVerse": 4
+      },
+      "refLabel": "the ABC 3 John Theology and Purpose",
+      "question": "According to the ABC 3 John Theology and Purpose, John was writing against ___ of leadership in the ___ because of their ___ to the ___ of the church and their ___ to its ___.",
+      "answer": "John was writing against conflicts of leadership in the church because of their threat to the unity of the church and their damage to its message.",
+      "type": "other",
+      "points": 6,
+      "validatedBy": "human",
+      "difficulty": "hard",
+      "createdBy": "human",
+      "createdOn": "2026-12-12T09:00:00-05:00",
+      "updatedOn": "2026-12-12T09:00:00-05:00",
+      "sourceText": "John was writing against conflicts of leadership in the church because of their threat to the unity of the church and their damage to its message."
+    }
+  ],
+  "byVerse": {
+    "1": [
+      "64-000-001-001-0aee112a",
+      "64-000-001-001-90694a77",
+      "64-000-001-001-8ebbb837",
+      "64-000-001-001-07d08f87",
+      "64-000-001-001-7e4273f9",
+      "64-000-001-001-f4fd7d69",
+      "64-000-001-001-f11fc969",
+      "64-000-001-001-d07d4ae3"
+    ],
+    "2": [
+      "64-000-002-002-ca2cc3ae",
+      "64-000-002-002-acd1eeaa",
+      "64-000-002-002-01b00885",
+      "64-000-002-002-939c62a2",
+      "64-000-002-002-fe39def1"
+    ],
+    "3": [
+      "64-000-003-003-9ad45d5b",
+      "64-000-003-003-f909ac12",
+      "64-000-003-003-c7160408",
+      "64-000-003-003-cd7ea791",
+      "64-000-003-003-7aad7032",
+      "64-000-003-003-3f41e240",
+      "64-000-003-003-afa863c8",
+      "64-000-003-003-11e0203f",
+      "64-000-003-003-0a49069d",
+      "64-000-003-003-c7146139",
+      "64-000-003-003-fa3ff4f1",
+      "64-000-003-003-246e00eb",
+      "64-000-003-003-889f31bb",
+      "64-000-003-003-31c5291d",
+      "64-000-003-003-b771ace5",
+      "64-000-003-003-7ef564d6",
+      "64-000-003-003-d4fe427a",
+      "64-000-003-003-ef1fc418",
+      "64-000-003-003-c073cf30",
+      "64-000-003-003-1b311723",
+      "64-000-003-003-d2e69008"
+    ],
+    "4": [
+      "64-000-004-004-3b317020",
+      "64-000-004-004-361502fa",
+      "64-000-004-004-4b01f3f2",
+      "64-000-004-004-e9a42006",
+      "64-000-004-004-3f4304e1",
+      "64-000-004-004-52b224c4",
+      "64-000-004-004-d63d9591",
+      "64-000-004-004-6c536e3a",
+      "64-000-004-004-851d3dee",
+      "64-000-004-004-0230bf37",
+      "64-000-004-004-2f1d14f3",
+      "64-000-004-004-a8cf3ba4",
+      "64-000-004-004-3e367b6c",
+      "64-000-004-004-4c84679f",
+      "64-000-004-004-59b2f2c3",
+      "64-000-004-004-df1e9197",
+      "64-000-004-004-1ade3176",
+      "64-000-004-004-2c105f73",
+      "64-000-004-004-3fde3999",
+      "64-000-004-004-5a977e07",
+      "64-000-004-004-fb24c912",
+      "64-000-004-004-383a9bc5",
+      "64-000-004-004-93836882",
+      "64-000-004-004-c9acf5d3",
+      "64-000-004-004-ea797714",
+      "64-000-004-004-fffc5eb0",
+      "64-000-004-004-ad25f507",
+      "64-000-004-004-a8ded705",
+      "64-000-004-004-68a8e6e8",
+      "64-000-004-004-b0432ad9",
+      "64-000-004-004-9cfa81c4",
+      "64-000-004-004-ef2ecd00",
+      "64-000-004-004-9f8e8175",
+      "64-000-004-004-ec6f60cb",
+      "64-000-004-004-6f3ad6a7",
+      "64-000-004-004-55c9d2e0",
+      "64-000-004-004-27247c82",
+      "64-000-004-004-1ca054e1",
+      "64-000-004-004-b60052bd",
+      "64-000-004-004-5eef8440",
+      "64-000-004-004-1cbe78bf",
+      "64-000-004-004-ac5856dc",
+      "64-000-004-004-b922d26e",
+      "64-000-004-004-75c720ff",
+      "64-000-004-004-6e6aec60",
+      "64-000-004-004-aa64f4f7",
+      "64-000-004-004-ca6300c2",
+      "64-000-004-004-f73a661a",
+      "64-000-004-004-467a6ec9",
+      "64-000-004-004-393912a7",
+      "64-000-004-004-71d5dd0b",
+      "64-000-004-004-de803eb1",
+      "64-000-004-004-48011a83",
+      "64-000-004-004-73c5dda6",
+      "64-000-004-004-16436325",
+      "64-000-004-004-c23a4d04",
+      "64-000-004-004-aabc7510",
+      "64-000-004-004-2e51e130",
+      "64-000-004-004-691a9c9c",
+      "64-000-004-004-f3a9f711",
+      "64-000-004-004-7d216fc6",
+      "64-000-004-004-0f657ba6",
+      "64-000-004-004-0e4c0778",
+      "64-000-004-004-ddea1f9b",
+      "64-000-004-004-adb80b4c",
+      "64-000-004-004-641f8d8f",
+      "64-000-004-004-c87d8070"
+    ]
+  }
+}
