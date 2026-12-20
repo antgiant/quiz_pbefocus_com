@@ -13,7 +13,7 @@
 //  - The manifest and other small data files are served from cache and
 //    refreshed in the background, so new questions arrive on the next visit.
 
-const VERSION = "05a821bd89";
+const VERSION = "3fb8f7622d";
 const SHELL = [
   "assets/apple-touch-icon.png",
   "assets/css/brand.css",
