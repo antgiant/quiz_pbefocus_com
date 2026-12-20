@@ -35,7 +35,7 @@ import {
   mergeCustomQuestions,
   rowsToQuestions,
 } from "./custom-questions.js";
-import { DataService, pickDefaultYear } from "./data-service.js";
+import { DataService, pickDefaultYear, pickVisibleYears } from "./data-service.js";
 import { decodeImportHash, studyPresetsToProfiles } from "./import-study.js";
 import { exportPowerPoint } from "./exporters.js";
 import { loadVendor } from "./lazy-vendor.js";
@@ -378,7 +378,9 @@ function renderControls() {
   const settings = active.settings;
   settings.selectedDifficulties = normalizeSelectedDifficulties(settings.selectedDifficulties);
 
-  renderYearOptionsWithScope(el.yearSelect, appState.years, appState.manifest);
+  // Only this season and the next, plus any season a person has saved settings for
+  const savedYearIds = appState.storage.profiles.map((profile) => profile.settings?.yearId).filter(Boolean);
+  renderYearOptionsWithScope(el.yearSelect, pickVisibleYears(appState.years, [...savedYearIds, settings.yearId]), appState.manifest);
   el.yearSelect.value = settings.yearId;
   el.totalCountInput.value = settings.totalCount;
   el.perVerseInput.value = settings.perVerse;

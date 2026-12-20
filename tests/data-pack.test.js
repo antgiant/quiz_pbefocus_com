@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { DataService, currentSeasonStart, pickDefaultYear } from "../assets/js/data-service.js";
+import { DataService, currentSeasonStart, pickDefaultYear, pickVisibleYears } from "../assets/js/data-service.js";
 import { loadVendor } from "../assets/js/lazy-vendor.js";
 import { AnalysisStore } from "../assets/js/analysis-store.js";
 import { PackStore } from "../assets/js/pack-store.js";
@@ -225,6 +225,23 @@ describe("default season", () => {
     expect(pickDefaultYear(years, new Date(2030, 9, 1)).id).toBe("2027-2028");
     expect(pickDefaultYear(years, new Date(2005, 9, 1)).id).toBe("2011-2012");
     expect(pickDefaultYear([{ id: "x", name: "Custom", scope: {} }], new Date()).id).toBe("x");
+  });
+
+  it("shows only this season and the next, plus Custom", () => {
+    const ids = (saved, now) => pickVisibleYears(years, saved, now).map((year) => year.id);
+    expect(ids([], new Date(2026, 9, 23))).toEqual(["2026-current", "2027-2028", "custom-all"]);
+    expect(ids([], new Date(2027, 2, 15))).toEqual(["2026-current", "2027-2028", "custom-all"]);
+    expect(ids([], new Date(2027, 8, 1))).toEqual(["2027-2028", "custom-all"]);
+  });
+
+  it("also shows seasons that someone has saved data for", () => {
+    expect(pickVisibleYears(years, ["2011-2012", "2030-2031"], new Date(2026, 9, 23)).map((year) => year.id)).toEqual([
+      "2011-2012",
+      "2026-current",
+      "2027-2028",
+      "2030-2031",
+      "custom-all",
+    ]);
   });
 });
 
