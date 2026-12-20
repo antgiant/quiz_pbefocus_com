@@ -227,15 +227,15 @@ describe("default season", () => {
     expect(pickDefaultYear([{ id: "x", name: "Custom", scope: {} }], new Date()).id).toBe("x");
   });
 
-  it("shows only this season and the next, plus Custom", () => {
+  it("shows only this season and the next", () => {
     const ids = (saved, now) => pickVisibleYears(years, saved, now).map((year) => year.id);
-    expect(ids([], new Date(2026, 9, 23))).toEqual(["2026-current", "2027-2028", "custom-all"]);
-    expect(ids([], new Date(2027, 2, 15))).toEqual(["2026-current", "2027-2028", "custom-all"]);
-    expect(ids([], new Date(2027, 8, 1))).toEqual(["2027-2028", "custom-all"]);
+    expect(ids([], new Date(2026, 9, 23))).toEqual(["2026-current", "2027-2028"]);
+    expect(ids([], new Date(2027, 2, 15))).toEqual(["2026-current", "2027-2028"]);
+    expect(ids([], new Date(2027, 8, 1))).toEqual(["2027-2028"]);
   });
 
   it("also shows seasons that someone has saved data for", () => {
-    expect(pickVisibleYears(years, ["2011-2012", "2030-2031"], new Date(2026, 9, 23)).map((year) => year.id)).toEqual([
+    expect(pickVisibleYears(years, ["2011-2012", "2030-2031", "custom-all"], new Date(2026, 9, 23)).map((year) => year.id)).toEqual([
       "2011-2012",
       "2026-current",
       "2027-2028",

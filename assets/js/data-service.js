@@ -200,9 +200,9 @@ export function pickDefaultYear(years, now = new Date()) {
   return earlier?.year || years?.[0] || null;
 }
 
-// The years offered in the picker: the current season and the next one, plus any season
-// someone has saved data for (`savedYearIds`, e.g. the year a person is set to) and any
-// entry that is not a named season (like "Custom - Entire Bible")
+// The years offered in the picker: the current season and the next one, plus anything
+// someone has saved data for (`savedYearIds`, e.g. the year a person is set to). Entries
+// that are not a named season, like "Custom - Entire Bible", only show for saved data.
 export function pickVisibleYears(years, savedYearIds = [], now = new Date()) {
   const start = currentSeasonStart(now);
   const saved = new Set(savedYearIds);
@@ -212,7 +212,7 @@ export function pickVisibleYears(years, savedYearIds = [], now = new Date()) {
     }
     const seasonStart = Number(/^(\d{4})-\d{4}$/.exec(String(year.name))?.[1]);
     if (!Number.isInteger(seasonStart)) {
-      return true;
+      return false;
     }
     return seasonStart === start || seasonStart === start + 1;
   });
