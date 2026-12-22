@@ -1,11 +1,11 @@
 // Run with `npm run test:node` (Node's own test runner; no packages needed)
-import test from "node:test";
+// Blocks for each person: nothing anyone saved is lost (assets/js/blocks.js)
 import assert from "node:assert/strict";
-import { emptyState, putSeason, putBlock, remove } from "../../assets/js/teams/model.js";
+import { emptyState, putSeason, putBlock, remove } from "../assets/js/teams/model.js";
 import {
   assignBlocks, useOwnChapters, keepHandEdit, refreshFromBlocks, matchingBlock, picksForBlocks, blockWeights, seasonOptions, usesBlocks,
-} from "../../assets/js/blocks.js";
-import { loadState } from "../../assets/js/storage.js";
+} from "../assets/js/blocks.js";
+import { loadState } from "../assets/js/storage.js";
 
 function shared() {
   let s = putSeason(emptyState(), { id: "s27", name: "2026-2027", yearId: "2026-current" }, 1);

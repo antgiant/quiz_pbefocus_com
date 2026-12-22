@@ -57,5 +57,5 @@ so they work offline. Status colors (`--danger`, `--ok`) are deliberately not pa
 - `assets/js/teams/` and `assets/css/pbe-builders.css` are **vendored copies** of `pbefocus.com/shared/teams/` -- do not
   edit them here. Change them in the `pbefocus.com` repo and run `node scripts/sync-teams.mjs` there.
 - `assets/js/blocks.js` is Quiz's own part: a person's `blockIds` (primary first) set their chapters, and their own picks
-  are kept in `ownPicks` while blocks are on. It must never drop a person's picks; `npm run test:node` checks this.
+  are kept in `ownPicks` while blocks are on. It must never drop a person's picks; `tests/blocks.test.js` checks this.
 - The shared list and Yjs load after startup (`startSharedTeams` in main.js, `loadVendor("yjs")`), never blocking it.
