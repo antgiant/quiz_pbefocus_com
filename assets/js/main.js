@@ -39,6 +39,16 @@ import { DataService, pickDefaultYear, pickVisibleYears } from "./data-service.j
 import { decodeImportHash, studyPresetsToProfiles } from "./import-study.js";
 import { exportPowerPoint } from "./exporters.js";
 import { loadVendor } from "./lazy-vendor.js";
+import { blocksOf } from "./teams/model.js";
+import {
+  assignBlocks,
+  keepHandEdit,
+  matchingBlock,
+  refreshFromBlocks,
+  seasonOptions,
+  useOwnChapters,
+  usesBlocks,
+} from "./blocks.js";
 import { registerServiceWorker } from "./sw-register.js";
 import { generateQuestions, reblankQuestions } from "./quiz-engine.js";
 import {
@@ -85,6 +95,7 @@ const customStore = new CustomStore();
 // Read at once; the page waits for it in bootstrap
 const customQuestionsReady = customStore.get();
 const appState = {
+  teams: null, // the shared team and block list (assets/js/teams/client.js), once loaded
   storage: loadState(),
   custom: [],
   years: [],
@@ -125,6 +136,16 @@ const el = {
   profileNameInput: document.getElementById("profileNameInput"),
   peopleList: document.getElementById("peopleList"),
   peopleAnnouncer: document.getElementById("peopleAnnouncer"),
+  blocksFieldset: document.getElementById("blocksFieldset"),
+  primaryBlockSelect: document.getElementById("primaryBlockSelect"),
+  secondaryBlockSelect: document.getElementById("secondaryBlockSelect"),
+  thirdBlockSelect: document.getElementById("thirdBlockSelect"),
+  blocksMatch: document.getElementById("blocksMatch"),
+  blocksMatchText: document.getElementById("blocksMatchText"),
+  useMatchBtn: document.getElementById("useMatchBtn"),
+  editBlocksBtn: document.getElementById("editBlocksBtn"),
+  editTeamsBtn: document.getElementById("editTeamsBtn"),
+  blocksStatus: document.getElementById("blocksStatus"),
   typeMixHelp: document.getElementById("typeMixHelp"),
   fillInBlankFieldset: document.getElementById("fillInBlankFieldset"),
   blankModeRadios: document.querySelectorAll('input[name="blankMode"]'),
@@ -759,6 +780,134 @@ function renderProfileArea() {
   const several = appState.storage.profiles.length > 1;
   el.editingBanner.hidden = !several;
   el.editingBannerName.textContent = active.name;
+  renderBlocksArea();
+}
+
+// --- Blocks and teams, shared with the other PBEfocus.com sites (assets/js/teams, blocks.js) ---
+
+// The shared list loads after the app is ready, so it never slows the first questions down
+async function startSharedTeams() {
+  try {
+    await loadVendor("yjs");
+    const { connectTeams } = await import("./teams/client.js");
+    appState.teams = connectTeams();
+    appState.teams.subscribe((state, status) => onSharedTeamsChange(state, status !== "connecting"));
+  } catch (error) {
+    el.blocksStatus.textContent = "Blocks and teams couldn't load. Everything else works as usual.";
+  }
+}
+
+function onSharedTeamsChange(state, settled) {
+  const activeId = appState.storage.activeProfileId;
+  let changed = false;
+  let activeChanged = false;
+  for (const profile of appState.storage.profiles) {
+    if (refreshFromBlocks(profile, state, { settled })) {
+      changed = true;
+      if (profile.id === activeId) activeChanged = true;
+    }
+  }
+  if (changed) saveState(appState.storage);
+  renderBlocksArea();
+  if (activeChanged) {
+    renderControls();
+    refreshScopeThenGenerate();
+  }
+}
+
+// Seasons for the builders, the one being edited first
+function builderSeasons() {
+  const active = getActiveProfile(appState.storage);
+  const options = seasonOptions(pickVisibleYears(appState.years, [active.settings.yearId]), appState.manifest);
+  return options.sort((a, b) => (b.yearId === active.settings.yearId) - (a.yearId === active.settings.yearId));
+}
+
+// The season whose blocks this person can pick: the one their blocks are in, else their year's
+function seasonForProfile(state, profile) {
+  const own = state.blocks.find((b) => b.id === profile.blockIds?.[0]);
+  if (own) return state.seasons.find((s) => s.id === own.seasonId) || null;
+  return state.seasons.find((s) => s.yearId === profile.settings.yearId) || null;
+}
+
+function fillBlockSelect(select, blocks, value, firstLabel) {
+  select.replaceChildren(new Option(firstLabel, ""), ...blocks.map((b) => new Option(b.name, b.id)));
+  select.value = value || "";
+}
+
+function renderBlocksArea() {
+  if (!el.blocksFieldset) return;
+  const teams = appState.teams;
+  const ready = Boolean(teams);
+  el.editBlocksBtn.disabled = !ready || !appState.years.length;
+  el.editTeamsBtn.disabled = !ready;
+  if (!ready) {
+    [el.primaryBlockSelect, el.secondaryBlockSelect, el.thirdBlockSelect].forEach((select) => (select.disabled = true));
+    return;
+  }
+  const state = teams.state;
+  const active = getActiveProfile(appState.storage);
+  const season = seasonForProfile(state, active);
+  const blocks = season ? blocksOf(state, season.id) : [];
+  const ids = usesBlocks(active) ? active.blockIds : [];
+  fillBlockSelect(el.primaryBlockSelect, blocks, ids[0], "My own chapters");
+  fillBlockSelect(el.secondaryBlockSelect, blocks, ids[1], "None");
+  fillBlockSelect(el.thirdBlockSelect, blocks, ids[2], "None");
+  el.primaryBlockSelect.disabled = !blocks.length;
+  el.secondaryBlockSelect.disabled = !ids.length;
+  el.thirdBlockSelect.disabled = ids.length < 2;
+
+  const match = season ? matchingBlock(active, state, season.id) : null;
+  el.blocksMatch.hidden = !match;
+  if (match) {
+    el.blocksMatchText.textContent = `${active.name}'s chapters match ${match.name}.`;
+    el.useMatchBtn.textContent = `Use ${match.name} instead`;
+    el.useMatchBtn.dataset.blockId = match.id;
+  }
+
+  if (!blocks.length) {
+    el.blocksStatus.textContent = "No blocks yet. Set up blocks once and Score, Flash Cards and the other PBEfocus.com sites get them too.";
+  } else if (ids.length) {
+    const names = ids.map((id) => blocks.find((b) => b.id === id)?.name).filter(Boolean);
+    el.blocksStatus.textContent = `Chapters come from ${names.join(", ")}. ${active.name}'s own chapters are saved; pick "My own chapters" to go back to them.`;
+  } else {
+    el.blocksStatus.textContent = "";
+  }
+}
+
+function onBlockSelectChange() {
+  const state = appState.teams?.state;
+  if (!state) return;
+  const active = getActiveProfile(appState.storage);
+  const ids = [el.primaryBlockSelect.value, el.secondaryBlockSelect.value, el.thirdBlockSelect.value];
+  if (!ids[0]) {
+    useOwnChapters(active);
+  } else {
+    assignBlocks(active, state, ids, appState.years.map((year) => year.id));
+  }
+  saveState(appState.storage);
+  renderControls();
+  renderBlocksArea();
+  refreshScopeThenGenerate();
+}
+
+// Ticking chapters or changing weights by hand makes them the person's own picks again
+function noteHandEdit() {
+  const active = getActiveProfile(appState.storage);
+  if (!keepHandEdit(active)) return;
+  saveState(appState.storage);
+  renderBlocksArea();
+  setStatus(`${active.name} now uses their own chapters, since you changed them by hand.`, "ok");
+}
+
+async function openBuilder(kind) {
+  if (!appState.teams) return;
+  const { openBlocksBuilder, openTeamBuilder } = await import("./teams/builders.js");
+  const seasons = builderSeasons();
+  if (kind === "blocks") {
+    openBlocksBuilder({ teams: appState.teams, seasons });
+  } else {
+    openTeamBuilder({ teams: appState.teams, seasons, people: appState.storage.profiles.map((profile) => profile.name) });
+  }
 }
 
 function announcePeople(message) {
@@ -1100,6 +1249,7 @@ function getChapterVerseControls(bookId, chapter) {
 }
 
 function applyChapterVerseSelection(bookId, chapter, mode) {
+  noteHandEdit();
   const controls = getChapterVerseControls(bookId, chapter);
   if (!controls || !controls.verseToggles.length) {
     return;
@@ -1188,6 +1338,9 @@ function wireScopeEvents() {
     const target = event.target;
     if (!(target instanceof HTMLInputElement)) {
       return;
+    }
+    if (["book-toggle", "chapter-toggle", "verse-toggle", "chapter-weight"].includes(target.dataset.role)) {
+      noteHandEdit();
     }
 
     if (target.dataset.role === "book-toggle") {
@@ -2592,6 +2745,17 @@ function wireInteractiveEnterKey() {
 }
 
 function wireEvents() {
+  [el.primaryBlockSelect, el.secondaryBlockSelect, el.thirdBlockSelect].forEach((select) =>
+    select?.addEventListener("change", onBlockSelectChange)
+  );
+  el.useMatchBtn?.addEventListener("click", () => {
+    el.primaryBlockSelect.value = el.useMatchBtn.dataset.blockId;
+    el.secondaryBlockSelect.value = "";
+    el.thirdBlockSelect.value = "";
+    onBlockSelectChange();
+  });
+  el.editBlocksBtn?.addEventListener("click", () => openBuilder("blocks"));
+  el.editTeamsBtn?.addEventListener("click", () => openBuilder("teams"));
   el.settingsToggle.addEventListener("click", () => toggleSection("settings"));
   el.quizToggle.addEventListener("click", () => toggleSection("quiz"));
   el.modeSimpleBtn.addEventListener("click", () => setSetupMode("simple"));
@@ -2745,6 +2909,7 @@ function wireEvents() {
   });
 
   el.yearSelect.addEventListener("change", () => {
+    noteHandEdit();
     const active = getActiveProfile(appState.storage);
     active.settings.yearId = el.yearSelect.value;
     seedScopeFromYear(active);
@@ -2754,6 +2919,7 @@ function wireEvents() {
   });
 
   el.resetWeightsBtn.addEventListener("click", () => {
+    noteHandEdit();
     const active = getActiveProfile(appState.storage);
     active.chapterWeights = {};
     saveState(appState.storage);
@@ -2868,6 +3034,7 @@ async function bootstrap() {
     setStatus("Ready. Questions update automatically as you change selections.", "ok");
     saveState(appState.storage);
     offerStudyToolImport();
+    startSharedTeams();
   } catch (error) {
     setStatus(`${error.message}. If running from file://, regenerate local bundle first.`, "warn");
   }

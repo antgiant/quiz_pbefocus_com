@@ -13,6 +13,7 @@
     <meta name="theme-color" content="#071016" media="(prefers-color-scheme: dark)" />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <link rel="stylesheet" href="assets/css/brand.css" />
+    <link rel="stylesheet" href="assets/css/pbe-builders.css" />
     <link rel="stylesheet" href="assets/css/print.css?v=9fac6a8" media="print" />
     <!-- Start the startup data and the module graph downloading in parallel with the page -->
     <link rel="preload" as="fetch" href="questions/v1/manifest.json" crossorigin />
@@ -243,6 +244,28 @@
           </p>
           <ol id="peopleList" class="people-list" aria-describedby="peopleHelp"></ol>
           <p id="peopleAnnouncer" class="visually-hidden" role="status" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset id="blocksFieldset" class="people-fieldset blocks-fieldset">
+          <legend>Blocks</legend>
+          <p class="weight-help" id="blocksHelp">
+            Give this person a primary and a secondary block, and their chapters come from those blocks. The primary
+            block gets about twice the questions. Blocks and teams are shared with the other PBEfocus.com sites on this device.
+          </p>
+          <div class="blocks-row">
+            <label>Primary block <select id="primaryBlockSelect" aria-describedby="blocksHelp" disabled></select></label>
+            <label>Secondary block <select id="secondaryBlockSelect" disabled></select></label>
+            <label>Third block <select id="thirdBlockSelect" disabled></select></label>
+          </div>
+          <p id="blocksMatch" class="blocks-match" hidden>
+            <span id="blocksMatchText"></span>
+            <button id="useMatchBtn" type="button"></button>
+          </p>
+          <p id="blocksStatus" class="weight-help" role="status" aria-live="polite"></p>
+          <div class="profile-actions">
+            <button id="editBlocksBtn" type="button" disabled>Set up blocks</button>
+            <button id="editTeamsBtn" type="button" disabled>Teams</button>
+          </div>
         </fieldset>
       </section>
 

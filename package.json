@@ -12,7 +12,8 @@
     "check:data": "node scripts/build-data.mjs --check",
     "build:vendor-spelling": "node scripts/build-vendor-spelling.mjs",
     "bench:fixture": "node scripts/bench/make-fixture.mjs",
-    "bench": "node scripts/bench/run.mjs"
+    "bench": "node scripts/bench/run.mjs",
+    "test:node": "node --test tests/node/*.node-test.mjs"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^2.1.8",

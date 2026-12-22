@@ -1804,3 +1804,8 @@ button:disabled {
 #ownQuestionsLabel[hidden] {
   display: none;
 }
+
+/* Blocks for each person (see assets/js/blocks.js) */
+.blocks-row { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.blocks-row label { display: flex; flex-direction: column; gap: 4px; }
+.blocks-match { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 8px 0 0; }

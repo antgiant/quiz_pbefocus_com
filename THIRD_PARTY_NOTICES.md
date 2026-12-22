@@ -4,6 +4,13 @@ This project vendors third-party JavaScript libraries under `assets/vendor/`.
 
 ## Included Dependencies
 
+### Yjs (with lib0 and y-indexeddb)
+- Package: `yjs` 13.6, built together with `lib0` and `y-indexeddb` (the same build Score Keeper uses)
+- Upstream: https://github.com/yjs/yjs, https://github.com/dmonad/lib0, https://github.com/yjs/y-indexeddb
+- Vendored file: `assets/vendor/yjs-bundle.min.js` (copied from the pbefocus.com repo by `scripts/sync-teams.mjs` there)
+- License: MIT (`licenses/yjs/LICENSE`, `licenses/lib0/LICENSE`, `licenses/y-indexeddb/LICENSE`)
+- Used for: the team and block list shared with the other PBEfocus.com sites, loaded after the app starts
+
 ### JSZip
 - Package: `jszip`
 - Version: `3.10.1`

@@ -215,6 +215,7 @@ export function buildPackIndex(packs) {
 const SHELL_DIRS = [
   ["assets/css", /\.css$/],
   ["assets/js", /\.js$/],
+  ["assets/js/teams", /\.js$/],
 ];
 const SHELL_FILES = [
   "index.html",
@@ -226,6 +227,7 @@ const SHELL_FILES = [
   "assets/vendor/compromise.min.js",
   "assets/vendor/jszip.min.js",
   "assets/vendor/spelling.js",
+  "assets/vendor/yjs-bundle.min.js",
 ];
 
 export async function buildServiceWorker(siteRoot, templateText) {

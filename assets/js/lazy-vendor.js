@@ -12,6 +12,11 @@ const VENDORS = {
     ready: () => typeof globalThis.JSZip === "function",
     files: [{ src: "assets/vendor/jszip.min.js" }],
   },
+  // The shared team and block list (assets/js/teams) keeps its data as a Yjs document
+  yjs: {
+    ready: () => typeof globalThis.Y?.Doc === "function",
+    files: [{ src: "assets/vendor/yjs-bundle.min.js" }],
+  },
   pptx: {
     ready: () => typeof globalThis.JSZip === "function",
     files: [
