@@ -13,10 +13,11 @@
 //  - The manifest and other small data files are served from cache and
 //    refreshed in the background, so new questions arrive on the next visit.
 
-const VERSION = "c6a1e0b765";
+const VERSION = "b902645ce2";
 const SHELL = [
   "assets/apple-touch-icon.png",
   "assets/css/brand.css",
+  "assets/css/pbe-builders.css",
   "assets/css/print.css",
   "assets/css/styles.css",
   "assets/hero-bible.webp",
@@ -24,6 +25,7 @@ const SHELL = [
   "assets/js/answer-grader.js",
   "assets/js/answer-match.js",
   "assets/js/blank-engine.js",
+  "assets/js/blocks.js",
   "assets/js/confetti.js",
   "assets/js/constants.js",
   "assets/js/custom-questions.js",
@@ -41,6 +43,12 @@ const SHELL = [
   "assets/js/renderers.js",
   "assets/js/storage.js",
   "assets/js/sw-register.js",
+  "assets/js/teams/builders.js",
+  "assets/js/teams/client.js",
+  "assets/js/teams/drafts.js",
+  "assets/js/teams/model.js",
+  "assets/js/teams/seasons.js",
+  "assets/js/teams/ydoc.js",
   "assets/js/utils.js",
   "assets/js/verse-store.js",
   "assets/site-mark-dark.svg",
@@ -48,6 +56,7 @@ const SHELL = [
   "assets/vendor/compromise.min.js",
   "assets/vendor/jszip.min.js",
   "assets/vendor/spelling.js",
+  "assets/vendor/yjs-bundle.min.js",
   "favicon.ico",
   "index.html"
 ];
