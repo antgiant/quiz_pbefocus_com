@@ -71,7 +71,9 @@ export function splitRange(range, verse, books) {
   ];
 }
 
-export function blocksDraft(state, option, defaultCount = 6) {
+const defaultBlockName = (n) => `Block ${n}`;
+
+export function blocksDraft(state, option, defaultCount = 6, blockName = defaultBlockName) {
   const season = state.seasons.find((s) => s.yearId && s.yearId === option.yearId);
   const blocks = season ? blocksOf(state, season.id) : [];
   if (blocks.length) {
@@ -87,15 +89,15 @@ export function blocksDraft(state, option, defaultCount = 6) {
     seasonId: season?.id || newId(),
     seasonName: season?.name || option.name,
     yearId: option.yearId,
-    blocks: split.map((ranges, i) => ({ id: newId(), name: `Block ${i + 1}`, ranges })),
+    blocks: split.map((ranges, i) => ({ id: newId(), name: blockName(i + 1), ranges })),
   };
 }
 
 // Changes the number of blocks: new ones start empty; removed ones hand their chapters to the last kept block
-export function resizeBlocks(draft, count) {
+export function resizeBlocks(draft, count, blockName = defaultBlockName) {
   const n = Math.max(1, Math.min(LIMITS.blocksPerSeason, Math.floor(count) || 1));
   const blocks = draft.blocks.map((b) => ({ ...b, ranges: [...b.ranges] }));
-  while (blocks.length < n) blocks.push({ id: newId(), name: `Block ${blocks.length + 1}`, ranges: [] });
+  while (blocks.length < n) blocks.push({ id: newId(), name: blockName(blocks.length + 1), ranges: [] });
   while (blocks.length > n) {
     const gone = blocks.pop();
     blocks[blocks.length - 1].ranges.push(...gone.ranges);
