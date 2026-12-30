@@ -416,26 +416,172 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
     return `v${formatNumberRanges(selection)}`;
   }
 
-  container.innerHTML = "";
-  container.classList.add("selectors");
-  let renderedBookCount = 0;
-
-  for (const book of manifest.books) {
+  // One chapter's row: tick box, percent, and its verse (or commentary section) picker
+  function buildChapterRow(book, chapter, title) {
     const selectedChapters = selectedScope[book.id] || [];
-    const scopedChapterNumbers = Array.isArray(scopeLimit?.[book.id])
-      ? scopeLimit[book.id]
-      : null;
+    const chapterLabel = document.createElement("label");
+    chapterLabel.className = "chapter-check chapter-header";
+    const chapterToggle = document.createElement("input");
+    chapterToggle.type = "checkbox";
+    chapterToggle.dataset.bookId = book.id;
+    chapterToggle.dataset.chapter = String(chapter.number);
+    chapterToggle.dataset.role = "chapter-toggle";
+    chapterToggle.checked = selectedChapters.includes(chapter.number);
+    const chapterNumber = document.createElement("span");
+    chapterNumber.className = "chapter-number";
+    chapterNumber.textContent = title;
+    chapterLabel.append(chapterToggle, chapterNumber);
 
-    if (scopeLimit && (!scopedChapterNumbers || scopedChapterNumbers.length === 0)) {
-      continue;
+    const weightLabel = document.createElement("label");
+    weightLabel.className = "chapter-weight";
+    weightLabel.title = "Share of questions from this chapter. Leave blank to split the remainder evenly.";
+    const weightInput = document.createElement("input");
+    weightInput.type = "number";
+    weightInput.min = "0";
+    weightInput.max = "100";
+    weightInput.step = "any";
+    weightInput.placeholder = "auto";
+    weightInput.inputMode = "decimal";
+    weightInput.dataset.role = "chapter-weight";
+    weightInput.dataset.bookId = book.id;
+    weightInput.dataset.chapter = String(chapter.number);
+    weightInput.setAttribute(
+      "aria-label",
+      `${book.name} ${chapter.number === 0 ? COMMENTARY_LABEL : `chapter ${chapter.number}`} percent of questions`
+    );
+    weightInput.disabled = !chapterToggle.checked;
+    const savedWeight = chapterWeights[chapterKey(book.id, chapter.number)];
+    if (Number.isFinite(savedWeight)) {
+      weightInput.value = String(savedWeight);
+    }
+    weightLabel.append(weightInput, document.createTextNode("%"));
+
+    const chapterRow = document.createElement("div");
+    chapterRow.className = "chapter-with-verses scope-chapter-row";
+
+    const chapterHeaderRow = document.createElement("div");
+    chapterHeaderRow.className = "chapter-selector-row";
+
+    const verseToggleWrap = document.createElement("details");
+    verseToggleWrap.className = "scope-verse-details";
+    verseToggleWrap.dataset.bookId = book.id;
+    verseToggleWrap.dataset.chapter = String(chapter.number);
+
+    const totalVerses = Number(chapter.verses) || 0;
+    const verseSelection = normalizeVerseSelection(book.id, chapter.number, totalVerses);
+    const names = sectionNames(chapter);
+    const unit = names ? "Sections" : "Verses";
+    const verseSummaryText = verseSummaryForSelection(verseSelection, totalVerses, names);
+
+    const verseSummary = document.createElement("summary");
+    verseSummary.dataset.role = "verse-summary";
+    verseSummary.textContent = verseSummaryText === "Verses" ? unit : `${unit}: ${verseSummaryText}`;
+    verseSummary.title = `Show or hide this ${names ? "commentary's sections" : "chapter's verses"}`;
+    verseToggleWrap.append(verseSummary);
+
+    const versesGrid = document.createElement("div");
+    versesGrid.className = "chapter-grid verse-grid scope-verses-grid";
+    // A commentary's sections are listed one under another, by name
+    versesGrid.classList.toggle("scope-sections-list", Boolean(names));
+
+    if (totalVerses > 0) {
+      const verseActions = document.createElement("div");
+      verseActions.className = "scope-verse-actions";
+
+      const allBtn = document.createElement("button");
+      allBtn.type = "button";
+      allBtn.dataset.role = "verse-select-all";
+      allBtn.dataset.bookId = book.id;
+      allBtn.dataset.chapter = String(chapter.number);
+      allBtn.textContent = "All";
+
+      const clearBtn = document.createElement("button");
+      clearBtn.type = "button";
+      clearBtn.dataset.role = "verse-clear-all";
+      clearBtn.dataset.bookId = book.id;
+      clearBtn.dataset.chapter = String(chapter.number);
+      clearBtn.textContent = "Clear";
+
+      const rangeWrap = document.createElement("label");
+      rangeWrap.className = "scope-verse-range";
+      rangeWrap.textContent = "Range";
+
+      const rangeStart = document.createElement("input");
+      rangeStart.type = "number";
+      rangeStart.min = "1";
+      rangeStart.max = String(totalVerses);
+      rangeStart.placeholder = "1";
+      rangeStart.dataset.role = "verse-range-start";
+      rangeStart.dataset.bookId = book.id;
+      rangeStart.dataset.chapter = String(chapter.number);
+
+      const rangeEnd = document.createElement("input");
+      rangeEnd.type = "number";
+      rangeEnd.min = "1";
+      rangeEnd.max = String(totalVerses);
+      rangeEnd.placeholder = String(totalVerses);
+      rangeEnd.dataset.role = "verse-range-end";
+      rangeEnd.dataset.bookId = book.id;
+      rangeEnd.dataset.chapter = String(chapter.number);
+
+      const rangeBtn = document.createElement("button");
+      rangeBtn.type = "button";
+      rangeBtn.dataset.role = "verse-apply-range";
+      rangeBtn.dataset.bookId = book.id;
+      rangeBtn.dataset.chapter = String(chapter.number);
+      rangeBtn.textContent = "Apply";
+
+      rangeWrap.append(rangeStart, rangeEnd);
+      // A range of numbers means nothing for named sections
+      verseActions.append(allBtn, clearBtn, ...(names ? [] : [rangeWrap, rangeBtn]));
+      verseToggleWrap.append(verseActions);
+
+      for (let verse = 1; verse <= totalVerses; verse += 1) {
+        const verseLabel = document.createElement("label");
+        verseLabel.className = "chapter-check verse-check";
+        const verseToggle = document.createElement("input");
+        verseToggle.type = "checkbox";
+        verseToggle.dataset.role = "verse-toggle";
+        verseToggle.dataset.bookId = book.id;
+        verseToggle.dataset.chapter = String(chapter.number);
+        verseToggle.dataset.verse = String(verse);
+        verseToggle.dataset.totalVerses = String(totalVerses);
+          verseToggle.checked = verseSelection ? verseSelection.includes(verse) : true;
+        const verseNumber = document.createElement("span");
+        verseNumber.className = "chapter-number";
+        verseNumber.textContent = names ? names[verse - 1] : String(verse);
+        if (names) {
+          verseToggle.dataset.label = names[verse - 1];
+        }
+        verseLabel.append(verseToggle, verseNumber);
+        versesGrid.append(verseLabel);
+      }
+    } else {
+      const empty = document.createElement("p");
+      empty.className = "scope-empty verse-placeholder";
+      empty.textContent = "No verse metadata";
+      versesGrid.append(empty);
     }
 
-    // A book's commentary (chapter 0) is always offered alongside its chapters, but only ticked by hand
+    verseToggleWrap.append(versesGrid);
+    chapterHeaderRow.append(chapterLabel, weightLabel, verseToggleWrap);
+    chapterRow.append(chapterHeaderRow);
+    return chapterRow;
+  }
+
+  // The chapters of a book that the current season and filters let through, commentary included
+  function visibleChaptersFor(book) {
+    const scopedChapterNumbers = Array.isArray(scopeLimit?.[book.id]) ? scopeLimit[book.id] : null;
+    if (scopeLimit && (!scopedChapterNumbers || scopedChapterNumbers.length === 0)) {
+      return [];
+    }
+
+    // A book's commentary (chapter 0) is always offered, but only ticked by hand
     const chapterPool = scopeLimit
       ? book.chapters.filter((chapter) => chapter.number === 0 || scopedChapterNumbers.includes(chapter.number))
       : book.chapters;
 
-    const visibleChapters = book.chapters.filter((chapter) => {
+    return book.chapters.filter((chapter) => {
       if (!chapterPool.includes(chapter)) {
         return false;
       }
@@ -444,11 +590,49 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
         return true;
       }
 
-      const chapterKey = `${book.id}:${chapter.number}`;
-      return chapterAvailability.get(chapterKey) !== false;
+      return chapterAvailability.get(`${book.id}:${chapter.number}`) !== false;
     });
+  }
 
-    if (hideUnavailable && visibleChapters.length === 0) {
+  container.innerHTML = "";
+  container.classList.add("selectors");
+  let renderedBookCount = 0;
+
+  // Every book's ABC Commentary sits in one block above the books, one book per line
+  const commentaryRows = manifest.books
+    .map((book) => ({ book, chapter: visibleChaptersFor(book).find((chapter) => chapter.number === 0) }))
+    .filter((row) => row.chapter);
+  if (commentaryRows.length) {
+    renderedBookCount += 1;
+    const commentaryWrap = document.createElement("div");
+    commentaryWrap.className = "book-group scope-book scope-commentary";
+
+    const commentaryLabel = document.createElement("label");
+    commentaryLabel.className = "book-header";
+    const commentaryToggle = document.createElement("input");
+    commentaryToggle.type = "checkbox";
+    commentaryToggle.dataset.role = "commentary-toggle";
+    commentaryToggle.checked = commentaryRows.every(({ book }) => (selectedScope[book.id] || []).includes(0));
+    const commentaryName = document.createElement("span");
+    commentaryName.className = "book-name";
+    commentaryName.textContent = COMMENTARY_LABEL;
+    commentaryLabel.append(commentaryToggle, commentaryName);
+
+    const commentaryBooks = document.createElement("div");
+    commentaryBooks.className = "scope-chapters scope-commentary-books";
+    for (const { book, chapter } of commentaryRows) {
+      commentaryBooks.append(buildChapterRow(book, chapter, book.name));
+    }
+
+    commentaryWrap.append(commentaryLabel, commentaryBooks);
+    container.append(commentaryWrap);
+  }
+
+  for (const book of manifest.books) {
+    const selectedChapters = selectedScope[book.id] || [];
+    const visibleChapters = visibleChaptersFor(book).filter((chapter) => chapter.number !== 0);
+
+    if (visibleChapters.length === 0) {
       continue;
     }
 
@@ -478,154 +662,7 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
     chapterWrap.className = "scope-chapters";
 
     for (const chapter of visibleChapters) {
-      const chapterLabel = document.createElement("label");
-      chapterLabel.className = "chapter-check chapter-header";
-      const chapterToggle = document.createElement("input");
-      chapterToggle.type = "checkbox";
-      chapterToggle.dataset.bookId = book.id;
-      chapterToggle.dataset.chapter = String(chapter.number);
-      chapterToggle.dataset.role = "chapter-toggle";
-      chapterToggle.checked = selectedChapters.includes(chapter.number);
-      const chapterNumber = document.createElement("span");
-      chapterNumber.className = "chapter-number";
-      chapterNumber.textContent = chapter.number === 0 ? COMMENTARY_LABEL : `Chapter ${chapter.number}`;
-      chapterLabel.append(chapterToggle, chapterNumber);
-
-      const weightLabel = document.createElement("label");
-      weightLabel.className = "chapter-weight";
-      weightLabel.title = "Share of questions from this chapter. Leave blank to split the remainder evenly.";
-      const weightInput = document.createElement("input");
-      weightInput.type = "number";
-      weightInput.min = "0";
-      weightInput.max = "100";
-      weightInput.step = "any";
-      weightInput.placeholder = "auto";
-      weightInput.inputMode = "decimal";
-      weightInput.dataset.role = "chapter-weight";
-      weightInput.dataset.bookId = book.id;
-      weightInput.dataset.chapter = String(chapter.number);
-      weightInput.setAttribute(
-        "aria-label",
-        `${book.name} ${chapter.number === 0 ? COMMENTARY_LABEL : `chapter ${chapter.number}`} percent of questions`
-      );
-      weightInput.disabled = !chapterToggle.checked;
-      const savedWeight = chapterWeights[chapterKey(book.id, chapter.number)];
-      if (Number.isFinite(savedWeight)) {
-        weightInput.value = String(savedWeight);
-      }
-      weightLabel.append(weightInput, document.createTextNode("%"));
-
-      const chapterRow = document.createElement("div");
-      chapterRow.className = "chapter-with-verses scope-chapter-row";
-
-      const chapterHeaderRow = document.createElement("div");
-      chapterHeaderRow.className = "chapter-selector-row";
-
-      const verseToggleWrap = document.createElement("details");
-      verseToggleWrap.className = "scope-verse-details";
-      verseToggleWrap.dataset.bookId = book.id;
-      verseToggleWrap.dataset.chapter = String(chapter.number);
-
-      const totalVerses = Number(chapter.verses) || 0;
-      const verseSelection = normalizeVerseSelection(book.id, chapter.number, totalVerses);
-      const names = sectionNames(chapter);
-      const unit = names ? "Sections" : "Verses";
-      const verseSummaryText = verseSummaryForSelection(verseSelection, totalVerses, names);
-
-      const verseSummary = document.createElement("summary");
-      verseSummary.dataset.role = "verse-summary";
-      verseSummary.textContent = verseSummaryText === "Verses" ? unit : `${unit}: ${verseSummaryText}`;
-      verseSummary.title = `Show or hide this ${names ? "commentary's sections" : "chapter's verses"}`;
-      verseToggleWrap.append(verseSummary);
-
-      const versesGrid = document.createElement("div");
-      versesGrid.className = "chapter-grid verse-grid scope-verses-grid";
-      // A commentary's sections are listed one under another, by name
-      versesGrid.classList.toggle("scope-sections-list", Boolean(names));
-
-      if (totalVerses > 0) {
-        const verseActions = document.createElement("div");
-        verseActions.className = "scope-verse-actions";
-
-        const allBtn = document.createElement("button");
-        allBtn.type = "button";
-        allBtn.dataset.role = "verse-select-all";
-        allBtn.dataset.bookId = book.id;
-        allBtn.dataset.chapter = String(chapter.number);
-        allBtn.textContent = "All";
-
-        const clearBtn = document.createElement("button");
-        clearBtn.type = "button";
-        clearBtn.dataset.role = "verse-clear-all";
-        clearBtn.dataset.bookId = book.id;
-        clearBtn.dataset.chapter = String(chapter.number);
-        clearBtn.textContent = "Clear";
-
-        const rangeWrap = document.createElement("label");
-        rangeWrap.className = "scope-verse-range";
-        rangeWrap.textContent = "Range";
-
-        const rangeStart = document.createElement("input");
-        rangeStart.type = "number";
-        rangeStart.min = "1";
-        rangeStart.max = String(totalVerses);
-        rangeStart.placeholder = "1";
-        rangeStart.dataset.role = "verse-range-start";
-        rangeStart.dataset.bookId = book.id;
-        rangeStart.dataset.chapter = String(chapter.number);
-
-        const rangeEnd = document.createElement("input");
-        rangeEnd.type = "number";
-        rangeEnd.min = "1";
-        rangeEnd.max = String(totalVerses);
-        rangeEnd.placeholder = String(totalVerses);
-        rangeEnd.dataset.role = "verse-range-end";
-        rangeEnd.dataset.bookId = book.id;
-        rangeEnd.dataset.chapter = String(chapter.number);
-
-        const rangeBtn = document.createElement("button");
-        rangeBtn.type = "button";
-        rangeBtn.dataset.role = "verse-apply-range";
-        rangeBtn.dataset.bookId = book.id;
-        rangeBtn.dataset.chapter = String(chapter.number);
-        rangeBtn.textContent = "Apply";
-
-        rangeWrap.append(rangeStart, rangeEnd);
-        // A range of numbers means nothing for named sections
-        verseActions.append(allBtn, clearBtn, ...(names ? [] : [rangeWrap, rangeBtn]));
-        verseToggleWrap.append(verseActions);
-
-        for (let verse = 1; verse <= totalVerses; verse += 1) {
-          const verseLabel = document.createElement("label");
-          verseLabel.className = "chapter-check verse-check";
-          const verseToggle = document.createElement("input");
-          verseToggle.type = "checkbox";
-          verseToggle.dataset.role = "verse-toggle";
-          verseToggle.dataset.bookId = book.id;
-          verseToggle.dataset.chapter = String(chapter.number);
-          verseToggle.dataset.verse = String(verse);
-          verseToggle.dataset.totalVerses = String(totalVerses);
-            verseToggle.checked = verseSelection ? verseSelection.includes(verse) : true;
-          const verseNumber = document.createElement("span");
-          verseNumber.className = "chapter-number";
-          verseNumber.textContent = names ? names[verse - 1] : String(verse);
-          if (names) {
-            verseToggle.dataset.label = names[verse - 1];
-          }
-          verseLabel.append(verseToggle, verseNumber);
-          versesGrid.append(verseLabel);
-        }
-      } else {
-        const empty = document.createElement("p");
-        empty.className = "scope-empty verse-placeholder";
-        empty.textContent = "No verse metadata";
-        versesGrid.append(empty);
-      }
-
-      verseToggleWrap.append(versesGrid);
-      chapterHeaderRow.append(chapterLabel, weightLabel, verseToggleWrap);
-      chapterRow.append(chapterHeaderRow);
-      chapterWrap.append(chapterRow);
+      chapterWrap.append(buildChapterRow(book, chapter, `Chapter ${chapter.number}`));
     }
 
     bookWrap.append(bookLabel, chapterWrap);

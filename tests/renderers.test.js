@@ -444,4 +444,35 @@ describe("scope selector commentary", () => {
     expect(chapter.querySelector("summary").textContent).toBe("Verses");
     expect(chapter.querySelector('[data-role="verse-range-start"]')).not.toBeNull();
   });
+
+  it("gathers every book's commentary in one block above the books", () => {
+    const names = ["Date", "Backgrounds"];
+    const manifest = {
+      books: [
+        { id: "41-mark", name: "Mark", chapters: [{ number: 0, verses: 2, sections: names }, { number: 1, verses: 5 }] },
+        { id: "60-1-peter", name: "1 Peter", chapters: [{ number: 0, verses: 2, sections: names }, { number: 1, verses: 5 }] },
+      ],
+    };
+    renderScopeSelector(container, manifest, { "41-mark": [0, 1] });
+    const blocks = [...container.querySelectorAll(".scope-book")];
+    expect(blocks.map((block) => block.querySelector(".book-name").textContent)).toEqual(["ABC Commentary", "Mark", "1 Peter"]);
+
+    const commentary = blocks[0];
+    expect([...commentary.querySelectorAll(".chapter-selector-row > .chapter-header .chapter-number")].map((n) => n.textContent)).toEqual(["Mark", "1 Peter"]);
+    expect([...commentary.querySelectorAll('input[data-role="chapter-toggle"]')].map((box) => box.checked)).toEqual([true, false]);
+    expect(commentary.querySelector('[data-role="commentary-toggle"]').checked).toBe(false);
+    expect(commentary.querySelectorAll('.scope-verse-details[data-chapter="0"] summary').length).toBe(2);
+
+    // The books list only their numbered chapters
+    for (const block of blocks.slice(1)) {
+      expect([...block.querySelectorAll('input[data-role="chapter-toggle"]')].map((box) => box.dataset.chapter)).toEqual(["1"]);
+    }
+  });
+
+  it("ticks the commentary box when every book's commentary is selected", () => {
+    const manifest = { books: [{ id: "41-mark", name: "Mark", chapters: [{ number: 0, verses: 2, sections: ["A", "B"] }, { number: 1, verses: 5 }] }] };
+    renderScopeSelector(container, manifest, { "41-mark": [0] });
+    expect(container.querySelector('[data-role="commentary-toggle"]').checked).toBe(true);
+    expect(container.querySelector('[data-role="book-toggle"]').checked).toBe(false);
+  });
 });

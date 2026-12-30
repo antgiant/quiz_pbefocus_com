@@ -1314,14 +1314,22 @@ function ensureChapterChecked(bookId, chapter) {
   }
   toggle.checked = true;
   setChapterWeightEnabled(bookId, chapter, true);
-  const book = el.scopeSelector.querySelectorAll(
-    `input[data-role="chapter-toggle"][data-book-id="${bookId}"]`
-  );
-  const bookToggle = el.scopeSelector.querySelector(
-    `input[data-role="book-toggle"][data-book-id="${bookId}"]`
-  );
-  if (bookToggle) {
-    bookToggle.checked = Array.from(book).every((box) => box.checked);
+  if (Number(chapter) === 0) {
+    const commentary = el.scopeSelector.querySelectorAll('input[data-role="chapter-toggle"][data-chapter="0"]');
+    const commentaryToggle = el.scopeSelector.querySelector('input[data-role="commentary-toggle"]');
+    if (commentaryToggle) {
+      commentaryToggle.checked = Array.from(commentary).every((box) => box.checked);
+    }
+  } else {
+    const book = el.scopeSelector.querySelectorAll(
+      `input[data-role="chapter-toggle"][data-book-id="${bookId}"]:not([data-chapter="0"])`
+    );
+    const bookToggle = el.scopeSelector.querySelector(
+      `input[data-role="book-toggle"][data-book-id="${bookId}"]`
+    );
+    if (bookToggle) {
+      bookToggle.checked = Array.from(book).every((box) => box.checked);
+    }
   }
   scheduleNkjvLoadForChapter(bookId, chapter);
 }
@@ -1341,7 +1349,7 @@ function wireScopeEvents() {
     if (!(target instanceof HTMLInputElement)) {
       return;
     }
-    if (["book-toggle", "chapter-toggle", "verse-toggle", "chapter-weight"].includes(target.dataset.role)) {
+    if (["book-toggle", "commentary-toggle", "chapter-toggle", "verse-toggle", "chapter-weight"].includes(target.dataset.role)) {
       noteHandEdit();
     }
 
@@ -1351,8 +1359,19 @@ function wireScopeEvents() {
         `input[data-role="chapter-toggle"][data-book-id="${bookId}"]`
       );
       chapterToggles.forEach((toggle) => {
+        // A book's commentary has its own box, in the ABC Commentary block
+        if (toggle.dataset.chapter === "0") {
+          return;
+        }
         toggle.checked = target.checked;
         setChapterWeightEnabled(bookId, Number(toggle.dataset.chapter), target.checked);
+      });
+    }
+
+    if (target.dataset.role === "commentary-toggle") {
+      el.scopeSelector.querySelectorAll('input[data-role="chapter-toggle"][data-chapter="0"]').forEach((toggle) => {
+        toggle.checked = target.checked;
+        setChapterWeightEnabled(toggle.dataset.bookId, 0, target.checked);
       });
     }
 
