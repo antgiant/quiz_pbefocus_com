@@ -862,6 +862,12 @@ fieldset {
   font-size: 0.85rem;
 }
 
+.weight-set-all input {
+  width: 4.5rem;
+  margin: 0 0.1rem;
+  padding: 0.15rem 0.3rem;
+}
+
 .chapter-weight-cell {
   display: flex;
   flex-direction: row;
