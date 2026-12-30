@@ -2300,10 +2300,25 @@ function beginAnswerClock() {
   startQuestionTimer();
 }
 
+// A countdown only counts while it is the quiz's current one. Anything else (a run that lost its
+// place, or one from a quiz that was replaced) switches itself off instead of writing into the
+// timer of whatever question is on screen now.
+function ownsTimerRun(state, run) {
+  if (appState.interactive === state && state.timerRun === run) {
+    return true;
+  }
+  clearInterval(run.handle);
+  return false;
+}
+
 function startQuestionTimer() {
   const state = appState.interactive;
   const timer = state.options?.timer;
   if (!timer || state.complete) return;
+
+  // Focusing an answer box while the question draws starts the clock before this call does;
+  // never leave that earlier run ticking behind the new one
+  stopQuestionTimer();
 
   const index = state.index;
   const question = state.questions[index];
@@ -2317,7 +2332,9 @@ function startQuestionTimer() {
       result.readRemainingMs = readingSeconds(question, timer) * 1000;
     }
     const readDeadline = Date.now() + result.readRemainingMs;
+    const readRun = { index, deadline: readDeadline, phase: "reading", handle: null };
     const readTick = () => {
+      if (!ownsTimerRun(state, readRun)) return;
       const left = Math.max(0, readDeadline - Date.now());
       result.readRemainingMs = left;
       const label = document.getElementById("interactiveTimer");
@@ -2329,7 +2346,8 @@ function startQuestionTimer() {
         beginAnswerClock();
       }
     };
-    state.timerRun = { index, deadline: readDeadline, phase: "reading", handle: setInterval(readTick, 200) };
+    state.timerRun = readRun;
+    readRun.handle = setInterval(readTick, 200);
     readTick();
     return;
   }
@@ -2341,7 +2359,9 @@ function startQuestionTimer() {
   }
 
   const deadline = Date.now() + result.remainingMs;
+  const run = { index, deadline, handle: null };
   const tick = () => {
+    if (!ownsTimerRun(state, run)) return;
     const remaining = Math.max(0, deadline - Date.now());
     result.remainingMs = remaining;
 
@@ -2357,7 +2377,7 @@ function startQuestionTimer() {
     }
 
     if (remaining <= 0) {
-      clearInterval(state.timerRun?.handle);
+      clearInterval(run.handle);
       state.timerRun = null;
       result.expired = true;
       if (node) {
@@ -2375,7 +2395,8 @@ function startQuestionTimer() {
     }
   };
 
-  state.timerRun = { index, deadline, handle: setInterval(tick, 200) };
+  state.timerRun = run;
+  run.handle = setInterval(tick, 200);
   tick();
 }
 
