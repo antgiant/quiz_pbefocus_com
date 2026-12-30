@@ -2120,17 +2120,28 @@ function bindInteractiveControls() {
       });
     });
 
-    // Tapping an underscore opens a box to type in
+    // Tapping an underscore opens a box to type in. So does typing a character while it has
+    // focus (tabbing onto it, say): that character starts the answer instead of being lost.
+    const openBlank = (blank, firstChar = "") => {
+      if (result.status !== "unanswered") return;
+      const blankIndex = Number(blank.dataset.index);
+      result.inputs = readBlanks();
+      if (firstChar) {
+        result.inputs[blankIndex] = firstChar;
+      }
+      if (!result.opened.includes(blankIndex)) {
+        result.opened.push(blankIndex);
+      }
+      state.focusBlank = blankIndex;
+      refresh();
+    };
     el.interactiveContainer.querySelectorAll(".fib-blank").forEach((blank) => {
-      blank.addEventListener("click", () => {
-        if (result.status !== "unanswered") return;
-        const blankIndex = Number(blank.dataset.index);
-        result.inputs = readBlanks();
-        if (!result.opened.includes(blankIndex)) {
-          result.opened.push(blankIndex);
-        }
-        state.focusBlank = blankIndex;
-        refresh();
+      blank.addEventListener("click", () => openBlank(blank));
+      blank.addEventListener("keydown", (event) => {
+        // Space and Enter already press the button; shortcuts and keys like Tab are left alone
+        if (event.key.length !== 1 || event.key === " " || event.ctrlKey || event.metaKey || event.altKey) return;
+        event.preventDefault();
+        openBlank(blank, event.key);
       });
     });
 
