@@ -127,6 +127,11 @@ function buildCandidateStats(candidates) {
 function selectUnweighted(randomized, settings, perVerseCounts = new Map()) {
   const selected = [];
 
+  // A share that rounds to zero questions (a rare type or difficulty) must pick none, not one
+  if (!(settings.totalCount > 0)) {
+    return selected;
+  }
+
   for (const question of randomized) {
     const verseKey = getVerseKey(question);
     const verseCount = perVerseCounts.get(verseKey) || 0;

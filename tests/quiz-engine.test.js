@@ -299,4 +299,21 @@ describe("questions per verse", () => {
     const { questions } = await run({ perVerse: 2, totalCount: 5 });
     expect(questions).toHaveLength(5);
   });
+
+describe("question count", () => {
+  it("returns exactly the number asked for when a type's share rounds to zero questions", async () => {
+    // 40 "what", 1 true/false and 12 verses: the true/false share is under one question at 10
+    const written = [
+      ...Array.from({ length: 40 }, (_, i) => authored(1 + (i % 12), "what", ["easy", "medium", "hard"][i % 3])),
+      authored(2, "true_false", "easy"),
+    ];
+    for (const totalCount of [8, 10, 12, 20]) {
+      const { questions } = await run(
+        { selectedTypes: ["short_answer", "true_false", "fill_in_blank"], totalCount, perVerse: 5 },
+        service({ questions: written })
+      );
+      expect(questions).toHaveLength(totalCount);
+    }
+  });
+});
 });
