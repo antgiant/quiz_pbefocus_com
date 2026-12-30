@@ -219,6 +219,14 @@
             Blank chapters share whatever percent is left evenly.
             <button id="resetWeightsBtn" type="button">Even split</button>
           </p>
+          <p class="weight-help weight-set-all">
+            <label>
+              Set every selected chapter to
+              <input id="setAllWeightsInput" type="number" min="0" max="100" step="any" placeholder="auto" inputmode="decimal" />%
+            </label>
+            <button id="setAllWeightsBtn" type="button">Apply to all</button>
+            Leave it blank to set them all back to auto.
+          </p>
           <div id="scopeSelector" class="scope-selector selectors"></div>
         </fieldset>
       </section>

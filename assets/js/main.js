@@ -131,6 +131,8 @@ const el = {
   editingBanner: document.getElementById("editingBanner"),
   editingBannerName: document.getElementById("editingBannerName"),
   resetWeightsBtn: document.getElementById("resetWeightsBtn"),
+  setAllWeightsBtn: document.getElementById("setAllWeightsBtn"),
+  setAllWeightsInput: document.getElementById("setAllWeightsInput"),
   newProfileBtn: document.getElementById("newProfileBtn"),
   deleteProfileBtn: document.getElementById("deleteProfileBtn"),
   profileNameInput: document.getElementById("profileNameInput"),
@@ -1966,7 +1968,9 @@ function keepAnswerInView() {
   }
 }
 
-// Leaving a timed question without answering counts as the time running out
+// Leaving a timed question without answering stops its clock. Realistic mode gives one chance, so
+// there it counts as the time running out; otherwise the question starts over when the player
+// comes back, so notes taken on another question never use up this one's time.
 function expireCurrentQuestion() {
   const state = appState.interactive;
   if (!state.options?.timer || state.complete) return;
@@ -1974,11 +1978,19 @@ function expireCurrentQuestion() {
   const result = state.results[state.index];
   if (result && result.status === "unanswered" && !result.expired) {
     stopQuestionTimer();
-    result.expired = true;
-    result.timerStarted = true;
-    result.remainingMs = 0;
-    result.playedTen = true;
-    result.playedUp = true;
+    if (state.options.realistic) {
+      result.expired = true;
+      result.timerStarted = true;
+      result.remainingMs = 0;
+      result.playedTen = true;
+      result.playedUp = true;
+    } else {
+      result.timerStarted = false;
+      result.remainingMs = null;
+      result.readRemainingMs = null;
+      result.playedTen = false;
+      result.playedUp = false;
+    }
   }
 }
 
@@ -2052,6 +2064,18 @@ function newInteractiveResult() {
 function bindInteractiveControls() {
   const state = appState.interactive;
   const prevBtn = document.getElementById("interactivePrevBtn");
+
+  document.getElementById("interactiveRestartBtn")?.addEventListener("click", () => {
+    const started = state.results.some((result) => result.status !== "unanswered");
+    if (
+      started &&
+      !state.complete &&
+      !window.confirm("Restart the quiz? Your answers so far will be lost and new questions will be drawn.")
+    ) {
+      return;
+    }
+    startInteractiveQuiz(state.options);
+  });
 
   if (state.complete) {
     prevBtn?.addEventListener("click", () => goToInteractiveQuestion(state.questions.length - 1));
@@ -2379,16 +2403,22 @@ function startQuestionTimer() {
   tick();
 }
 
-async function startInteractiveQuiz() {
+// A restart passes the quiz's own timer options and draws a fresh set of questions from the setup
+async function startInteractiveQuiz(restartOptions = null) {
   // Partial-credit grading of typed answers reads word types, which needs the NLP library
   loadVendor("compromise").catch(() => {});
-  await ensureFreshQuestions();
+  if (restartOptions) {
+    stopQuestionTimer();
+    await generateAndRender();
+  } else {
+    await ensureFreshQuestions();
+  }
   if (!appState.generatedQuestions.length) {
     setStatus("There are no questions to practice yet. Adjust the setup above.", "warn");
     return;
   }
 
-  const options = await askTimerOptions(INTERACTIVE_DIALOG);
+  const options = restartOptions || (await askTimerOptions(INTERACTIVE_DIALOG));
   if (!options) {
     return;
   }
@@ -2776,7 +2806,7 @@ function wireEvents() {
 
   el.printBtn.addEventListener("click", openPrintView);
   el.pptBtn.addEventListener("click", downloadPowerPoint);
-  el.startInteractiveBtn.addEventListener("click", startInteractiveQuiz);
+  el.startInteractiveBtn.addEventListener("click", () => startInteractiveQuiz());
 
   el.newProfileBtn.addEventListener("click", () => {
     const profile = addProfile(appState.storage, "");
@@ -2916,6 +2946,25 @@ function wireEvents() {
     saveState(appState.storage);
     renderControls();
     refreshScopeThenGenerate();
+  });
+
+  el.setAllWeightsBtn.addEventListener("click", () => {
+    const value = parseFloat(el.setAllWeightsInput.value);
+    // Blank (auto) clears every percent, the same as Even split
+    if (!Number.isFinite(value) || value < 0) {
+      el.resetWeightsBtn.click();
+      return;
+    }
+    noteHandEdit();
+    const shown = String(Math.min(value, 100));
+    el.scopeSelector.querySelectorAll('[data-role="chapter-weight"]').forEach((input) => {
+      // Unchecked chapters keep their box disabled and take no part in the mix
+      if (!input.disabled) {
+        input.value = shown;
+      }
+    });
+    syncScopeFromControls();
+    queueRealtimeGenerate();
   });
 
   el.resetWeightsBtn.addEventListener("click", () => {
