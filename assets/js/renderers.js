@@ -759,7 +759,7 @@ export function interactiveTimerText(result) {
   // Reading time: the answer clock hasn't started
   if (result.timerStarted === false && result.readRemainingMs != null) {
     const wait = Math.ceil(result.readRemainingMs / 1000);
-    return `Timer starts in ${wait}s, or when you tap an answer box`;
+    return `Timer starts in ${wait}s`;
   }
   const total = Math.ceil((result.remainingMs ?? 0) / 1000);
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
