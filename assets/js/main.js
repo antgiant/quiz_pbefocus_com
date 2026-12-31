@@ -1962,7 +1962,6 @@ function clearTypingRoom() {
 }
 document.addEventListener("focusin", (event) => {
   if (!event.target.matches?.(ANSWER_BOX)) return;
-  beginAnswerClock();
   keepBoxClear(event.target);
 });
 document.addEventListener("focusout", () => {
@@ -2341,8 +2340,9 @@ function stopQuestionTimer() {
 }
 
 // Count down the current question, resuming from the time left if revisited
-// Starts the answer clock for the question on screen: called when its reading time runs out or
-// when the player taps into an answer box, whichever comes first
+// Starts the answer clock for the question on screen once its reading time has run out. Tapping
+// or typing in an answer box does not start it early: in competition the answer is written down
+// while the question is still being read, and that reading time is still counted.
 function beginAnswerClock() {
   const state = appState.interactive;
   if (!state.options?.timer || state.complete) return;
@@ -2370,8 +2370,7 @@ function startQuestionTimer() {
   const timer = state.options?.timer;
   if (!timer || state.complete) return;
 
-  // Focusing an answer box while the question draws starts the clock before this call does;
-  // never leave that earlier run ticking behind the new one
+  // Never leave an earlier run ticking behind the new one
   stopQuestionTimer();
 
   const index = state.index;
@@ -2380,7 +2379,7 @@ function startQuestionTimer() {
   if (result.status !== "unanswered" || result.expired) return;
 
   // The clock doesn't run while the question is being read: it starts when the estimated reading
-  // time is up, or as soon as the player taps an answer box (see beginAnswerClock)
+  // time is up (see beginAnswerClock)
   if (result.timerStarted === false) {
     if (result.readRemainingMs == null) {
       result.readRemainingMs = readingSeconds(question, timer) * 1000;
