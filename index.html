@@ -216,13 +216,14 @@
           <legend>Chapters and verses</legend>
           <p class="weight-help">
             Optional: enter a percent beside a chapter to control how many questions come from it.
-            Blank chapters share whatever percent is left evenly.
+            Chapters left on auto share whatever percent is left evenly. With every chapter on auto,
+            questions are drawn at random from all of them, so chapters with more questions appear more often.
           </p>
           <div id="scopeSelector" class="scope-selector selectors">
             <div class="weight-column-header">
               <span class="weight-column-title">All selected chapters</span>
-              <button id="resetWeightsBtn" type="button" title="Clear every percent so the chapters share the questions evenly">Even split</button>
-              <button id="setAllWeightsBtn" type="button" title="Give every selected chapter the percent in the box (blank means auto)">Set all</button>
+              <button id="resetWeightsBtn" type="button" title="Set every percent back to auto">Clear all</button>
+              <button id="setAllWeightsBtn" type="button" title="Give every selected chapter the same percent, so each gets the same number of questions (blank means auto)">Set all</button>
               <label class="chapter-weight">
                 <input id="setAllWeightsInput" type="number" min="0" max="100" step="any" placeholder="auto" inputmode="decimal" aria-label="Percent for every selected chapter" />%
               </label>

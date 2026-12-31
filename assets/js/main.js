@@ -3002,7 +3002,7 @@ function wireEvents() {
 
   el.setAllWeightsBtn.addEventListener("click", () => {
     const value = parseFloat(el.setAllWeightsInput.value);
-    // Blank (auto) clears every percent, the same as Even split
+    // Blank (auto) clears every percent, the same as Clear all
     if (!Number.isFinite(value) || value < 0) {
       el.resetWeightsBtn.click();
       return;
