@@ -662,6 +662,26 @@ fieldset {
   box-shadow: var(--soft-shadow);
 }
 
+/* The progress line with Restart quiz tucked at its far end, away from the Previous / Submit row */
+.interactive-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.interactive-head .interactive-progress {
+  margin: 0;
+}
+
+.interactive-head .interactive-restart {
+  width: auto;
+  margin: 0;
+  flex: 0 0 auto;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.8rem;
+}
+
 .interactive-progress {
   color: var(--muted);
   margin: 0 0 0.5rem;
