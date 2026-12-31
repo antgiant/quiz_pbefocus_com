@@ -953,10 +953,9 @@ export function renderInteractive(container, state) {
   const isLast = state.index === state.questions.length - 1;
   const locked = Boolean(state.options?.realistic && (result.expired || result.status !== "unanswered"));
 
-  // One main button: submit the answer, then move on. Once time is up in realistic mode
-  // there is nothing left to submit, so it only moves on.
+  // Submit hands in the answer; Next (Finish on the last question) only opens once it is in.
+  // Once time is up in realistic mode there is nothing left to submit.
   const answered = result.status !== "unanswered" || locked;
-  const actionLabel = answered ? (isLast ? "Finish" : "Next") : "Submit";
 
   const answerArea = isBlankQuiz
     ? `
@@ -978,13 +977,13 @@ export function renderInteractive(container, state) {
     ${answerArea}
     <div class="interactive-actions">
       <button type="button" id="interactivePrevBtn"${state.index === 0 ? " disabled" : ""}>Previous</button>
-      <button type="button" id="interactiveSubmitBtn" class="primary"></button>
+      <button type="button" id="interactiveNextBtn"${answered ? ' class="primary"' : " disabled"}>${isLast ? "Finish" : "Next"}</button>
+      <button type="button" id="interactiveSubmitBtn"${answered ? " disabled" : ' class="primary"'}>Submit</button>
     </div>
     <div id="interactiveAnswerPanel" class="interactive-answer" hidden></div>
   `;
 
   wrap.querySelector(".interactive-progress").textContent = interactiveProgressText(state);
-  wrap.querySelector("#interactiveSubmitBtn").textContent = actionLabel;
 
   if (isBlankQuiz) {
     const points = interactivePossiblePoints(current);

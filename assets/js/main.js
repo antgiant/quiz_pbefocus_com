@@ -2278,17 +2278,13 @@ function bindInteractiveControls() {
     return true;
   };
 
-  // One main button: it submits the answer, and once the answer is in, it moves on
-  const timeIsUp = () => Boolean(state.options?.realistic && result.expired && !result.autoSubmit);
+  // Submit hands in the answer; Next moves on once it is in
   submitBtn.addEventListener("click", () => {
-    if (result.status === "unanswered" && !timeIsUp()) {
-      if (submitAnswer()) {
-        refresh();
-      }
-      return;
+    if (submitAnswer()) {
+      refresh();
     }
-    goToInteractiveQuestion(index + 1);
   });
+  document.getElementById("interactiveNextBtn")?.addEventListener("click", () => goToInteractiveQuestion(index + 1));
 
   panel.addEventListener("change", (event) => {
     if (event.target.name === "interactivePoints") {
@@ -2817,10 +2813,13 @@ function wireInteractiveEnterKey() {
     const inQuiz = target === document.body || el.interactiveContainer.contains(target);
     if (!inQuiz || target.closest?.("button, a, select, textarea, summary")) return;
     if (target.matches?.('input:not([type="radio"]):not([type="checkbox"])')) return;
-    const submitBtn = document.getElementById("interactiveSubmitBtn");
-    if (submitBtn && !submitBtn.disabled) {
+    // Enter submits the answer, then moves on once it is in
+    const action = ["interactiveSubmitBtn", "interactiveNextBtn"]
+      .map((id) => document.getElementById(id))
+      .find((button) => button && !button.disabled);
+    if (action) {
       event.preventDefault();
-      submitBtn.click();
+      action.click();
     }
   });
 }
