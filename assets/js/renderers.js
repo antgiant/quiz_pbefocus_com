@@ -915,12 +915,14 @@ export function renderInteractive(container, state) {
     const summary = document.createElement("div");
     summary.className = "interactive-wrap";
     summary.innerHTML = `
-      <p class="interactive-progress">Completed ${state.questions.length} questions (${answered} answered).</p>
+      <div class="interactive-head">
+        <p class="interactive-progress">Completed ${state.questions.length} questions (${answered} answered).</p>
+        <button type="button" id="interactiveRestartBtn" class="interactive-restart">Restart quiz</button>
+      </div>
       <h3>Score: ${earned} / ${possible} points (${interactivePercent(state)})</h3>
       ${hints ? `<p class="interactive-hints-note">Hints used: ${hints}</p>` : ""}
       <div class="interactive-actions">
         <button type="button" id="interactivePrevBtn">Previous</button>
-        <button type="button" id="interactiveRestartBtn">Restart quiz</button>
         ${
           canPracticeAgain
             ? '<button type="button" id="interactivePracticeAgainBtn" class="primary">Practice again with new blanks</button>'
@@ -968,12 +970,14 @@ export function renderInteractive(container, state) {
     </label>`;
 
   wrap.innerHTML = `
-    <p class="interactive-progress"></p>
+    <div class="interactive-head">
+      <p class="interactive-progress"></p>
+      <button type="button" id="interactiveRestartBtn" class="interactive-restart">Restart quiz</button>
+    </div>
     <p id="interactiveTimer" class="interactive-timer" hidden></p>
     ${answerArea}
     <div class="interactive-actions">
       <button type="button" id="interactivePrevBtn"${state.index === 0 ? " disabled" : ""}>Previous</button>
-      <button type="button" id="interactiveRestartBtn">Restart quiz</button>
       <button type="button" id="interactiveSubmitBtn" class="primary"></button>
     </div>
     <div id="interactiveAnswerPanel" class="interactive-answer" hidden></div>
