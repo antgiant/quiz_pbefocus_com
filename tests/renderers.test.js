@@ -254,22 +254,17 @@ describe("interactive fill in the blank", () => {
     expect(box.classList.contains("is-revealed")).toBe(true);
   });
 
-  it("has Previous, Next and Submit, with Next opening once the answer is in", () => {
-    const labels = () => [...container.querySelectorAll(".interactive-actions button")].map((b) => b.textContent);
-    const disabled = (id) => container.querySelector(id).disabled;
+  it("uses one main button that checks, then moves on", () => {
     renderInteractive(container, state());
-    expect(labels()).toEqual(["Previous", "Finish", "Submit"]); // a one-question quiz: Next is Finish
-    expect(disabled("#interactiveSubmitBtn")).toBe(false);
-    expect(disabled("#interactiveNextBtn")).toBe(true);
+    expect(container.querySelector("#interactiveNextBtn")).toBeNull();
+    expect(container.querySelector("#interactiveSubmitBtn").textContent).toBe("Submit");
     renderInteractive(container, state({ status: "submitted", inputs: ["gospel", "Son"], hinted: [], blankCorrect: [true, true] }));
-    expect(container.querySelector("#interactiveNextBtn").textContent).toBe("Finish");
-    expect(disabled("#interactiveNextBtn")).toBe(false);
-    expect(disabled("#interactiveSubmitBtn")).toBe(true);
+    expect(container.querySelector("#interactiveSubmitBtn").textContent).toBe("Finish");
     const two = state();
     two.questions = [fib(), fib({ id: "fib-2" })];
     two.results = [result({ status: "submitted", inputs: ["", ""], hinted: [], blankCorrect: [false, false] }), result()];
     renderInteractive(container, two);
-    expect(container.querySelector("#interactiveNextBtn").textContent).toBe("Next");
+    expect(container.querySelector("#interactiveSubmitBtn").textContent).toBe("Next");
   });
 
   it("locks hinted blanks and counts hints", () => {
