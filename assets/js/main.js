@@ -28,6 +28,7 @@ import {
   validateCustomBlanks,
 } from "./blank-engine.js";
 import { launchConfetti } from "./confetti.js";
+import { mixPeopleQuestions } from "./people-mix.js";
 import { CustomStore } from "./custom-store.js";
 import {
   buildShareIssueUrl,
@@ -1527,6 +1528,45 @@ async function buildSelectedPeopleEntries() {
   );
 }
 
+// Questions for one shared quiz or deck: when several people are included, the total asked for in
+// the box is split evenly between them (each share drawn from that person's own checked content)
+// rather than every person adding their own full set on top. A single person is unchanged.
+async function buildMixedPeopleEntries() {
+  const people = selectedPeople();
+  const active = getActiveProfile(appState.storage);
+  if (people.length < 2 || active.settings.countMode === "perVerse") {
+    return buildSelectedPeopleEntries();
+  }
+
+  const total = Math.max(1, Number(active.settings.totalCount) || 1);
+  const fibContexts = new Map();
+  const results = await mixPeopleQuestions(total, people, async (index, count) => {
+    const profile = people[index];
+    if (count < 1) {
+      return { questions: [] };
+    }
+    const result = await generateQuestions({
+      dataService,
+      year: getActiveYear(profile),
+      selectedScope: getScopeForActive(profile),
+      selectedVerses: profile.selectedVerses || {},
+      chapterWeights: profile.chapterWeights || {},
+      settings: { ...profile.settings, countMode: "total", totalCount: count },
+      seed: Date.now() + Math.floor(Math.random() * 1e6),
+    });
+    fibContexts.set(profile.id, result.fibContext || null);
+    return { questions: result.questions };
+  });
+
+  return results.map((result, index) => ({
+    person: people[index],
+    questions: result.questions,
+    fibContext: fibContexts.get(people[index].id) || null,
+    settingsLabel: buildSettingsLabel(people[index]),
+    scopeLabel: buildScopeLabel(people[index]),
+  }));
+}
+
 // Word-importance scores are keyed by verse and chapter, so each person's can be combined
 // (descriptors are copied so their lazy scoring stays lazy)
 function mergeFibContexts(contexts) {
@@ -1757,7 +1797,7 @@ async function downloadPowerPoint() {
 
   try {
     setStatus("Preparing PowerPoint…", "ok");
-    const entries = await buildSelectedPeopleEntries();
+    const entries = await buildMixedPeopleEntries();
     const questions = shuffle(
       entries.flatMap((entry) => entry.questions),
       Date.now()
@@ -2477,7 +2517,7 @@ async function startInteractiveQuiz(restartOptions = null) {
   // Everyone who is included, mixed together; just the active set when it is only them
   let entries;
   try {
-    entries = await buildSelectedPeopleEntries();
+    entries = await buildMixedPeopleEntries();
   } catch (error) {
     setStatus(error.message, "warn");
     return;
