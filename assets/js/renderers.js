@@ -594,7 +594,12 @@ export function renderScopeSelector(container, manifest, selectedScope, options 
     });
   }
 
+  // The row above the percent column (set all / even split) lives in the container; keep it
+  const columnHeader = container.querySelector(":scope > .weight-column-header");
   container.innerHTML = "";
+  if (columnHeader) {
+    container.append(columnHeader);
+  }
   container.classList.add("selectors");
   let renderedBookCount = 0;
 

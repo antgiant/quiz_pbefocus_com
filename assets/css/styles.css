@@ -862,10 +862,40 @@ fieldset {
   font-size: 0.85rem;
 }
 
-.weight-set-all input {
-  width: 4.5rem;
-  margin: 0 0.1rem;
-  padding: 0.15rem 0.3rem;
+/* The row above the percent column: sticks to the top of the scrolling list so it stays in view */
+.weight-column-header {
+  position: sticky;
+  /* Sit flush with the list's top edge, over its padding, so rows never show above it */
+  top: -0.5rem;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.4rem;
+  margin: -0.5rem -0.5rem 0.4rem;
+  /* The right padding lines the box up with the percent boxes in the rows below */
+  padding: 0.5rem 1.7rem 0.3rem 1rem;
+  border-bottom: 1px solid var(--scope-book-border);
+  background: var(--surface);
+  font-size: 0.8rem;
+}
+
+.weight-column-title {
+  margin-right: auto;
+  font-weight: 700;
+}
+
+.weight-column-header button {
+  width: auto;
+  margin: 0;
+  border: 1px solid var(--scope-action-border);
+  border-radius: var(--radius);
+  background: var(--scope-action-bg);
+  color: var(--ink);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15rem 0.4rem;
 }
 
 .chapter-weight-cell {

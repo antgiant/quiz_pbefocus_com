@@ -217,17 +217,17 @@
           <p class="weight-help">
             Optional: enter a percent beside a chapter to control how many questions come from it.
             Blank chapters share whatever percent is left evenly.
-            <button id="resetWeightsBtn" type="button">Even split</button>
           </p>
-          <p class="weight-help weight-set-all">
-            <label>
-              Set every selected chapter to
-              <input id="setAllWeightsInput" type="number" min="0" max="100" step="any" placeholder="auto" inputmode="decimal" />%
-            </label>
-            <button id="setAllWeightsBtn" type="button">Apply to all</button>
-            Leave it blank to set them all back to auto.
-          </p>
-          <div id="scopeSelector" class="scope-selector selectors"></div>
+          <div id="scopeSelector" class="scope-selector selectors">
+            <div class="weight-column-header">
+              <span class="weight-column-title">All selected chapters</span>
+              <button id="resetWeightsBtn" type="button" title="Clear every percent so the chapters share the questions evenly">Even split</button>
+              <button id="setAllWeightsBtn" type="button" title="Give every selected chapter the percent in the box (blank means auto)">Set all</button>
+              <label class="chapter-weight">
+                <input id="setAllWeightsInput" type="number" min="0" max="100" step="any" placeholder="auto" inputmode="decimal" aria-label="Percent for every selected chapter" />%
+              </label>
+            </div>
+          </div>
         </fieldset>
       </section>
 
