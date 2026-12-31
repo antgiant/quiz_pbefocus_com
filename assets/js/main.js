@@ -1346,7 +1346,8 @@ function setChapterWeightEnabled(bookId, chapter, enabled) {
 function wireScopeEvents() {
   el.scopeSelector.addEventListener("change", (event) => {
     const target = event.target;
-    if (!(target instanceof HTMLInputElement)) {
+    // The set-all box only acts when "Set all" is pressed
+    if (!(target instanceof HTMLInputElement) || target === el.setAllWeightsInput) {
       return;
     }
     if (["book-toggle", "commentary-toggle", "chapter-toggle", "verse-toggle", "chapter-weight"].includes(target.dataset.role)) {
@@ -3000,7 +3001,7 @@ function wireEvents() {
 
   el.setAllWeightsBtn.addEventListener("click", () => {
     const value = parseFloat(el.setAllWeightsInput.value);
-    // Blank (auto) clears every percent, the same as Even split
+    // Blank (auto) clears every percent, the same as Clear all
     if (!Number.isFinite(value) || value < 0) {
       el.resetWeightsBtn.click();
       return;
@@ -3015,6 +3016,13 @@ function wireEvents() {
     });
     syncScopeFromControls();
     queueRealtimeGenerate();
+  });
+
+  el.setAllWeightsInput.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") {
+      event.preventDefault();
+      el.setAllWeightsBtn.click();
+    }
   });
 
   el.resetWeightsBtn.addEventListener("click", () => {
