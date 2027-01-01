@@ -2085,22 +2085,134 @@ async function fillInteractiveVerse(question, index) {
   }
 }
 
-// Same verses, different words blanked, in a new order
-function practiceAgain() {
+// What a quiz was made from: each included person's year, chapters, verses and settings, kept when
+// the quiz starts so "New questions" draws from the same setup even after the controls have changed
+function snapshotQuizPlan() {
+  const people = selectedPeople();
+  const active = getActiveProfile(appState.storage);
+  const mixed = people.length >= 2 && active.settings.countMode !== "perVerse";
+  return {
+    total: mixed ? Math.max(1, Number(active.settings.totalCount) || 1) : null,
+    people: people.map((person) => ({
+      year: getActiveYear(person),
+      scope: structuredClone(getScopeForActive(person)),
+      selectedVerses: structuredClone(person.selectedVerses || {}),
+      chapterWeights: structuredClone(person.chapterWeights || {}),
+      settings: structuredClone(person.settings),
+    })),
+  };
+}
+
+// Draws a fresh set of questions from a quiz plan, the way the quiz was first drawn (one person's set,
+// everyone's mixed to the asked-for total, or each person's own)
+async function questionsFromPlan(plan) {
+  const draw = (person, settings) =>
+    generateQuestions({
+      dataService,
+      year: person.year,
+      selectedScope: person.scope,
+      selectedVerses: person.selectedVerses,
+      chapterWeights: person.chapterWeights,
+      settings,
+      seed: Date.now() + Math.floor(Math.random() * 1e6),
+    });
+  const contexts = [];
+  let lists;
+  if (plan.total) {
+    const mixed = await mixPeopleQuestions(plan.total, plan.people, async (index, count) => {
+      if (count < 1) return { questions: [] };
+      const result = await draw(plan.people[index], { ...plan.people[index].settings, countMode: "total", totalCount: count });
+      contexts[index] = result.fibContext || null;
+      return { questions: result.questions };
+    });
+    lists = mixed.map((result) => result.questions);
+  } else {
+    const results = await Promise.all(plan.people.map((person) => draw(person, person.settings)));
+    results.forEach((result, index) => {
+      contexts[index] = result.fibContext || null;
+    });
+    lists = results.map((result) => result.questions);
+  }
+  if (lists.length === 1) return { questions: lists[0], fibContext: contexts[0] || null };
+  return { questions: shuffle(lists.flat(), Date.now()), fibContext: mergeFibContexts(contexts) };
+}
+
+// The Practice again choice: the same questions, or new ones. Resolves to { kind, reblank } or null
+function askPracticeAgain(canReblank) {
+  const dialog = document.getElementById("practiceAgainDialog");
+  if (typeof dialog?.showModal !== "function") return Promise.resolve({ kind: "same", reblank: false });
+  const form = document.getElementById("practiceAgainForm");
+  const reblank = document.getElementById("practiceReblank");
+  const row = document.getElementById("practiceReblankRow");
+  row.hidden = !canReblank;
+  reblank.checked = false;
+  form.elements.practiceKind.value = "same";
+  const sync = () => {
+    reblank.disabled = form.elements.practiceKind.value !== "same";
+    if (reblank.disabled) reblank.checked = false;
+  };
+  sync();
+  return new Promise((resolve) => {
+    let chosen = null;
+    const done = () => {
+      dialog.close();
+      resolve(chosen);
+    };
+    form.onchange = sync;
+    form.onsubmit = () => {
+      chosen = { kind: form.elements.practiceKind.value, reblank: reblank.checked };
+    };
+    document.getElementById("practiceCancelBtn").onclick = done;
+    dialog.addEventListener("close", () => resolve(chosen), { once: true });
+    dialog.showModal();
+  });
+}
+
+// Go through the quiz again: the same questions in a new order (optionally with new blanks), or
+// new questions drawn with the settings the quiz was made with
+async function practiceAgain() {
   const state = appState.interactive;
+  const choice = await askPracticeAgain(state.questions.some((question) => question.generated));
+  if (!choice) return;
   const seed = Date.now();
   stopQuestionTimer();
-  const questions = shuffle(reblankQuestions(state.questions, state.fibContext, seed), seed);
+  let questions;
+  let fibContext = state.fibContext;
+  if (choice.kind === "new") {
+    setStatus("Drawing new questions…");
+    try {
+      const made = await questionsFromPlan(state.plan || snapshotQuizPlan());
+      questions = made.questions;
+      fibContext = made.fibContext;
+    } catch (error) {
+      setStatus(error.message || "New questions could not be drawn.", "warn");
+      return;
+    }
+    if (!questions.length) {
+      setStatus("The setup this quiz was made with has no questions to draw.", "warn");
+      return;
+    }
+  } else {
+    questions = shuffle(choice.reblank ? reblankQuestions(state.questions, state.fibContext, seed) : state.questions, seed);
+  }
   appState.interactive = {
     ...state,
     questions,
+    fibContext,
     index: 0,
     complete: false,
     timerRun: null,
     results: questions.map(newInteractiveResult),
   };
   showInteractive();
-  setStatus("New blanks ready. Same verses, different words.", "ok");
+  setStatus(
+    choice.kind === "new"
+      ? "New questions ready, drawn with the same settings."
+      : choice.reblank
+        ? "Same questions with new blanks."
+        : "Same questions, in a new order.",
+    "ok"
+  );
 }
 
 function newInteractiveResult() {
@@ -2549,6 +2661,7 @@ async function startInteractiveQuiz(restartOptions = null) {
   appState.interactive = {
     questions,
     fibContext,
+    plan: snapshotQuizPlan(),
     index: 0,
     options,
     audioElements,

@@ -504,6 +504,21 @@
         </div>
       </form>
     </dialog>
+    <dialog id="practiceAgainDialog" class="timer-dialog" aria-labelledby="practiceAgainTitle">
+      <form method="dialog" id="practiceAgainForm">
+        <h2 id="practiceAgainTitle">Practice again</h2>
+        <p class="timer-help">Go through the same questions again, or get new ones?</p>
+        <label class="timer-option"><input type="radio" name="practiceKind" value="same" checked /> Same questions, in a new order</label>
+        <label class="timer-option" id="practiceReblankRow" hidden>
+          <input type="checkbox" id="practiceReblank" /> Choose new words to blank in the fill-in-the-blank questions
+        </label>
+        <label class="timer-option"><input type="radio" name="practiceKind" value="new" /> New questions, drawn with the settings this quiz was made with</label>
+        <div class="timer-actions">
+          <button type="button" id="practiceCancelBtn">Cancel</button>
+          <button type="submit" id="practiceOkBtn" class="primary">Practice</button>
+        </div>
+      </form>
+    </dialog>
     <dialog id="importDialog" class="timer-dialog" aria-labelledby="importDialogTitle">
       <form method="dialog" id="importForm">
         <h2 id="importDialogTitle">Bring over your study tool settings?</h2>

@@ -916,7 +916,6 @@ export function renderInteractive(container, state) {
     const { earned, possible } = interactiveTotals(state);
     const answered = state.results.filter((result) => result.status !== "unanswered").length;
     const hints = interactiveHintsUsed(state);
-    const canPracticeAgain = state.questions.some((question) => question.generated);
     const summary = document.createElement("div");
     summary.className = "interactive-wrap";
     summary.innerHTML = `
@@ -928,13 +927,9 @@ export function renderInteractive(container, state) {
       ${hints ? `<p class="interactive-hints-note">Hints used: ${hints}</p>` : ""}
       <div class="interactive-actions">
         <button type="button" id="interactivePrevBtn">Previous</button>
-        ${
-          canPracticeAgain
-            ? '<button type="button" id="interactivePracticeAgainBtn" class="primary">Practice again with new blanks</button>'
-            : ""
-        }
+        <button type="button" id="interactivePracticeAgainBtn" class="primary">Practice again</button>
       </div>
-      <p>Use Start Interactive Quiz to run again${canPracticeAgain ? ", or practice the same verses with different words blanked" : ""}.</p>
+      <p>Practice again with the same questions or new ones, or use Start Interactive Quiz to set up a different quiz.</p>
     `;
     container.append(summary);
     return;

@@ -151,7 +151,7 @@ was checked against the 2026 NAD testing broadcast: English is read at 1.93 word
 NAD's English-and-Spanish lead-in runs at 0.83 words/s. State testing (Florida and Custom) is English only, so its lead-in is half
 of NAD's; NAD and Nearpod use the full one. The fixture of counts and seconds is in `tests/fixtures/`.
 Finishing a quiz celebrates with confetti (not shown if your system asks for reduced motion) and offers
-**Practice again with new blanks**: the same verses with different words blanked.
+**Practice again**: opens a choice of the same questions (in a new order, optionally with new words blanked in the fill-in-the-blank ones) or new questions drawn with the settings the quiz was made with, even if the setup above has changed since.
 
 ## People
 

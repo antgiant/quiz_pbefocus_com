@@ -366,7 +366,7 @@ describe("interactive fill in the blank", () => {
     expect(container.textContent).toContain("Hints used: 2");
   });
 
-  it("does not offer practice again for written questions only", () => {
+  it("offers practice again for written questions too, where it can draw new ones", () => {
     renderInteractive(container, {
       questions: [{ question: "Q?", answer: "A", type: "what", points: 1 }],
       index: 0,
@@ -374,7 +374,7 @@ describe("interactive fill in the blank", () => {
       complete: true,
       results: [result({ status: "submitted" })],
     });
-    expect(container.querySelector("#interactivePracticeAgainBtn")).toBeNull();
+    expect(container.querySelector("#interactivePracticeAgainBtn").textContent).toBe("Practice again");
   });
 
   it("still renders written questions with a single answer box", () => {
