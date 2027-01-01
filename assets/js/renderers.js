@@ -10,7 +10,7 @@ import {
 } from "./question-formatters.js";
 import { confusableWords, matchesWithSlips } from "./answer-match.js";
 import { readingSeconds } from "./reading-time.js";
-import { normalizeText } from "./utils.js";
+import { normalizeAnswer } from "./utils.js";
 import { csvJoin, formatNumberRanges, nowLabel } from "./utils.js";
 
 function formatRef(question) {
@@ -888,9 +888,9 @@ export function gradeBlanks(question, inputs) {
   // Other words of the verse are a different answer, so a slip that lands on one isn't forgiven
   const verseWords = question.segments.map((segment) => segment.text ?? segment.word ?? "");
   return question.blankWords.map((word, index) => {
-    const typed = normalizeText(inputs[index] || "");
+    const typed = normalizeAnswer(inputs[index] || "");
     if (!typed) return false;
-    if (typed === normalizeText(word)) return true;
+    if (typed === normalizeAnswer(word)) return true;
     return matchesWithSlips(typed, word, confusableWords(verseWords, word));
   });
 }

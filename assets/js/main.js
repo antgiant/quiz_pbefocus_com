@@ -89,7 +89,7 @@ import {
   isCommentaryQuestion,
   secondsForQuestion,
 } from "./question-formatters.js";
-import { formatNumberRanges, normalizeText, questionPassesSourceFilter, shuffle } from "./utils.js";
+import { formatNumberRanges, normalizeAnswer, normalizeText, questionPassesSourceFilter, shuffle } from "./utils.js";
 
 const dataService = new DataService();
 const customStore = new CustomStore();
@@ -1837,8 +1837,8 @@ function confusablesFor(question) {
 }
 
 function evaluateAnswer(question, answer) {
-  const typed = normalizeText(answer);
-  const expected = normalizeText(question.answer);
+  const typed = normalizeAnswer(answer);
+  const expected = normalizeAnswer(question.answer);
 
   if (question.type === "true_false") {
     // An answer may carry its correction ("False, middle of the first century"): the verdict is the first word
